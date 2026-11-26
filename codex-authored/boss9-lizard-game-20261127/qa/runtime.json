@@ -1,444 +1,13 @@
 {
-  "glbSHA256": "d23998e6795d24d2e2ca369c37218e1fd85602c349d4309795398f16a068b2d3",
+  "glbSHA256": "e451d3ac591d5b08bffff618fbdf6d3c36cd543d73bc3896db9d0aab39240685",
   "testMode": {
     "seed": 9,
     "fixedSimulationSteps": true,
-    "autoAdvance": false
+    "autoAdvance": false,
+    "muted": true
   },
   "render": {
     "frames": [
-      {
-        "clip": "Idle",
-        "t": 0,
-        "yaw": 0,
-        "bounds": {
-          "minX": 195,
-          "maxX": 326,
-          "minY": 180,
-          "maxY": 378
-        },
-        "solid": 9086
-      },
-      {
-        "clip": "Idle",
-        "t": 0.125,
-        "yaw": 0,
-        "bounds": {
-          "minX": 195,
-          "maxX": 326,
-          "minY": 180,
-          "maxY": 378
-        },
-        "solid": 9086
-      },
-      {
-        "clip": "Idle",
-        "t": 0.25,
-        "yaw": 0,
-        "bounds": {
-          "minX": 195,
-          "maxX": 326,
-          "minY": 180,
-          "maxY": 378
-        },
-        "solid": 9086
-      },
-      {
-        "clip": "Idle",
-        "t": 0.375,
-        "yaw": 0,
-        "bounds": {
-          "minX": 195,
-          "maxX": 326,
-          "minY": 180,
-          "maxY": 378
-        },
-        "solid": 9086
-      },
-      {
-        "clip": "Idle",
-        "t": 0.5,
-        "yaw": 0,
-        "bounds": {
-          "minX": 195,
-          "maxX": 326,
-          "minY": 180,
-          "maxY": 378
-        },
-        "solid": 9086
-      },
-      {
-        "clip": "Idle",
-        "t": 0.625,
-        "yaw": 0,
-        "bounds": {
-          "minX": 195,
-          "maxX": 326,
-          "minY": 180,
-          "maxY": 378
-        },
-        "solid": 9086
-      },
-      {
-        "clip": "Idle",
-        "t": 0.75,
-        "yaw": 0,
-        "bounds": {
-          "minX": 195,
-          "maxX": 326,
-          "minY": 180,
-          "maxY": 378
-        },
-        "solid": 9086
-      },
-      {
-        "clip": "Idle",
-        "t": 0.875,
-        "yaw": 0,
-        "bounds": {
-          "minX": 195,
-          "maxX": 326,
-          "minY": 180,
-          "maxY": 378
-        },
-        "solid": 9086
-      },
-      {
-        "clip": "Idle",
-        "t": 1,
-        "yaw": 0,
-        "bounds": {
-          "minX": 195,
-          "maxX": 326,
-          "minY": 180,
-          "maxY": 378
-        },
-        "solid": 9086
-      },
-      {
-        "clip": "Idle",
-        "t": 0,
-        "yaw": 1.5707963267948966,
-        "bounds": {
-          "minX": 177,
-          "maxX": 391,
-          "minY": 191,
-          "maxY": 350
-        },
-        "solid": 12942
-      },
-      {
-        "clip": "Idle",
-        "t": 0.125,
-        "yaw": 1.5707963267948966,
-        "bounds": {
-          "minX": 177,
-          "maxX": 391,
-          "minY": 191,
-          "maxY": 350
-        },
-        "solid": 12942
-      },
-      {
-        "clip": "Idle",
-        "t": 0.25,
-        "yaw": 1.5707963267948966,
-        "bounds": {
-          "minX": 177,
-          "maxX": 391,
-          "minY": 191,
-          "maxY": 350
-        },
-        "solid": 12942
-      },
-      {
-        "clip": "Idle",
-        "t": 0.375,
-        "yaw": 1.5707963267948966,
-        "bounds": {
-          "minX": 177,
-          "maxX": 391,
-          "minY": 191,
-          "maxY": 350
-        },
-        "solid": 12942
-      },
-      {
-        "clip": "Idle",
-        "t": 0.5,
-        "yaw": 1.5707963267948966,
-        "bounds": {
-          "minX": 177,
-          "maxX": 391,
-          "minY": 191,
-          "maxY": 350
-        },
-        "solid": 12942
-      },
-      {
-        "clip": "Idle",
-        "t": 0.625,
-        "yaw": 1.5707963267948966,
-        "bounds": {
-          "minX": 177,
-          "maxX": 391,
-          "minY": 191,
-          "maxY": 350
-        },
-        "solid": 12942
-      },
-      {
-        "clip": "Idle",
-        "t": 0.75,
-        "yaw": 1.5707963267948966,
-        "bounds": {
-          "minX": 177,
-          "maxX": 391,
-          "minY": 191,
-          "maxY": 350
-        },
-        "solid": 12942
-      },
-      {
-        "clip": "Idle",
-        "t": 0.875,
-        "yaw": 1.5707963267948966,
-        "bounds": {
-          "minX": 177,
-          "maxX": 391,
-          "minY": 191,
-          "maxY": 350
-        },
-        "solid": 12942
-      },
-      {
-        "clip": "Idle",
-        "t": 1,
-        "yaw": 1.5707963267948966,
-        "bounds": {
-          "minX": 177,
-          "maxX": 391,
-          "minY": 191,
-          "maxY": 350
-        },
-        "solid": 12942
-      },
-      {
-        "clip": "Idle",
-        "t": 0,
-        "yaw": 3.141592653589793,
-        "bounds": {
-          "minX": 184,
-          "maxX": 316,
-          "minY": 165,
-          "maxY": 334
-        },
-        "solid": 10553
-      },
-      {
-        "clip": "Idle",
-        "t": 0.125,
-        "yaw": 3.141592653589793,
-        "bounds": {
-          "minX": 184,
-          "maxX": 316,
-          "minY": 165,
-          "maxY": 334
-        },
-        "solid": 10553
-      },
-      {
-        "clip": "Idle",
-        "t": 0.25,
-        "yaw": 3.141592653589793,
-        "bounds": {
-          "minX": 184,
-          "maxX": 316,
-          "minY": 165,
-          "maxY": 334
-        },
-        "solid": 10553
-      },
-      {
-        "clip": "Idle",
-        "t": 0.375,
-        "yaw": 3.141592653589793,
-        "bounds": {
-          "minX": 184,
-          "maxX": 316,
-          "minY": 165,
-          "maxY": 334
-        },
-        "solid": 10553
-      },
-      {
-        "clip": "Idle",
-        "t": 0.5,
-        "yaw": 3.141592653589793,
-        "bounds": {
-          "minX": 184,
-          "maxX": 316,
-          "minY": 165,
-          "maxY": 334
-        },
-        "solid": 10553
-      },
-      {
-        "clip": "Idle",
-        "t": 0.625,
-        "yaw": 3.141592653589793,
-        "bounds": {
-          "minX": 184,
-          "maxX": 316,
-          "minY": 165,
-          "maxY": 334
-        },
-        "solid": 10553
-      },
-      {
-        "clip": "Idle",
-        "t": 0.75,
-        "yaw": 3.141592653589793,
-        "bounds": {
-          "minX": 184,
-          "maxX": 316,
-          "minY": 165,
-          "maxY": 334
-        },
-        "solid": 10553
-      },
-      {
-        "clip": "Idle",
-        "t": 0.875,
-        "yaw": 3.141592653589793,
-        "bounds": {
-          "minX": 184,
-          "maxX": 316,
-          "minY": 165,
-          "maxY": 334
-        },
-        "solid": 10553
-      },
-      {
-        "clip": "Idle",
-        "t": 1,
-        "yaw": 3.141592653589793,
-        "bounds": {
-          "minX": 184,
-          "maxX": 316,
-          "minY": 165,
-          "maxY": 334
-        },
-        "solid": 10553
-      },
-      {
-        "clip": "Idle",
-        "t": 0,
-        "yaw": 4.71238898038469,
-        "bounds": {
-          "minX": 120,
-          "maxX": 334,
-          "minY": 199,
-          "maxY": 352
-        },
-        "solid": 13489
-      },
-      {
-        "clip": "Idle",
-        "t": 0.125,
-        "yaw": 4.71238898038469,
-        "bounds": {
-          "minX": 120,
-          "maxX": 334,
-          "minY": 199,
-          "maxY": 352
-        },
-        "solid": 13489
-      },
-      {
-        "clip": "Idle",
-        "t": 0.25,
-        "yaw": 4.71238898038469,
-        "bounds": {
-          "minX": 120,
-          "maxX": 334,
-          "minY": 199,
-          "maxY": 352
-        },
-        "solid": 13489
-      },
-      {
-        "clip": "Idle",
-        "t": 0.375,
-        "yaw": 4.71238898038469,
-        "bounds": {
-          "minX": 120,
-          "maxX": 334,
-          "minY": 199,
-          "maxY": 352
-        },
-        "solid": 13489
-      },
-      {
-        "clip": "Idle",
-        "t": 0.5,
-        "yaw": 4.71238898038469,
-        "bounds": {
-          "minX": 120,
-          "maxX": 334,
-          "minY": 199,
-          "maxY": 352
-        },
-        "solid": 13489
-      },
-      {
-        "clip": "Idle",
-        "t": 0.625,
-        "yaw": 4.71238898038469,
-        "bounds": {
-          "minX": 120,
-          "maxX": 334,
-          "minY": 199,
-          "maxY": 352
-        },
-        "solid": 13489
-      },
-      {
-        "clip": "Idle",
-        "t": 0.75,
-        "yaw": 4.71238898038469,
-        "bounds": {
-          "minX": 120,
-          "maxX": 334,
-          "minY": 199,
-          "maxY": 352
-        },
-        "solid": 13489
-      },
-      {
-        "clip": "Idle",
-        "t": 0.875,
-        "yaw": 4.71238898038469,
-        "bounds": {
-          "minX": 120,
-          "maxX": 334,
-          "minY": 199,
-          "maxY": 352
-        },
-        "solid": 13489
-      },
-      {
-        "clip": "Idle",
-        "t": 1,
-        "yaw": 4.71238898038469,
-        "bounds": {
-          "minX": 120,
-          "maxX": 334,
-          "minY": 199,
-          "maxY": 352
-        },
-        "solid": 13489
-      },
       {
         "clip": "Walk",
         "t": 0,
@@ -872,7 +441,7 @@
         "solid": 14254
       },
       {
-        "clip": "BOSS9_Attack1",
+        "clip": "Attack1",
         "t": 0,
         "yaw": 0,
         "bounds": {
@@ -884,7 +453,7 @@
         "solid": 9086
       },
       {
-        "clip": "BOSS9_Attack1",
+        "clip": "Attack1",
         "t": 0.15000000596046448,
         "yaw": 0,
         "bounds": {
@@ -896,7 +465,7 @@
         "solid": 9001
       },
       {
-        "clip": "BOSS9_Attack1",
+        "clip": "Attack1",
         "t": 0.30000001192092896,
         "yaw": 0,
         "bounds": {
@@ -908,7 +477,7 @@
         "solid": 8987
       },
       {
-        "clip": "BOSS9_Attack1",
+        "clip": "Attack1",
         "t": 0.45000001788139343,
         "yaw": 0,
         "bounds": {
@@ -920,7 +489,7 @@
         "solid": 8542
       },
       {
-        "clip": "BOSS9_Attack1",
+        "clip": "Attack1",
         "t": 0.6000000238418579,
         "yaw": 0,
         "bounds": {
@@ -932,7 +501,7 @@
         "solid": 8289
       },
       {
-        "clip": "BOSS9_Attack1",
+        "clip": "Attack1",
         "t": 0.7500000298023224,
         "yaw": 0,
         "bounds": {
@@ -944,7 +513,7 @@
         "solid": 9793
       },
       {
-        "clip": "BOSS9_Attack1",
+        "clip": "Attack1",
         "t": 0.9000000357627869,
         "yaw": 0,
         "bounds": {
@@ -956,7 +525,7 @@
         "solid": 9327
       },
       {
-        "clip": "BOSS9_Attack1",
+        "clip": "Attack1",
         "t": 1.0500000417232513,
         "yaw": 0,
         "bounds": {
@@ -968,7 +537,7 @@
         "solid": 9294
       },
       {
-        "clip": "BOSS9_Attack1",
+        "clip": "Attack1",
         "t": 1.2000000476837158,
         "yaw": 0,
         "bounds": {
@@ -980,7 +549,7 @@
         "solid": 9086
       },
       {
-        "clip": "BOSS9_Attack1",
+        "clip": "Attack1",
         "t": 0,
         "yaw": 1.5707963267948966,
         "bounds": {
@@ -992,7 +561,7 @@
         "solid": 12942
       },
       {
-        "clip": "BOSS9_Attack1",
+        "clip": "Attack1",
         "t": 0.15000000596046448,
         "yaw": 1.5707963267948966,
         "bounds": {
@@ -1004,7 +573,7 @@
         "solid": 12641
       },
       {
-        "clip": "BOSS9_Attack1",
+        "clip": "Attack1",
         "t": 0.30000001192092896,
         "yaw": 1.5707963267948966,
         "bounds": {
@@ -1016,7 +585,7 @@
         "solid": 12743
       },
       {
-        "clip": "BOSS9_Attack1",
+        "clip": "Attack1",
         "t": 0.45000001788139343,
         "yaw": 1.5707963267948966,
         "bounds": {
@@ -1028,7 +597,7 @@
         "solid": 11575
       },
       {
-        "clip": "BOSS9_Attack1",
+        "clip": "Attack1",
         "t": 0.6000000238418579,
         "yaw": 1.5707963267948966,
         "bounds": {
@@ -1040,7 +609,7 @@
         "solid": 10899
       },
       {
-        "clip": "BOSS9_Attack1",
+        "clip": "Attack1",
         "t": 0.7500000298023224,
         "yaw": 1.5707963267948966,
         "bounds": {
@@ -1052,7 +621,7 @@
         "solid": 12592
       },
       {
-        "clip": "BOSS9_Attack1",
+        "clip": "Attack1",
         "t": 0.9000000357627869,
         "yaw": 1.5707963267948966,
         "bounds": {
@@ -1064,7 +633,7 @@
         "solid": 12889
       },
       {
-        "clip": "BOSS9_Attack1",
+        "clip": "Attack1",
         "t": 1.0500000417232513,
         "yaw": 1.5707963267948966,
         "bounds": {
@@ -1076,7 +645,7 @@
         "solid": 12625
       },
       {
-        "clip": "BOSS9_Attack1",
+        "clip": "Attack1",
         "t": 1.2000000476837158,
         "yaw": 1.5707963267948966,
         "bounds": {
@@ -1088,7 +657,7 @@
         "solid": 12942
       },
       {
-        "clip": "BOSS9_Attack1",
+        "clip": "Attack1",
         "t": 0,
         "yaw": 3.141592653589793,
         "bounds": {
@@ -1100,7 +669,7 @@
         "solid": 10553
       },
       {
-        "clip": "BOSS9_Attack1",
+        "clip": "Attack1",
         "t": 0.15000000596046448,
         "yaw": 3.141592653589793,
         "bounds": {
@@ -1112,7 +681,7 @@
         "solid": 10313
       },
       {
-        "clip": "BOSS9_Attack1",
+        "clip": "Attack1",
         "t": 0.30000001192092896,
         "yaw": 3.141592653589793,
         "bounds": {
@@ -1124,7 +693,7 @@
         "solid": 10410
       },
       {
-        "clip": "BOSS9_Attack1",
+        "clip": "Attack1",
         "t": 0.45000001788139343,
         "yaw": 3.141592653589793,
         "bounds": {
@@ -1136,7 +705,7 @@
         "solid": 10459
       },
       {
-        "clip": "BOSS9_Attack1",
+        "clip": "Attack1",
         "t": 0.6000000238418579,
         "yaw": 3.141592653589793,
         "bounds": {
@@ -1148,7 +717,7 @@
         "solid": 10646
       },
       {
-        "clip": "BOSS9_Attack1",
+        "clip": "Attack1",
         "t": 0.7500000298023224,
         "yaw": 3.141592653589793,
         "bounds": {
@@ -1160,7 +729,7 @@
         "solid": 10022
       },
       {
-        "clip": "BOSS9_Attack1",
+        "clip": "Attack1",
         "t": 0.9000000357627869,
         "yaw": 3.141592653589793,
         "bounds": {
@@ -1172,7 +741,7 @@
         "solid": 9668
       },
       {
-        "clip": "BOSS9_Attack1",
+        "clip": "Attack1",
         "t": 1.0500000417232513,
         "yaw": 3.141592653589793,
         "bounds": {
@@ -1184,7 +753,7 @@
         "solid": 10439
       },
       {
-        "clip": "BOSS9_Attack1",
+        "clip": "Attack1",
         "t": 1.2000000476837158,
         "yaw": 3.141592653589793,
         "bounds": {
@@ -1196,7 +765,7 @@
         "solid": 10553
       },
       {
-        "clip": "BOSS9_Attack1",
+        "clip": "Attack1",
         "t": 0,
         "yaw": 4.71238898038469,
         "bounds": {
@@ -1208,7 +777,7 @@
         "solid": 13489
       },
       {
-        "clip": "BOSS9_Attack1",
+        "clip": "Attack1",
         "t": 0.15000000596046448,
         "yaw": 4.71238898038469,
         "bounds": {
@@ -1220,7 +789,7 @@
         "solid": 13145
       },
       {
-        "clip": "BOSS9_Attack1",
+        "clip": "Attack1",
         "t": 0.30000001192092896,
         "yaw": 4.71238898038469,
         "bounds": {
@@ -1232,7 +801,7 @@
         "solid": 13255
       },
       {
-        "clip": "BOSS9_Attack1",
+        "clip": "Attack1",
         "t": 0.45000001788139343,
         "yaw": 4.71238898038469,
         "bounds": {
@@ -1244,7 +813,7 @@
         "solid": 13589
       },
       {
-        "clip": "BOSS9_Attack1",
+        "clip": "Attack1",
         "t": 0.6000000238418579,
         "yaw": 4.71238898038469,
         "bounds": {
@@ -1256,7 +825,7 @@
         "solid": 13706
       },
       {
-        "clip": "BOSS9_Attack1",
+        "clip": "Attack1",
         "t": 0.7500000298023224,
         "yaw": 4.71238898038469,
         "bounds": {
@@ -1268,7 +837,7 @@
         "solid": 13078
       },
       {
-        "clip": "BOSS9_Attack1",
+        "clip": "Attack1",
         "t": 0.9000000357627869,
         "yaw": 4.71238898038469,
         "bounds": {
@@ -1280,7 +849,7 @@
         "solid": 13491
       },
       {
-        "clip": "BOSS9_Attack1",
+        "clip": "Attack1",
         "t": 1.0500000417232513,
         "yaw": 4.71238898038469,
         "bounds": {
@@ -1292,7 +861,7 @@
         "solid": 13375
       },
       {
-        "clip": "BOSS9_Attack1",
+        "clip": "Attack1",
         "t": 1.2000000476837158,
         "yaw": 4.71238898038469,
         "bounds": {
@@ -1304,7 +873,7 @@
         "solid": 13489
       },
       {
-        "clip": "BOSS9_Attack2",
+        "clip": "Attack2",
         "t": 0,
         "yaw": 0,
         "bounds": {
@@ -1316,7 +885,7 @@
         "solid": 9086
       },
       {
-        "clip": "BOSS9_Attack2",
+        "clip": "Attack2",
         "t": 0.1875,
         "yaw": 0,
         "bounds": {
@@ -1328,7 +897,7 @@
         "solid": 9101
       },
       {
-        "clip": "BOSS9_Attack2",
+        "clip": "Attack2",
         "t": 0.375,
         "yaw": 0,
         "bounds": {
@@ -1340,7 +909,7 @@
         "solid": 9266
       },
       {
-        "clip": "BOSS9_Attack2",
+        "clip": "Attack2",
         "t": 0.5625,
         "yaw": 0,
         "bounds": {
@@ -1352,7 +921,7 @@
         "solid": 9180
       },
       {
-        "clip": "BOSS9_Attack2",
+        "clip": "Attack2",
         "t": 0.75,
         "yaw": 0,
         "bounds": {
@@ -1364,7 +933,7 @@
         "solid": 10924
       },
       {
-        "clip": "BOSS9_Attack2",
+        "clip": "Attack2",
         "t": 0.9375,
         "yaw": 0,
         "bounds": {
@@ -1376,7 +945,7 @@
         "solid": 8475
       },
       {
-        "clip": "BOSS9_Attack2",
+        "clip": "Attack2",
         "t": 1.125,
         "yaw": 0,
         "bounds": {
@@ -1388,7 +957,7 @@
         "solid": 8411
       },
       {
-        "clip": "BOSS9_Attack2",
+        "clip": "Attack2",
         "t": 1.3125,
         "yaw": 0,
         "bounds": {
@@ -1400,7 +969,7 @@
         "solid": 8967
       },
       {
-        "clip": "BOSS9_Attack2",
+        "clip": "Attack2",
         "t": 1.5,
         "yaw": 0,
         "bounds": {
@@ -1412,7 +981,7 @@
         "solid": 9086
       },
       {
-        "clip": "BOSS9_Attack2",
+        "clip": "Attack2",
         "t": 0,
         "yaw": 1.5707963267948966,
         "bounds": {
@@ -1424,7 +993,7 @@
         "solid": 12942
       },
       {
-        "clip": "BOSS9_Attack2",
+        "clip": "Attack2",
         "t": 0.1875,
         "yaw": 1.5707963267948966,
         "bounds": {
@@ -1436,7 +1005,7 @@
         "solid": 13017
       },
       {
-        "clip": "BOSS9_Attack2",
+        "clip": "Attack2",
         "t": 0.375,
         "yaw": 1.5707963267948966,
         "bounds": {
@@ -1448,7 +1017,7 @@
         "solid": 13074
       },
       {
-        "clip": "BOSS9_Attack2",
+        "clip": "Attack2",
         "t": 0.5625,
         "yaw": 1.5707963267948966,
         "bounds": {
@@ -1460,7 +1029,7 @@
         "solid": 12309
       },
       {
-        "clip": "BOSS9_Attack2",
+        "clip": "Attack2",
         "t": 0.75,
         "yaw": 1.5707963267948966,
         "bounds": {
@@ -1472,7 +1041,7 @@
         "solid": 12242
       },
       {
-        "clip": "BOSS9_Attack2",
+        "clip": "Attack2",
         "t": 0.9375,
         "yaw": 1.5707963267948966,
         "bounds": {
@@ -1484,7 +1053,7 @@
         "solid": 11996
       },
       {
-        "clip": "BOSS9_Attack2",
+        "clip": "Attack2",
         "t": 1.125,
         "yaw": 1.5707963267948966,
         "bounds": {
@@ -1496,7 +1065,7 @@
         "solid": 13076
       },
       {
-        "clip": "BOSS9_Attack2",
+        "clip": "Attack2",
         "t": 1.3125,
         "yaw": 1.5707963267948966,
         "bounds": {
@@ -1508,7 +1077,7 @@
         "solid": 13255
       },
       {
-        "clip": "BOSS9_Attack2",
+        "clip": "Attack2",
         "t": 1.5,
         "yaw": 1.5707963267948966,
         "bounds": {
@@ -1520,7 +1089,7 @@
         "solid": 12942
       },
       {
-        "clip": "BOSS9_Attack2",
+        "clip": "Attack2",
         "t": 0,
         "yaw": 3.141592653589793,
         "bounds": {
@@ -1532,7 +1101,7 @@
         "solid": 10553
       },
       {
-        "clip": "BOSS9_Attack2",
+        "clip": "Attack2",
         "t": 0.1875,
         "yaw": 3.141592653589793,
         "bounds": {
@@ -1544,7 +1113,7 @@
         "solid": 11038
       },
       {
-        "clip": "BOSS9_Attack2",
+        "clip": "Attack2",
         "t": 0.375,
         "yaw": 3.141592653589793,
         "bounds": {
@@ -1556,7 +1125,7 @@
         "solid": 11196
       },
       {
-        "clip": "BOSS9_Attack2",
+        "clip": "Attack2",
         "t": 0.5625,
         "yaw": 3.141592653589793,
         "bounds": {
@@ -1568,7 +1137,7 @@
         "solid": 13553
       },
       {
-        "clip": "BOSS9_Attack2",
+        "clip": "Attack2",
         "t": 0.75,
         "yaw": 3.141592653589793,
         "bounds": {
@@ -1580,7 +1149,7 @@
         "solid": 13349
       },
       {
-        "clip": "BOSS9_Attack2",
+        "clip": "Attack2",
         "t": 0.9375,
         "yaw": 3.141592653589793,
         "bounds": {
@@ -1592,7 +1161,7 @@
         "solid": 12316
       },
       {
-        "clip": "BOSS9_Attack2",
+        "clip": "Attack2",
         "t": 1.125,
         "yaw": 3.141592653589793,
         "bounds": {
@@ -1604,7 +1173,7 @@
         "solid": 9030
       },
       {
-        "clip": "BOSS9_Attack2",
+        "clip": "Attack2",
         "t": 1.3125,
         "yaw": 3.141592653589793,
         "bounds": {
@@ -1616,7 +1185,7 @@
         "solid": 9871
       },
       {
-        "clip": "BOSS9_Attack2",
+        "clip": "Attack2",
         "t": 1.5,
         "yaw": 3.141592653589793,
         "bounds": {
@@ -1628,7 +1197,7 @@
         "solid": 10553
       },
       {
-        "clip": "BOSS9_Attack2",
+        "clip": "Attack2",
         "t": 0,
         "yaw": 4.71238898038469,
         "bounds": {
@@ -1640,7 +1209,7 @@
         "solid": 13489
       },
       {
-        "clip": "BOSS9_Attack2",
+        "clip": "Attack2",
         "t": 0.1875,
         "yaw": 4.71238898038469,
         "bounds": {
@@ -1652,7 +1221,7 @@
         "solid": 13474
       },
       {
-        "clip": "BOSS9_Attack2",
+        "clip": "Attack2",
         "t": 0.375,
         "yaw": 4.71238898038469,
         "bounds": {
@@ -1664,7 +1233,7 @@
         "solid": 13243
       },
       {
-        "clip": "BOSS9_Attack2",
+        "clip": "Attack2",
         "t": 0.5625,
         "yaw": 4.71238898038469,
         "bounds": {
@@ -1676,7 +1245,7 @@
         "solid": 13328
       },
       {
-        "clip": "BOSS9_Attack2",
+        "clip": "Attack2",
         "t": 0.75,
         "yaw": 4.71238898038469,
         "bounds": {
@@ -1688,7 +1257,7 @@
         "solid": 12697
       },
       {
-        "clip": "BOSS9_Attack2",
+        "clip": "Attack2",
         "t": 0.9375,
         "yaw": 4.71238898038469,
         "bounds": {
@@ -1700,7 +1269,7 @@
         "solid": 12507
       },
       {
-        "clip": "BOSS9_Attack2",
+        "clip": "Attack2",
         "t": 1.125,
         "yaw": 4.71238898038469,
         "bounds": {
@@ -1712,7 +1281,7 @@
         "solid": 13433
       },
       {
-        "clip": "BOSS9_Attack2",
+        "clip": "Attack2",
         "t": 1.3125,
         "yaw": 4.71238898038469,
         "bounds": {
@@ -1724,7 +1293,7 @@
         "solid": 13591
       },
       {
-        "clip": "BOSS9_Attack2",
+        "clip": "Attack2",
         "t": 1.5,
         "yaw": 4.71238898038469,
         "bounds": {
@@ -1736,7 +1305,7 @@
         "solid": 13489
       },
       {
-        "clip": "BOSS9_Attack3",
+        "clip": "Attack3",
         "t": 0,
         "yaw": 0,
         "bounds": {
@@ -1748,7 +1317,7 @@
         "solid": 9086
       },
       {
-        "clip": "BOSS9_Attack3",
+        "clip": "Attack3",
         "t": 0.1875,
         "yaw": 0,
         "bounds": {
@@ -1760,7 +1329,7 @@
         "solid": 9037
       },
       {
-        "clip": "BOSS9_Attack3",
+        "clip": "Attack3",
         "t": 0.375,
         "yaw": 0,
         "bounds": {
@@ -1772,7 +1341,7 @@
         "solid": 8393
       },
       {
-        "clip": "BOSS9_Attack3",
+        "clip": "Attack3",
         "t": 0.5625,
         "yaw": 0,
         "bounds": {
@@ -1784,7 +1353,7 @@
         "solid": 9078
       },
       {
-        "clip": "BOSS9_Attack3",
+        "clip": "Attack3",
         "t": 0.75,
         "yaw": 0,
         "bounds": {
@@ -1796,7 +1365,7 @@
         "solid": 8126
       },
       {
-        "clip": "BOSS9_Attack3",
+        "clip": "Attack3",
         "t": 0.9375,
         "yaw": 0,
         "bounds": {
@@ -1808,7 +1377,7 @@
         "solid": 7955
       },
       {
-        "clip": "BOSS9_Attack3",
+        "clip": "Attack3",
         "t": 1.125,
         "yaw": 0,
         "bounds": {
@@ -1820,7 +1389,7 @@
         "solid": 7902
       },
       {
-        "clip": "BOSS9_Attack3",
+        "clip": "Attack3",
         "t": 1.3125,
         "yaw": 0,
         "bounds": {
@@ -1832,7 +1401,7 @@
         "solid": 8543
       },
       {
-        "clip": "BOSS9_Attack3",
+        "clip": "Attack3",
         "t": 1.5,
         "yaw": 0,
         "bounds": {
@@ -1844,7 +1413,7 @@
         "solid": 9086
       },
       {
-        "clip": "BOSS9_Attack3",
+        "clip": "Attack3",
         "t": 0,
         "yaw": 1.5707963267948966,
         "bounds": {
@@ -1856,7 +1425,7 @@
         "solid": 12942
       },
       {
-        "clip": "BOSS9_Attack3",
+        "clip": "Attack3",
         "t": 0.1875,
         "yaw": 1.5707963267948966,
         "bounds": {
@@ -1868,7 +1437,7 @@
         "solid": 12323
       },
       {
-        "clip": "BOSS9_Attack3",
+        "clip": "Attack3",
         "t": 0.375,
         "yaw": 1.5707963267948966,
         "bounds": {
@@ -1880,7 +1449,7 @@
         "solid": 11024
       },
       {
-        "clip": "BOSS9_Attack3",
+        "clip": "Attack3",
         "t": 0.5625,
         "yaw": 1.5707963267948966,
         "bounds": {
@@ -1892,7 +1461,7 @@
         "solid": 12212
       },
       {
-        "clip": "BOSS9_Attack3",
+        "clip": "Attack3",
         "t": 0.75,
         "yaw": 1.5707963267948966,
         "bounds": {
@@ -1904,7 +1473,7 @@
         "solid": 13019
       },
       {
-        "clip": "BOSS9_Attack3",
+        "clip": "Attack3",
         "t": 0.9375,
         "yaw": 1.5707963267948966,
         "bounds": {
@@ -1916,7 +1485,7 @@
         "solid": 12182
       },
       {
-        "clip": "BOSS9_Attack3",
+        "clip": "Attack3",
         "t": 1.125,
         "yaw": 1.5707963267948966,
         "bounds": {
@@ -1928,7 +1497,7 @@
         "solid": 12561
       },
       {
-        "clip": "BOSS9_Attack3",
+        "clip": "Attack3",
         "t": 1.3125,
         "yaw": 1.5707963267948966,
         "bounds": {
@@ -1940,7 +1509,7 @@
         "solid": 13114
       },
       {
-        "clip": "BOSS9_Attack3",
+        "clip": "Attack3",
         "t": 1.5,
         "yaw": 1.5707963267948966,
         "bounds": {
@@ -1952,7 +1521,7 @@
         "solid": 12942
       },
       {
-        "clip": "BOSS9_Attack3",
+        "clip": "Attack3",
         "t": 0,
         "yaw": 3.141592653589793,
         "bounds": {
@@ -1964,7 +1533,7 @@
         "solid": 10553
       },
       {
-        "clip": "BOSS9_Attack3",
+        "clip": "Attack3",
         "t": 0.1875,
         "yaw": 3.141592653589793,
         "bounds": {
@@ -1976,7 +1545,7 @@
         "solid": 10260
       },
       {
-        "clip": "BOSS9_Attack3",
+        "clip": "Attack3",
         "t": 0.375,
         "yaw": 3.141592653589793,
         "bounds": {
@@ -1988,7 +1557,7 @@
         "solid": 10658
       },
       {
-        "clip": "BOSS9_Attack3",
+        "clip": "Attack3",
         "t": 0.5625,
         "yaw": 3.141592653589793,
         "bounds": {
@@ -2000,7 +1569,7 @@
         "solid": 9982
       },
       {
-        "clip": "BOSS9_Attack3",
+        "clip": "Attack3",
         "t": 0.75,
         "yaw": 3.141592653589793,
         "bounds": {
@@ -2012,7 +1581,7 @@
         "solid": 9154
       },
       {
-        "clip": "BOSS9_Attack3",
+        "clip": "Attack3",
         "t": 0.9375,
         "yaw": 3.141592653589793,
         "bounds": {
@@ -2024,7 +1593,7 @@
         "solid": 10561
       },
       {
-        "clip": "BOSS9_Attack3",
+        "clip": "Attack3",
         "t": 1.125,
         "yaw": 3.141592653589793,
         "bounds": {
@@ -2036,7 +1605,7 @@
         "solid": 10487
       },
       {
-        "clip": "BOSS9_Attack3",
+        "clip": "Attack3",
         "t": 1.3125,
         "yaw": 3.141592653589793,
         "bounds": {
@@ -2048,7 +1617,7 @@
         "solid": 10483
       },
       {
-        "clip": "BOSS9_Attack3",
+        "clip": "Attack3",
         "t": 1.5,
         "yaw": 3.141592653589793,
         "bounds": {
@@ -2060,7 +1629,7 @@
         "solid": 10553
       },
       {
-        "clip": "BOSS9_Attack3",
+        "clip": "Attack3",
         "t": 0,
         "yaw": 4.71238898038469,
         "bounds": {
@@ -2072,7 +1641,7 @@
         "solid": 13489
       },
       {
-        "clip": "BOSS9_Attack3",
+        "clip": "Attack3",
         "t": 0.1875,
         "yaw": 4.71238898038469,
         "bounds": {
@@ -2084,7 +1653,7 @@
         "solid": 13336
       },
       {
-        "clip": "BOSS9_Attack3",
+        "clip": "Attack3",
         "t": 0.375,
         "yaw": 4.71238898038469,
         "bounds": {
@@ -2096,7 +1665,7 @@
         "solid": 13868
       },
       {
-        "clip": "BOSS9_Attack3",
+        "clip": "Attack3",
         "t": 0.5625,
         "yaw": 4.71238898038469,
         "bounds": {
@@ -2108,7 +1677,7 @@
         "solid": 12127
       },
       {
-        "clip": "BOSS9_Attack3",
+        "clip": "Attack3",
         "t": 0.75,
         "yaw": 4.71238898038469,
         "bounds": {
@@ -2120,7 +1689,7 @@
         "solid": 12811
       },
       {
-        "clip": "BOSS9_Attack3",
+        "clip": "Attack3",
         "t": 0.9375,
         "yaw": 4.71238898038469,
         "bounds": {
@@ -2132,7 +1701,7 @@
         "solid": 12915
       },
       {
-        "clip": "BOSS9_Attack3",
+        "clip": "Attack3",
         "t": 1.125,
         "yaw": 4.71238898038469,
         "bounds": {
@@ -2144,7 +1713,7 @@
         "solid": 13123
       },
       {
-        "clip": "BOSS9_Attack3",
+        "clip": "Attack3",
         "t": 1.3125,
         "yaw": 4.71238898038469,
         "bounds": {
@@ -2156,7 +1725,7 @@
         "solid": 13505
       },
       {
-        "clip": "BOSS9_Attack3",
+        "clip": "Attack3",
         "t": 1.5,
         "yaw": 4.71238898038469,
         "bounds": {
@@ -2168,7 +1737,7 @@
         "solid": 13489
       },
       {
-        "clip": "BOSS9_Death",
+        "clip": "Die",
         "t": 0,
         "yaw": 0,
         "bounds": {
@@ -2180,7 +1749,7 @@
         "solid": 9086
       },
       {
-        "clip": "BOSS9_Death",
+        "clip": "Die",
         "t": 0.5,
         "yaw": 0,
         "bounds": {
@@ -2192,7 +1761,7 @@
         "solid": 8427
       },
       {
-        "clip": "BOSS9_Death",
+        "clip": "Die",
         "t": 1,
         "yaw": 0,
         "bounds": {
@@ -2204,7 +1773,7 @@
         "solid": 8432
       },
       {
-        "clip": "BOSS9_Death",
+        "clip": "Die",
         "t": 1.5,
         "yaw": 0,
         "bounds": {
@@ -2216,7 +1785,7 @@
         "solid": 8474
       },
       {
-        "clip": "BOSS9_Death",
+        "clip": "Die",
         "t": 2,
         "yaw": 0,
         "bounds": {
@@ -2228,7 +1797,7 @@
         "solid": 8682
       },
       {
-        "clip": "BOSS9_Death",
+        "clip": "Die",
         "t": 2.5,
         "yaw": 0,
         "bounds": {
@@ -2240,7 +1809,7 @@
         "solid": 9336
       },
       {
-        "clip": "BOSS9_Death",
+        "clip": "Die",
         "t": 3,
         "yaw": 0,
         "bounds": {
@@ -2252,7 +1821,7 @@
         "solid": 9521
       },
       {
-        "clip": "BOSS9_Death",
+        "clip": "Die",
         "t": 3.5,
         "yaw": 0,
         "bounds": {
@@ -2264,7 +1833,7 @@
         "solid": 9504
       },
       {
-        "clip": "BOSS9_Death",
+        "clip": "Die",
         "t": 4,
         "yaw": 0,
         "bounds": {
@@ -2276,7 +1845,7 @@
         "solid": 9504
       },
       {
-        "clip": "BOSS9_Death",
+        "clip": "Die",
         "t": 0,
         "yaw": 1.5707963267948966,
         "bounds": {
@@ -2288,7 +1857,7 @@
         "solid": 12942
       },
       {
-        "clip": "BOSS9_Death",
+        "clip": "Die",
         "t": 0.5,
         "yaw": 1.5707963267948966,
         "bounds": {
@@ -2300,7 +1869,7 @@
         "solid": 13349
       },
       {
-        "clip": "BOSS9_Death",
+        "clip": "Die",
         "t": 1,
         "yaw": 1.5707963267948966,
         "bounds": {
@@ -2312,7 +1881,7 @@
         "solid": 13346
       },
       {
-        "clip": "BOSS9_Death",
+        "clip": "Die",
         "t": 1.5,
         "yaw": 1.5707963267948966,
         "bounds": {
@@ -2324,7 +1893,7 @@
         "solid": 12762
       },
       {
-        "clip": "BOSS9_Death",
+        "clip": "Die",
         "t": 2,
         "yaw": 1.5707963267948966,
         "bounds": {
@@ -2336,7 +1905,7 @@
         "solid": 11884
       },
       {
-        "clip": "BOSS9_Death",
+        "clip": "Die",
         "t": 2.5,
         "yaw": 1.5707963267948966,
         "bounds": {
@@ -2348,7 +1917,7 @@
         "solid": 10213
       },
       {
-        "clip": "BOSS9_Death",
+        "clip": "Die",
         "t": 3,
         "yaw": 1.5707963267948966,
         "bounds": {
@@ -2360,7 +1929,7 @@
         "solid": 10469
       },
       {
-        "clip": "BOSS9_Death",
+        "clip": "Die",
         "t": 3.5,
         "yaw": 1.5707963267948966,
         "bounds": {
@@ -2372,7 +1941,7 @@
         "solid": 10331
       },
       {
-        "clip": "BOSS9_Death",
+        "clip": "Die",
         "t": 4,
         "yaw": 1.5707963267948966,
         "bounds": {
@@ -2384,7 +1953,7 @@
         "solid": 10330
       },
       {
-        "clip": "BOSS9_Death",
+        "clip": "Die",
         "t": 0,
         "yaw": 3.141592653589793,
         "bounds": {
@@ -2396,7 +1965,7 @@
         "solid": 10553
       },
       {
-        "clip": "BOSS9_Death",
+        "clip": "Die",
         "t": 0.5,
         "yaw": 3.141592653589793,
         "bounds": {
@@ -2408,7 +1977,7 @@
         "solid": 10536
       },
       {
-        "clip": "BOSS9_Death",
+        "clip": "Die",
         "t": 1,
         "yaw": 3.141592653589793,
         "bounds": {
@@ -2420,7 +1989,7 @@
         "solid": 10551
       },
       {
-        "clip": "BOSS9_Death",
+        "clip": "Die",
         "t": 1.5,
         "yaw": 3.141592653589793,
         "bounds": {
@@ -2432,7 +2001,7 @@
         "solid": 9878
       },
       {
-        "clip": "BOSS9_Death",
+        "clip": "Die",
         "t": 2,
         "yaw": 3.141592653589793,
         "bounds": {
@@ -2444,7 +2013,7 @@
         "solid": 8330
       },
       {
-        "clip": "BOSS9_Death",
+        "clip": "Die",
         "t": 2.5,
         "yaw": 3.141592653589793,
         "bounds": {
@@ -2456,7 +2025,7 @@
         "solid": 9257
       },
       {
-        "clip": "BOSS9_Death",
+        "clip": "Die",
         "t": 3,
         "yaw": 3.141592653589793,
         "bounds": {
@@ -2468,7 +2037,7 @@
         "solid": 9240
       },
       {
-        "clip": "BOSS9_Death",
+        "clip": "Die",
         "t": 3.5,
         "yaw": 3.141592653589793,
         "bounds": {
@@ -2480,7 +2049,7 @@
         "solid": 9182
       },
       {
-        "clip": "BOSS9_Death",
+        "clip": "Die",
         "t": 4,
         "yaw": 3.141592653589793,
         "bounds": {
@@ -2492,7 +2061,7 @@
         "solid": 9186
       },
       {
-        "clip": "BOSS9_Death",
+        "clip": "Die",
         "t": 0,
         "yaw": 4.71238898038469,
         "bounds": {
@@ -2504,7 +2073,7 @@
         "solid": 13489
       },
       {
-        "clip": "BOSS9_Death",
+        "clip": "Die",
         "t": 0.5,
         "yaw": 4.71238898038469,
         "bounds": {
@@ -2516,7 +2085,7 @@
         "solid": 14126
       },
       {
-        "clip": "BOSS9_Death",
+        "clip": "Die",
         "t": 1,
         "yaw": 4.71238898038469,
         "bounds": {
@@ -2528,7 +2097,7 @@
         "solid": 14135
       },
       {
-        "clip": "BOSS9_Death",
+        "clip": "Die",
         "t": 1.5,
         "yaw": 4.71238898038469,
         "bounds": {
@@ -2540,7 +2109,7 @@
         "solid": 13008
       },
       {
-        "clip": "BOSS9_Death",
+        "clip": "Die",
         "t": 2,
         "yaw": 4.71238898038469,
         "bounds": {
@@ -2552,7 +2121,7 @@
         "solid": 9196
       },
       {
-        "clip": "BOSS9_Death",
+        "clip": "Die",
         "t": 2.5,
         "yaw": 4.71238898038469,
         "bounds": {
@@ -2564,7 +2133,7 @@
         "solid": 9626
       },
       {
-        "clip": "BOSS9_Death",
+        "clip": "Die",
         "t": 3,
         "yaw": 4.71238898038469,
         "bounds": {
@@ -2576,7 +2145,7 @@
         "solid": 9546
       },
       {
-        "clip": "BOSS9_Death",
+        "clip": "Die",
         "t": 3.5,
         "yaw": 4.71238898038469,
         "bounds": {
@@ -2588,7 +2157,7 @@
         "solid": 9545
       },
       {
-        "clip": "BOSS9_Death",
+        "clip": "Die",
         "t": 4,
         "yaw": 4.71238898038469,
         "bounds": {
@@ -2600,24 +2169,29 @@
         "solid": 9545
       }
     ],
-    "count": 216,
+    "count": 180,
     "attacks": [
       {
-        "clip": "BOSS9_Attack1",
+        "clip": "Attack1",
         "speed": 4.235294285942526,
         "seconds": 0.2833343333333333
       },
       {
-        "clip": "BOSS9_Attack2",
+        "clip": "Attack2",
         "speed": 5.294117647058823,
         "seconds": 0.2833343333333333
       },
       {
-        "clip": "BOSS9_Attack3",
+        "clip": "Attack3",
         "speed": 5.294117647058823,
         "seconds": 0.2833343333333333
       }
     ],
+    "idle": {
+      "clip": "Walk",
+      "time": 0,
+      "paused": true
+    },
     "death": {
       "time": 4,
       "paused": true,
@@ -2663,6 +2237,13 @@
         }
       },
       {
+        "line": "maxstats",
+        "result": {
+          "ok": true,
+          "message": "測試基準組：攻速 5（上限）、冷卻縮減 60%（上限）、命中 999（statset clear 可清除）"
+        }
+      },
+      {
         "line": "damage 100%",
         "result": {
           "ok": true,
@@ -2673,17 +2254,16 @@
     "entered": true,
     "seen": [
       "Walk",
-      "Idle",
-      "BOSS9_Attack1",
-      "BOSS9_Attack2",
-      "BOSS9_Attack3"
+      "Attack1",
+      "Attack2",
+      "Attack3"
     ],
     "states": [
       {
-        "at": 1795711024430,
+        "at": 1795712354146,
         "id": "tb-float",
-        "x": 449,
-        "y": 0,
+        "x": 444,
+        "y": 60,
         "state": "entering",
         "lunge": 0,
         "magic": true,
@@ -2694,10 +2274,94 @@
         "clip": "Walk"
       },
       {
-        "at": 1795711024533,
+        "at": 1795712354253,
         "id": "tb-float",
-        "x": 449,
-        "y": 0,
+        "x": 444,
+        "y": 60,
+        "state": "idle",
+        "lunge": 0,
+        "magic": true,
+        "npc": "tower_boss_9",
+        "sheet": "",
+        "anim": "idle",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1795712354364,
+        "id": "tb-float",
+        "x": 444,
+        "y": 60,
+        "state": "idle",
+        "lunge": 0,
+        "magic": true,
+        "npc": "tower_boss_9",
+        "sheet": "",
+        "anim": "idle",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1795712354465,
+        "id": "tb-float",
+        "x": 444,
+        "y": 60,
+        "state": "idle",
+        "lunge": 0,
+        "magic": true,
+        "npc": "tower_boss_9",
+        "sheet": "",
+        "anim": "idle",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1795712354583,
+        "id": "tb-float",
+        "x": 444,
+        "y": 60,
+        "state": "idle",
+        "lunge": 0,
+        "magic": true,
+        "npc": "tower_boss_9",
+        "sheet": "",
+        "anim": "idle",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1795712354692,
+        "id": "tb-float",
+        "x": 444,
+        "y": 60,
+        "state": "idle",
+        "lunge": 0,
+        "magic": true,
+        "npc": "tower_boss_9",
+        "sheet": "",
+        "anim": "idle",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1795712354800,
+        "id": "tb-float",
+        "x": 444,
+        "y": 60,
+        "state": "idle",
+        "lunge": 0,
+        "magic": true,
+        "npc": "tower_boss_9",
+        "sheet": "",
+        "anim": "idle",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1795712354905,
+        "id": "tb-float",
+        "x": 440,
+        "y": 60,
         "state": "idle",
         "lunge": 0,
         "magic": true,
@@ -2708,122 +2372,10 @@
         "clip": "Walk"
       },
       {
-        "at": 1795711024648,
-        "id": "tb-float",
-        "x": 449,
-        "y": 0,
-        "state": "idle",
-        "lunge": 0,
-        "magic": true,
-        "npc": "tower_boss_9",
-        "sheet": "",
-        "anim": "idle",
-        "npc3d": true,
-        "clip": "Idle"
-      },
-      {
-        "at": 1795711024752,
-        "id": "tb-float",
-        "x": 449,
-        "y": 0,
-        "state": "idle",
-        "lunge": 0,
-        "magic": true,
-        "npc": "tower_boss_9",
-        "sheet": "",
-        "anim": "idle",
-        "npc3d": true,
-        "clip": "Idle"
-      },
-      {
-        "at": 1795711024860,
-        "id": "tb-float",
-        "x": 449,
-        "y": 0,
-        "state": "idle",
-        "lunge": 0,
-        "magic": true,
-        "npc": "tower_boss_9",
-        "sheet": "",
-        "anim": "idle",
-        "npc3d": true,
-        "clip": "Idle"
-      },
-      {
-        "at": 1795711024968,
-        "id": "tb-float",
-        "x": 449,
-        "y": 0,
-        "state": "idle",
-        "lunge": 0,
-        "magic": true,
-        "npc": "tower_boss_9",
-        "sheet": "",
-        "anim": "idle",
-        "npc3d": true,
-        "clip": "Idle"
-      },
-      {
-        "at": 1795711025075,
-        "id": "tb-float",
-        "x": 449,
-        "y": 0,
-        "state": "idle",
-        "lunge": 0,
-        "magic": true,
-        "npc": "tower_boss_9",
-        "sheet": "",
-        "anim": "idle",
-        "npc3d": true,
-        "clip": "Idle"
-      },
-      {
-        "at": 1795711025184,
-        "id": "tb-float",
-        "x": 449,
-        "y": 0,
-        "state": "idle",
-        "lunge": 0,
-        "magic": true,
-        "npc": "tower_boss_9",
-        "sheet": "",
-        "anim": "idle",
-        "npc3d": true,
-        "clip": "Idle"
-      },
-      {
-        "at": 1795711025297,
-        "id": "tb-float",
-        "x": 449,
-        "y": 0,
-        "state": "idle",
-        "lunge": 0,
-        "magic": true,
-        "npc": "tower_boss_9",
-        "sheet": "",
-        "anim": "idle",
-        "npc3d": true,
-        "clip": "Idle"
-      },
-      {
-        "at": 1795711025403,
-        "id": "tb-float",
-        "x": 442,
-        "y": 0,
-        "state": "idle",
-        "lunge": 0,
-        "magic": true,
-        "npc": "tower_boss_9",
-        "sheet": "",
-        "anim": "walk",
-        "npc3d": true,
-        "clip": "Walk"
-      },
-      {
-        "at": 1795711025512,
+        "at": 1795712355010,
         "id": "tb-float",
         "x": 429,
-        "y": 0,
+        "y": 60,
         "state": "idle",
         "lunge": 0,
         "magic": true,
@@ -2834,10 +2386,10 @@
         "clip": "Walk"
       },
       {
-        "at": 1795711025618,
+        "at": 1795712355124,
         "id": "tb-float",
-        "x": 409,
-        "y": 0,
+        "x": 410,
+        "y": 60,
         "state": "idle",
         "lunge": 0,
         "magic": true,
@@ -2848,10 +2400,10 @@
         "clip": "Walk"
       },
       {
-        "at": 1795711025727,
+        "at": 1795712355233,
         "id": "tb-float",
-        "x": 388,
-        "y": 0,
+        "x": 386,
+        "y": 60,
         "state": "idle",
         "lunge": 0,
         "magic": true,
@@ -2862,10 +2414,10 @@
         "clip": "Walk"
       },
       {
-        "at": 1795711025845,
+        "at": 1795712355352,
         "id": "tb-float",
-        "x": 362,
-        "y": 0,
+        "x": 361,
+        "y": 60,
         "state": "idle",
         "lunge": 0,
         "magic": true,
@@ -2876,10 +2428,10 @@
         "clip": "Walk"
       },
       {
-        "at": 1795711025962,
+        "at": 1795712355471,
         "id": "tb-float",
-        "x": 337,
-        "y": 0,
+        "x": 335,
+        "y": 60,
         "state": "idle",
         "lunge": 0,
         "magic": true,
@@ -2890,10 +2442,10 @@
         "clip": "Walk"
       },
       {
-        "at": 1795711026069,
+        "at": 1795712355585,
         "id": "tb-float",
-        "x": 316,
-        "y": 0,
+        "x": 311,
+        "y": 60,
         "state": "idle",
         "lunge": 0,
         "magic": true,
@@ -2904,10 +2456,10 @@
         "clip": "Walk"
       },
       {
-        "at": 1795711026179,
+        "at": 1795712355692,
         "id": "tb-float",
-        "x": 296,
-        "y": 0,
+        "x": 292,
+        "y": 60,
         "state": "idle",
         "lunge": 0,
         "magic": true,
@@ -2918,24 +2470,24 @@
         "clip": "Walk"
       },
       {
-        "at": 1795711026292,
-        "id": "tb-float",
-        "x": 282,
-        "y": 0,
-        "state": "idle",
-        "lunge": 0,
-        "magic": true,
-        "npc": "tower_boss_9",
-        "sheet": "",
-        "anim": "walk",
-        "npc3d": true,
-        "clip": "Walk"
-      },
-      {
-        "at": 1795711026395,
+        "at": 1795712355806,
         "id": "tb-float",
         "x": 276,
-        "y": 0,
+        "y": 60,
+        "state": "idle",
+        "lunge": 0,
+        "magic": true,
+        "npc": "tower_boss_9",
+        "sheet": "",
+        "anim": "walk",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1795712355912,
+        "id": "tb-float",
+        "x": 272,
+        "y": 60,
         "state": "idle",
         "lunge": 0,
         "magic": true,
@@ -2943,13 +2495,13 @@
         "sheet": "",
         "anim": "idle",
         "npc3d": true,
-        "clip": "Idle"
+        "clip": "Walk"
       },
       {
-        "at": 1795711026504,
+        "at": 1795712356026,
         "id": "tb-float",
-        "x": 276,
-        "y": 0,
+        "x": 272,
+        "y": 60,
         "state": "idle",
         "lunge": 0,
         "magic": true,
@@ -2957,13 +2509,13 @@
         "sheet": "",
         "anim": "cast",
         "npc3d": true,
-        "clip": "BOSS9_Attack1"
+        "clip": "Attack1"
       },
       {
-        "at": 1795711026612,
+        "at": 1795712356127,
         "id": "tb-float",
-        "x": 276,
-        "y": 0,
+        "x": 272,
+        "y": 60,
         "state": "idle",
         "lunge": 0,
         "magic": true,
@@ -2971,13 +2523,13 @@
         "sheet": "",
         "anim": "cast",
         "npc3d": true,
-        "clip": "BOSS9_Attack1"
+        "clip": "Attack1"
       },
       {
-        "at": 1795711026721,
+        "at": 1795712356248,
         "id": "tb-float",
-        "x": 276,
-        "y": 0,
+        "x": 272,
+        "y": 60,
         "state": "idle",
         "lunge": 0,
         "magic": true,
@@ -2985,13 +2537,13 @@
         "sheet": "",
         "anim": "cast",
         "npc3d": true,
-        "clip": "BOSS9_Attack1"
+        "clip": "Attack1"
       },
       {
-        "at": 1795711026832,
+        "at": 1795712356367,
         "id": "tb-float",
-        "x": 276,
-        "y": 0,
+        "x": 272,
+        "y": 60,
         "state": "idle",
         "lunge": 0,
         "magic": true,
@@ -2999,13 +2551,13 @@
         "sheet": "",
         "anim": "cast",
         "npc3d": true,
-        "clip": "BOSS9_Attack1"
+        "clip": "Attack1"
       },
       {
-        "at": 1795711026938,
+        "at": 1795712356475,
         "id": "tb-float",
-        "x": 276,
-        "y": 0,
+        "x": 272,
+        "y": 60,
         "state": "idle",
         "lunge": 0,
         "magic": true,
@@ -3013,13 +2565,13 @@
         "sheet": "",
         "anim": "cast",
         "npc3d": true,
-        "clip": "BOSS9_Attack1"
+        "clip": "Attack1"
       },
       {
-        "at": 1795711027046,
+        "at": 1795712356587,
         "id": "tb-float",
-        "x": 276,
-        "y": 0,
+        "x": 272,
+        "y": 60,
         "state": "idle",
         "lunge": 0,
         "magic": true,
@@ -3027,13 +2579,13 @@
         "sheet": "",
         "anim": "cast",
         "npc3d": true,
-        "clip": "BOSS9_Attack1"
+        "clip": "Attack1"
       },
       {
-        "at": 1795711027157,
+        "at": 1795712356693,
         "id": "tb-float",
-        "x": 276,
-        "y": 0,
+        "x": 272,
+        "y": 60,
         "state": "idle",
         "lunge": 0,
         "magic": true,
@@ -3041,13 +2593,13 @@
         "sheet": "",
         "anim": "cast",
         "npc3d": true,
-        "clip": "BOSS9_Attack1"
+        "clip": "Attack1"
       },
       {
-        "at": 1795711027266,
+        "at": 1795712357066,
         "id": "tb-float",
-        "x": 276,
-        "y": 0,
+        "x": 272,
+        "y": 60,
         "state": "idle",
         "lunge": 0,
         "magic": true,
@@ -3055,13 +2607,13 @@
         "sheet": "",
         "anim": "cast",
         "npc3d": true,
-        "clip": "BOSS9_Attack1"
+        "clip": "Attack1"
       },
       {
-        "at": 1795711027374,
+        "at": 1795712357168,
         "id": "tb-float",
-        "x": 276,
-        "y": 0,
+        "x": 272,
+        "y": 60,
         "state": "idle",
         "lunge": 0,
         "magic": true,
@@ -3069,83 +2621,13 @@
         "sheet": "",
         "anim": "cast",
         "npc3d": true,
-        "clip": "BOSS9_Attack1"
+        "clip": "Attack1"
       },
       {
-        "at": 1795711027484,
+        "at": 1795712357277,
         "id": "tb-float",
-        "x": 276,
-        "y": 0,
-        "state": "idle",
-        "lunge": 0,
-        "magic": true,
-        "npc": "tower_boss_9",
-        "sheet": "",
-        "anim": "cast",
-        "npc3d": true,
-        "clip": "BOSS9_Attack1"
-      },
-      {
-        "at": 1795711027590,
-        "id": "tb-float",
-        "x": 276,
-        "y": 0,
-        "state": "idle",
-        "lunge": 0,
-        "magic": true,
-        "npc": "tower_boss_9",
-        "sheet": "",
-        "anim": "cast",
-        "npc3d": true,
-        "clip": "BOSS9_Attack1"
-      },
-      {
-        "at": 1795711027700,
-        "id": "tb-float",
-        "x": 276,
-        "y": 0,
-        "state": "idle",
-        "lunge": 0,
-        "magic": true,
-        "npc": "tower_boss_9",
-        "sheet": "",
-        "anim": "cast",
-        "npc3d": true,
-        "clip": "BOSS9_Attack1"
-      },
-      {
-        "at": 1795711027806,
-        "id": "tb-float",
-        "x": 276,
-        "y": 0,
-        "state": "idle",
-        "lunge": 0,
-        "magic": true,
-        "npc": "tower_boss_9",
-        "sheet": "",
-        "anim": "cast",
-        "npc3d": true,
-        "clip": "BOSS9_Attack1"
-      },
-      {
-        "at": 1795711027916,
-        "id": "tb-float",
-        "x": 276,
-        "y": 0,
-        "state": "idle",
-        "lunge": 0,
-        "magic": true,
-        "npc": "tower_boss_9",
-        "sheet": "",
-        "anim": "cast",
-        "npc3d": true,
-        "clip": "BOSS9_Attack1"
-      },
-      {
-        "at": 1795711028029,
-        "id": "tb-float",
-        "x": 276,
-        "y": 0,
+        "x": 272,
+        "y": 60,
         "state": "idle",
         "lunge": 0,
         "magic": true,
@@ -3153,13 +2635,13 @@
         "sheet": "",
         "anim": "idle",
         "npc3d": true,
-        "clip": "Idle"
+        "clip": "Walk"
       },
       {
-        "at": 1795711028135,
+        "at": 1795712357390,
         "id": "tb-float",
-        "x": 276,
-        "y": 0,
+        "x": 272,
+        "y": 60,
         "state": "idle",
         "lunge": 0,
         "magic": true,
@@ -3167,13 +2649,13 @@
         "sheet": "",
         "anim": "cast",
         "npc3d": true,
-        "clip": "BOSS9_Attack2"
+        "clip": "Attack2"
       },
       {
-        "at": 1795711028240,
+        "at": 1795712357503,
         "id": "tb-float",
-        "x": 276,
-        "y": 0,
+        "x": 272,
+        "y": 60,
         "state": "idle",
         "lunge": 0,
         "magic": true,
@@ -3181,13 +2663,13 @@
         "sheet": "",
         "anim": "cast",
         "npc3d": true,
-        "clip": "BOSS9_Attack2"
+        "clip": "Attack2"
       },
       {
-        "at": 1795711028356,
+        "at": 1795712357615,
         "id": "tb-float",
-        "x": 276,
-        "y": 0,
+        "x": 272,
+        "y": 60,
         "state": "idle",
         "lunge": 0,
         "magic": true,
@@ -3195,13 +2677,13 @@
         "sheet": "",
         "anim": "cast",
         "npc3d": true,
-        "clip": "BOSS9_Attack2"
+        "clip": "Attack2"
       },
       {
-        "at": 1795711028462,
+        "at": 1795712357735,
         "id": "tb-float",
-        "x": 276,
-        "y": 0,
+        "x": 272,
+        "y": 60,
         "state": "idle",
         "lunge": 0,
         "magic": true,
@@ -3209,13 +2691,13 @@
         "sheet": "",
         "anim": "cast",
         "npc3d": true,
-        "clip": "BOSS9_Attack2"
+        "clip": "Attack2"
       },
       {
-        "at": 1795711028570,
+        "at": 1795712357853,
         "id": "tb-float",
-        "x": 276,
-        "y": 0,
+        "x": 272,
+        "y": 60,
         "state": "idle",
         "lunge": 0,
         "magic": true,
@@ -3223,13 +2705,13 @@
         "sheet": "",
         "anim": "cast",
         "npc3d": true,
-        "clip": "BOSS9_Attack2"
+        "clip": "Attack2"
       },
       {
-        "at": 1795711028678,
+        "at": 1795712357970,
         "id": "tb-float",
-        "x": 276,
-        "y": 0,
+        "x": 272,
+        "y": 60,
         "state": "idle",
         "lunge": 0,
         "magic": true,
@@ -3237,97 +2719,13 @@
         "sheet": "",
         "anim": "cast",
         "npc3d": true,
-        "clip": "BOSS9_Attack2"
+        "clip": "Attack3"
       },
       {
-        "at": 1795711028790,
+        "at": 1795712359686,
         "id": "tb-float",
-        "x": 276,
-        "y": 0,
-        "state": "idle",
-        "lunge": 0,
-        "magic": true,
-        "npc": "tower_boss_9",
-        "sheet": "",
-        "anim": "cast",
-        "npc3d": true,
-        "clip": "BOSS9_Attack2"
-      },
-      {
-        "at": 1795711028896,
-        "id": "tb-float",
-        "x": 276,
-        "y": 0,
-        "state": "idle",
-        "lunge": 0,
-        "magic": true,
-        "npc": "tower_boss_9",
-        "sheet": "",
-        "anim": "cast",
-        "npc3d": true,
-        "clip": "BOSS9_Attack2"
-      },
-      {
-        "at": 1795711029006,
-        "id": "tb-float",
-        "x": 276,
-        "y": 0,
-        "state": "idle",
-        "lunge": 0,
-        "magic": true,
-        "npc": "tower_boss_9",
-        "sheet": "",
-        "anim": "cast",
-        "npc3d": true,
-        "clip": "BOSS9_Attack2"
-      },
-      {
-        "at": 1795711029111,
-        "id": "tb-float",
-        "x": 276,
-        "y": 0,
-        "state": "idle",
-        "lunge": 0,
-        "magic": true,
-        "npc": "tower_boss_9",
-        "sheet": "",
-        "anim": "cast",
-        "npc3d": true,
-        "clip": "BOSS9_Attack2"
-      },
-      {
-        "at": 1795711029221,
-        "id": "tb-float",
-        "x": 276,
-        "y": 0,
-        "state": "idle",
-        "lunge": 0,
-        "magic": true,
-        "npc": "tower_boss_9",
-        "sheet": "",
-        "anim": "idle",
-        "npc3d": true,
-        "clip": "Idle"
-      },
-      {
-        "at": 1795711029343,
-        "id": "tb-float",
-        "x": 276,
-        "y": 0,
-        "state": "idle",
-        "lunge": 0,
-        "magic": true,
-        "npc": "tower_boss_9",
-        "sheet": "",
-        "anim": "cast",
-        "npc3d": true,
-        "clip": "BOSS9_Attack3"
-      },
-      {
-        "at": 1795711043930,
-        "id": "tb-float",
-        "x": -106,
-        "y": -97,
+        "x": 272,
+        "y": 60,
         "state": "dying",
         "lunge": 0,
         "magic": true,
@@ -3335,13 +2733,13 @@
         "sheet": "",
         "anim": "die",
         "npc3d": true,
-        "clip": "BOSS9_Death"
+        "clip": "Die"
       },
       {
-        "at": 1795711044040,
+        "at": 1795712359792,
         "id": "tb-float",
-        "x": -106,
-        "y": -97,
+        "x": 272,
+        "y": 60,
         "state": "dying",
         "lunge": 0,
         "magic": true,
@@ -3349,13 +2747,13 @@
         "sheet": "",
         "anim": "die",
         "npc3d": true,
-        "clip": "BOSS9_Death"
+        "clip": "Die"
       },
       {
-        "at": 1795711044146,
+        "at": 1795712359901,
         "id": "tb-float",
-        "x": -106,
-        "y": -97,
+        "x": 272,
+        "y": 60,
         "state": "dying",
         "lunge": 0,
         "magic": true,
@@ -3363,13 +2761,13 @@
         "sheet": "",
         "anim": "die",
         "npc3d": true,
-        "clip": "BOSS9_Death"
+        "clip": "Die"
       },
       {
-        "at": 1795711044254,
+        "at": 1795712360010,
         "id": "tb-float",
-        "x": -106,
-        "y": -97,
+        "x": 272,
+        "y": 60,
         "state": "dying",
         "lunge": 0,
         "magic": true,
@@ -3377,13 +2775,13 @@
         "sheet": "",
         "anim": "die",
         "npc3d": true,
-        "clip": "BOSS9_Death"
+        "clip": "Die"
       },
       {
-        "at": 1795711044364,
+        "at": 1795712360118,
         "id": "tb-float",
-        "x": -106,
-        "y": -97,
+        "x": 272,
+        "y": 60,
         "state": "dying",
         "lunge": 0,
         "magic": true,
@@ -3391,13 +2789,13 @@
         "sheet": "",
         "anim": "die",
         "npc3d": true,
-        "clip": "BOSS9_Death"
+        "clip": "Die"
       },
       {
-        "at": 1795711044471,
+        "at": 1795712360225,
         "id": "tb-float",
-        "x": -106,
-        "y": -97,
+        "x": 272,
+        "y": 60,
         "state": "dying",
         "lunge": 0,
         "magic": true,
@@ -3405,13 +2803,13 @@
         "sheet": "",
         "anim": "die",
         "npc3d": true,
-        "clip": "BOSS9_Death"
+        "clip": "Die"
       },
       {
-        "at": 1795711044580,
+        "at": 1795712360335,
         "id": "tb-float",
-        "x": -106,
-        "y": -97,
+        "x": 272,
+        "y": 60,
         "state": "dying",
         "lunge": 0,
         "magic": true,
@@ -3419,13 +2817,13 @@
         "sheet": "",
         "anim": "die",
         "npc3d": true,
-        "clip": "BOSS9_Death"
+        "clip": "Die"
       },
       {
-        "at": 1795711044688,
+        "at": 1795712360443,
         "id": "tb-float",
-        "x": -106,
-        "y": -97,
+        "x": 272,
+        "y": 60,
         "state": "dying",
         "lunge": 0,
         "magic": true,
@@ -3433,13 +2831,13 @@
         "sheet": "",
         "anim": "die",
         "npc3d": true,
-        "clip": "BOSS9_Death"
+        "clip": "Die"
       },
       {
-        "at": 1795711044800,
+        "at": 1795712360556,
         "id": "tb-float",
-        "x": -106,
-        "y": -97,
+        "x": 272,
+        "y": 60,
         "state": "dying",
         "lunge": 0,
         "magic": true,
@@ -3447,13 +2845,13 @@
         "sheet": "",
         "anim": "die",
         "npc3d": true,
-        "clip": "BOSS9_Death"
+        "clip": "Die"
       },
       {
-        "at": 1795711044906,
+        "at": 1795712360667,
         "id": "tb-float",
-        "x": -106,
-        "y": -97,
+        "x": 272,
+        "y": 60,
         "state": "dying",
         "lunge": 0,
         "magic": true,
@@ -3461,13 +2859,13 @@
         "sheet": "",
         "anim": "die",
         "npc3d": true,
-        "clip": "BOSS9_Death"
+        "clip": "Die"
       },
       {
-        "at": 1795711045012,
+        "at": 1795712360777,
         "id": "tb-float",
-        "x": -106,
-        "y": -97,
+        "x": 272,
+        "y": 60,
         "state": "dying",
         "lunge": 0,
         "magic": true,
@@ -3475,13 +2873,13 @@
         "sheet": "",
         "anim": "die",
         "npc3d": true,
-        "clip": "BOSS9_Death"
+        "clip": "Die"
       },
       {
-        "at": 1795711045338,
+        "at": 1795712361091,
         "id": "tb-float",
-        "x": -106,
-        "y": -97,
+        "x": 272,
+        "y": 60,
         "state": "dying",
         "lunge": 0,
         "magic": true,
@@ -3489,13 +2887,13 @@
         "sheet": "",
         "anim": "die",
         "npc3d": true,
-        "clip": "BOSS9_Death"
+        "clip": "Die"
       },
       {
-        "at": 1795711045448,
+        "at": 1795712361202,
         "id": "tb-float",
-        "x": -106,
-        "y": -97,
+        "x": 272,
+        "y": 60,
         "state": "dying",
         "lunge": 0,
         "magic": true,
@@ -3503,13 +2901,13 @@
         "sheet": "",
         "anim": "die",
         "npc3d": true,
-        "clip": "BOSS9_Death"
+        "clip": "Die"
       },
       {
-        "at": 1795711045561,
+        "at": 1795712361305,
         "id": "tb-float",
-        "x": -106,
-        "y": -97,
+        "x": 272,
+        "y": 60,
         "state": "dying",
         "lunge": 0,
         "magic": true,
@@ -3517,13 +2915,13 @@
         "sheet": "",
         "anim": "die",
         "npc3d": true,
-        "clip": "BOSS9_Death"
+        "clip": "Die"
       },
       {
-        "at": 1795711045666,
+        "at": 1795712361412,
         "id": "tb-float",
-        "x": -106,
-        "y": -97,
+        "x": 272,
+        "y": 60,
         "state": "dying",
         "lunge": 0,
         "magic": true,
@@ -3531,13 +2929,13 @@
         "sheet": "",
         "anim": "die",
         "npc3d": true,
-        "clip": "BOSS9_Death"
+        "clip": "Die"
       },
       {
-        "at": 1795711045777,
+        "at": 1795712361521,
         "id": "tb-float",
-        "x": -106,
-        "y": -97,
+        "x": 272,
+        "y": 60,
         "state": "dying",
         "lunge": 0,
         "magic": true,
@@ -3545,13 +2943,13 @@
         "sheet": "",
         "anim": "die",
         "npc3d": true,
-        "clip": "BOSS9_Death"
+        "clip": "Die"
       },
       {
-        "at": 1795711045883,
+        "at": 1795712361631,
         "id": "tb-float",
-        "x": -106,
-        "y": -97,
+        "x": 272,
+        "y": 60,
         "state": "dying",
         "lunge": 0,
         "magic": true,
@@ -3559,13 +2957,13 @@
         "sheet": "",
         "anim": "die",
         "npc3d": true,
-        "clip": "BOSS9_Death"
+        "clip": "Die"
       },
       {
-        "at": 1795711045994,
+        "at": 1795712361735,
         "id": "tb-float",
-        "x": -106,
-        "y": -97,
+        "x": 272,
+        "y": 60,
         "state": "dying",
         "lunge": 0,
         "magic": true,
@@ -3573,13 +2971,13 @@
         "sheet": "",
         "anim": "die",
         "npc3d": true,
-        "clip": "BOSS9_Death"
+        "clip": "Die"
       },
       {
-        "at": 1795711046101,
+        "at": 1795712361838,
         "id": "tb-float",
-        "x": -106,
-        "y": -97,
+        "x": 272,
+        "y": 60,
         "state": "dying",
         "lunge": 0,
         "magic": true,
@@ -3587,13 +2985,13 @@
         "sheet": "",
         "anim": "die",
         "npc3d": true,
-        "clip": "BOSS9_Death"
+        "clip": "Die"
       },
       {
-        "at": 1795711046207,
+        "at": 1795712361948,
         "id": "tb-float",
-        "x": -106,
-        "y": -97,
+        "x": 272,
+        "y": 60,
         "state": "dying",
         "lunge": 0,
         "magic": true,
@@ -3601,13 +2999,13 @@
         "sheet": "",
         "anim": "die",
         "npc3d": true,
-        "clip": "BOSS9_Death"
+        "clip": "Die"
       },
       {
-        "at": 1795711046316,
+        "at": 1795712362060,
         "id": "tb-float",
-        "x": -106,
-        "y": -97,
+        "x": 272,
+        "y": 60,
         "state": "dying",
         "lunge": 0,
         "magic": true,
@@ -3615,13 +3013,13 @@
         "sheet": "",
         "anim": "die",
         "npc3d": true,
-        "clip": "BOSS9_Death"
+        "clip": "Die"
       },
       {
-        "at": 1795711046426,
+        "at": 1795712362174,
         "id": "tb-float",
-        "x": -106,
-        "y": -97,
+        "x": 272,
+        "y": 60,
         "state": "dying",
         "lunge": 0,
         "magic": true,
@@ -3629,13 +3027,13 @@
         "sheet": "",
         "anim": "die",
         "npc3d": true,
-        "clip": "BOSS9_Death"
+        "clip": "Die"
       },
       {
-        "at": 1795711046535,
+        "at": 1795712362285,
         "id": "tb-float",
-        "x": -106,
-        "y": -97,
+        "x": 272,
+        "y": 60,
         "state": "dying",
         "lunge": 0,
         "magic": true,
@@ -3643,13 +3041,13 @@
         "sheet": "",
         "anim": "die",
         "npc3d": true,
-        "clip": "BOSS9_Death"
+        "clip": "Die"
       },
       {
-        "at": 1795711046644,
+        "at": 1795712362390,
         "id": "tb-float",
-        "x": -106,
-        "y": -97,
+        "x": 272,
+        "y": 60,
         "state": "dying",
         "lunge": 0,
         "magic": true,
@@ -3657,13 +3055,13 @@
         "sheet": "",
         "anim": "die",
         "npc3d": true,
-        "clip": "BOSS9_Death"
+        "clip": "Die"
       },
       {
-        "at": 1795711046754,
+        "at": 1795712362501,
         "id": "tb-float",
-        "x": -106,
-        "y": -97,
+        "x": 272,
+        "y": 60,
         "state": "dying",
         "lunge": 0,
         "magic": true,
@@ -3671,13 +3069,13 @@
         "sheet": "",
         "anim": "die",
         "npc3d": true,
-        "clip": "BOSS9_Death"
+        "clip": "Die"
       },
       {
-        "at": 1795711046862,
+        "at": 1795712362611,
         "id": "tb-float",
-        "x": -106,
-        "y": -97,
+        "x": 272,
+        "y": 60,
         "state": "dying",
         "lunge": 0,
         "magic": true,
@@ -3685,13 +3083,13 @@
         "sheet": "",
         "anim": "die",
         "npc3d": true,
-        "clip": "BOSS9_Death"
+        "clip": "Die"
       },
       {
-        "at": 1795711046970,
+        "at": 1795712362714,
         "id": "tb-float",
-        "x": -106,
-        "y": -97,
+        "x": 272,
+        "y": 60,
         "state": "dying",
         "lunge": 0,
         "magic": true,
@@ -3699,13 +3097,13 @@
         "sheet": "",
         "anim": "die",
         "npc3d": true,
-        "clip": "BOSS9_Death"
+        "clip": "Die"
       },
       {
-        "at": 1795711047081,
+        "at": 1795712362819,
         "id": "tb-float",
-        "x": -106,
-        "y": -97,
+        "x": 272,
+        "y": 60,
         "state": "dying",
         "lunge": 0,
         "magic": true,
@@ -3713,13 +3111,13 @@
         "sheet": "",
         "anim": "die",
         "npc3d": true,
-        "clip": "BOSS9_Death"
+        "clip": "Die"
       },
       {
-        "at": 1795711047186,
+        "at": 1795712362922,
         "id": "tb-float",
-        "x": -106,
-        "y": -97,
+        "x": 272,
+        "y": 60,
         "state": "dying",
         "lunge": 0,
         "magic": true,
@@ -3727,13 +3125,13 @@
         "sheet": "",
         "anim": "die",
         "npc3d": true,
-        "clip": "BOSS9_Death"
+        "clip": "Die"
       },
       {
-        "at": 1795711047295,
+        "at": 1795712363031,
         "id": "tb-float",
-        "x": -106,
-        "y": -97,
+        "x": 272,
+        "y": 60,
         "state": "dying",
         "lunge": 0,
         "magic": true,
@@ -3741,13 +3139,13 @@
         "sheet": "",
         "anim": "die",
         "npc3d": true,
-        "clip": "BOSS9_Death"
+        "clip": "Die"
       },
       {
-        "at": 1795711047402,
+        "at": 1795712363135,
         "id": "tb-float",
-        "x": -106,
-        "y": -97,
+        "x": 272,
+        "y": 60,
         "state": "dying",
         "lunge": 0,
         "magic": true,
@@ -3755,13 +3153,13 @@
         "sheet": "",
         "anim": "die",
         "npc3d": true,
-        "clip": "BOSS9_Death"
+        "clip": "Die"
       },
       {
-        "at": 1795711047713,
+        "at": 1795712363466,
         "id": "tb-float",
-        "x": -106,
-        "y": -97,
+        "x": 272,
+        "y": 60,
         "state": "dying",
         "lunge": 0,
         "magic": true,
@@ -3769,13 +3167,13 @@
         "sheet": "",
         "anim": "die",
         "npc3d": true,
-        "clip": "BOSS9_Death"
+        "clip": "Die"
       },
       {
-        "at": 1795711047824,
+        "at": 1795712363581,
         "id": "tb-float",
-        "x": -106,
-        "y": -97,
+        "x": 272,
+        "y": 60,
         "state": "dying",
         "lunge": 0,
         "magic": true,
@@ -3783,13 +3181,13 @@
         "sheet": "",
         "anim": "die",
         "npc3d": true,
-        "clip": "BOSS9_Death"
+        "clip": "Die"
       },
       {
-        "at": 1795711047934,
+        "at": 1795712363688,
         "id": "tb-float",
-        "x": -106,
-        "y": -97,
+        "x": 272,
+        "y": 60,
         "state": "dying",
         "lunge": 0,
         "magic": true,
@@ -3797,13 +3195,13 @@
         "sheet": "",
         "anim": "die",
         "npc3d": true,
-        "clip": "BOSS9_Death"
+        "clip": "Die"
       },
       {
-        "at": 1795711048046,
+        "at": 1795712363791,
         "id": "tb-float",
-        "x": -106,
-        "y": -97,
+        "x": 272,
+        "y": 60,
         "state": "dying",
         "lunge": 0,
         "magic": true,
@@ -3811,11 +3209,11 @@
         "sheet": "",
         "anim": "die",
         "npc3d": true,
-        "clip": "BOSS9_Death"
+        "clip": "Die"
       }
     ],
-    "deathLastAliveSeconds": 4.117,
-    "deathGoneSeconds": 4.23,
+    "deathLastAliveSeconds": 4.108,
+    "deathGoneSeconds": 4.214,
     "worker": {
       "started": true,
       "booted": true,
@@ -3827,10 +3225,10 @@
       "slowLoop": null,
       "hitRate": 0,
       "persistAgeSec": null,
-      "silentMs": 102,
-      "upTimeSec": 28,
-      "ticks": 138,
-      "events": 843,
+      "silentMs": 120,
+      "upTimeSec": 14,
+      "ticks": 71,
+      "events": 140,
       "errors": 0,
       "persists": 0,
       "catchupSec": 0,
@@ -3852,15 +3250,15 @@
         "level": 300,
         "xp": 5541,
         "xpMax": 27575023,
-        "hp": 1,
+        "hp": 6.427,
         "hpMax": 12485,
         "mp": 4095,
         "mpMax": 4095,
         "shield": 0,
         "stage": 1,
         "zone": "desert",
-        "gt": 25.800000000000097,
-        "simT": 25.800000000000097,
+        "gt": 12.199999999999973,
+        "simT": 12.199999999999973,
         "paused": false,
         "towerActive": true,
         "forgeBusy": false,
@@ -3874,10 +3272,10 @@
         },
         "ui": {
           "flog": 1,
-          "blog": 52,
+          "blog": 21,
           "clearTowerFloatLayers": 1,
-          "playCombatVfx": 538,
-          "floatText": 233,
+          "playCombatVfx": 88,
+          "floatText": 25,
           "showTowerResultModal": 1
         },
         "storage": {

@@ -1,15 +1,15 @@
 {
   "id": "boss9-lizard-game-20261127",
-  "approval": "User approved death v2 and requested game integration on 2026-11-27; retain table attack rate and accelerate combat animations.",
-  "source": "User lizard model and temporary materials; approved six clips; original death and portrait rendered in Blender; no external pixels or VFX.",
+  "approval": "User approved death v2 and game integration on 2026-11-27; retain table attack rate and accelerate combat animations. Follow the standard boss clip names and hold Walk first pose for idle.",
+  "source": "User lizard model and temporary materials; five standard runtime clips from the approved six-clip source, which retains the authoring Idle. Original death and portrait rendered in Blender; no external pixels or VFX.",
   "files": [
     {
       "path": "exports/boss9.blend",
-      "sha256": "6e5ae4ea24292b193df3e1bf42263c6d0fd7547cf4c3ed7a9e16815b8bc8fcdc"
+      "sha256": "9bb09df2aa7a5c57179579f9fe149cb20c558438fb108bddc09e74c34ed8d05f"
     },
     {
       "path": "exports/boss9.glb",
-      "sha256": "d23998e6795d24d2e2ca369c37218e1fd85602c349d4309795398f16a068b2d3",
+      "sha256": "e451d3ac591d5b08bffff618fbdf6d3c36cd543d73bc3896db9d0aab39240685",
       "project": "images/models/npc3d/boss9.glb"
     },
     {
@@ -19,39 +19,39 @@
     },
     {
       "path": "exports/build.json",
-      "sha256": "1a4a0042f989eeac5c3899feaa82bb597ede98c0479709d9cb4da56dfbbbbbac"
+      "sha256": "4208b765dc6b0ed3979bbc6219b039cb7e051e1ee394342962ee7c5937a66cf1"
     },
     {
       "path": "qa/npc-sheet.json",
-      "sha256": "e42111a717820bc1fc6652abf0b80a05d5dca40d6031f138f4ecd89ad5eb0e1e"
+      "sha256": "028856727ccc01eeececeb86a5823d70ae5621e0461334434731d0fda7371510"
     },
     {
       "path": "qa/placement.json",
-      "sha256": "125fc1cef45912e1336c36d6c0d13b1c8f0e3e5cbd1b54efb18d10602767c1f4"
+      "sha256": "dba7532e696babe2f441af7a14ad2e86bfa82e228e3114ee6253194b48ca4cd3"
     },
     {
       "path": "qa/runtime-contact.png",
-      "sha256": "bb4ca90df92e119166dee112201794efa91aae0be6ed24beec615b12cf685496"
+      "sha256": "54baf5504d41ce13e47a4e5ae247b71a4decf38147b60929fc3223fce472d651"
     },
     {
       "path": "qa/runtime.json",
-      "sha256": "2041b2841656a2b7ab3394d0906f13dd5349f9d848fb92682aeb569e6f17d4a0"
+      "sha256": "6d8de988c9fb02093fd3e7e9537d24865345452b250527537ac1dcda97e568fd"
     },
     {
       "path": "qa/tower-boss9-fallen.png",
-      "sha256": "9b67094d362d9b3aaf088e380ef05a17294e7a4830bb894065590f995e424883"
+      "sha256": "32a1a13dfe428b81e70d3e8236c074947f53c078c57d783b9d3080d9f5ea3545"
     },
     {
       "path": "qa/tower-boss9-howl.png",
-      "sha256": "9bacd21e2c1c5d7333c13ea0b9e25032d2e36e88a91098b397b989b795835e88"
+      "sha256": "569bd7b41c6cfb3a8b332b20ef1cdf664d6c25dd1bca70d189522bf6cfe6391d"
     },
     {
       "path": "qa/tower-boss9.png",
-      "sha256": "bbdebb3f43da1dd4ff5428ca52c966d9adc21c1b15515a71b2b778c306d4c3ad"
+      "sha256": "27d1a73d009b66130cdd7ae79b0eabab3d5d61914596e548e964b7299fd4036f"
     },
     {
       "path": "source/BOSS9_LIZARD_GAME.md",
-      "sha256": "d3acb8ce743edf0dbe0543419adb0fb2c9f20e0216de50c562ec7dbd1d0eae4f",
+      "sha256": "dc88f723e9de18abcb23aa7979191a08d3a2b438a3f453f6f905204f1fd0cbcf",
       "project": "docs/assets/BOSS9_LIZARD_GAME.md"
     },
     {
@@ -60,22 +60,22 @@
     },
     {
       "path": "source/tools/build.py",
-      "sha256": "5164087e5dce27dc7268cc71bf32a2db79a9f6ad9f6b7f6ff240615ec1ed30ab",
+      "sha256": "ede86810db7846babef62e4513b8986b16582d02ceffd24f005a6b3e286672af",
       "project": "tools/boss9-lizard/game/build.py"
     },
     {
       "path": "source/tools/export.cjs",
-      "sha256": "f37f29d4d3085748af5d4d63fd2f41287fd65153b6858d98f77a96d8240f6ed8",
+      "sha256": "ed7610a4f1062728c311d7f1f947c61da9efb5c31620b617c03da989727c0a15",
       "project": "tools/boss9-lizard/game/export.cjs"
     },
     {
       "path": "source/tools/verify-runtime.cjs",
-      "sha256": "6107548220d25b8f1f7f704a9a2e43dd09ac67121e8a6393cec8e408f0d19ee6",
+      "sha256": "2ef3641f1ee6945fff9a49852850f08239a96b4c5130c527675051e6352850d7",
       "project": "tools/boss9-lizard/game/verify-runtime.cjs"
     },
     {
       "path": "source/tools/verify.py",
-      "sha256": "8d4d5469d8f9bcc7cb0d646275abf1602cf29fb4b20e86f6f6c0daa02dc75c2f",
+      "sha256": "e76e4735ba93cc69cf11759ca678edf4ae24bc5d64df63a0b5c92ac92da72b18",
       "project": "tools/boss9-lizard/game/verify.py"
     }
   ]

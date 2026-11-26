@@ -1,8 +1,23 @@
 {
   "sourceSHA256": "3df3a9e486bb5e513eea3236212b2e61c316cd8a8cf52f1fab2bb5bf3a25cca0",
-  "glbSHA256": "d23998e6795d24d2e2ca369c37218e1fd85602c349d4309795398f16a068b2d3",
+  "glbSHA256": "e451d3ac591d5b08bffff618fbdf6d3c36cd543d73bc3896db9d0aab39240685",
   "binaryPreserved": true,
-  "sixAnimationTracksPreserved": true,
+  "fiveAnimationTracksPreserved": true,
+  "animationNameMap": {
+    "Walk": "Walk",
+    "BOSS9_Attack1": "Attack1",
+    "BOSS9_Attack2": "Attack2",
+    "BOSS9_Attack3": "Attack3",
+    "BOSS9_Death": "Die"
+  },
+  "exportedClips": [
+    "Walk",
+    "Attack1",
+    "Attack2",
+    "Attack3",
+    "Die"
+  ],
+  "idleBinding": "Walk first frame",
   "sourceBounds": [
     [
       -0.485671728849411,

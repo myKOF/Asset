@@ -1,30 +1,41 @@
 {
   "valueChanges": [
-    "AA490",
-    "AB490",
-    "AC490",
-    "AD490",
-    "AE490",
-    "AF490",
-    "AG490",
-    "AH490",
-    "G490",
-    "H490",
-    "I490",
-    "J490"
+    {
+      "sheet": "xl/worksheets/sheet1.xml",
+      "cell": "AC490",
+      "from": "Idle",
+      "to": "Walk"
+    },
+    {
+      "sheet": "xl/worksheets/sheet1.xml",
+      "cell": "AE490",
+      "from": "BOSS9_Attack1",
+      "to": "Attack1"
+    },
+    {
+      "sheet": "xl/worksheets/sheet1.xml",
+      "cell": "AF490",
+      "from": "BOSS9_Attack2",
+      "to": "Attack2"
+    },
+    {
+      "sheet": "xl/worksheets/sheet1.xml",
+      "cell": "AG490",
+      "from": "BOSS9_Attack3",
+      "to": "Attack3"
+    },
+    {
+      "sheet": "xl/worksheets/sheet1.xml",
+      "cell": "AH490",
+      "from": "BOSS9_Death",
+      "to": "Die"
+    }
   ],
-  "styleChanges": [
-    "AB490",
-    "AC490",
-    "AD490",
-    "AE490",
-    "AF490",
-    "AG490",
-    "AH490"
-  ],
-  "structureMatchesUneditedNativeSave": true,
-  "nativeRoundTripNormalized": [
-    "cols",
-    "sheetFormatPr"
-  ]
+  "styleChanges": [],
+  "formulasPreserved": true,
+  "sheetStructurePreserved": true,
+  "drawingsMediaStylesPreserved": true,
+  "nativeNormalReopens": 2,
+  "beforeSHA256": "c67c346ac12c457af5744829cdeaff11a5485cf9674dd2876061206f2cf128a1",
+  "afterSHA256": "8346352dae0ebe29631f29c254069b2e5996a04da2dbdf8be38d53831ef23968"
 }
