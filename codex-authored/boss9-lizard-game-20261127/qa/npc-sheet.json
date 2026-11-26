@@ -1,0 +1,30 @@
+{
+  "valueChanges": [
+    "AA490",
+    "AB490",
+    "AC490",
+    "AD490",
+    "AE490",
+    "AF490",
+    "AG490",
+    "AH490",
+    "G490",
+    "H490",
+    "I490",
+    "J490"
+  ],
+  "styleChanges": [
+    "AB490",
+    "AC490",
+    "AD490",
+    "AE490",
+    "AF490",
+    "AG490",
+    "AH490"
+  ],
+  "structureMatchesUneditedNativeSave": true,
+  "nativeRoundTripNormalized": [
+    "cols",
+    "sheetFormatPr"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "sourceSHA256": "3df3a9e486bb5e513eea3236212b2e61c316cd8a8cf52f1fab2bb5bf3a25cca0",
+  "glbSHA256": "d23998e6795d24d2e2ca369c37218e1fd85602c349d4309795398f16a068b2d3",
+  "binaryPreserved": true,
+  "sixAnimationTracksPreserved": true,
+  "sourceBounds": [
+    [
+      -0.485671728849411,
+      -1.099001407623291,
+      -0.7703542113304138
+    ],
+    [
+      0.7284600138664246,
+      0.8755541443824768,
+      0.6238519549369812
+    ]
+  ],
+  "sourceGround": -0.744,
+  "placement": {
+    "node": 75,
+    "translation": [
+      -0.09606301784515381,
+      0.9790533185005188,
+      0.1973896473646164
+    ],
+    "scale": 1.3159318839317875
+  },
+  "portrait": [
+    1080,
+    1080
+  ],
+  "blender": "4.5.9 LTS"
+}

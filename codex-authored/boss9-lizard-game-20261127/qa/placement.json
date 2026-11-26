@@ -1,0 +1,18 @@
+{
+  "clips": [
+    "Walk",
+    "Idle",
+    "BOSS9_Attack1",
+    "BOSS9_Attack2",
+    "BOSS9_Attack3",
+    "BOSS9_Death"
+  ],
+  "samplesPerFormat": 54,
+  "maximumVertexError": {
+    "glb": 7.023060915045676e-07,
+    "blend": 2.040005243397758e-06
+  },
+  "uniformPlacementOnly": true,
+  "glbSHA256": "d23998e6795d24d2e2ca369c37218e1fd85602c349d4309795398f16a068b2d3",
+  "blendSHA256": "6e5ae4ea24292b193df3e1bf42263c6d0fd7547cf4c3ed7a9e16815b8bc8fcdc"
+}

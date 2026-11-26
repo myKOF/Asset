@@ -19,6 +19,12 @@ preset 實際引用到的素材。所以
 
 ## 各 package
 
+### codex-authored/boss9-lizard-game-20261127
+
+- 使用者2026-11-27核准死亡v2，要求將這版模型、移動、三攻擊及死亡接入封魔塔BOSS9；另選擇保留NPC表攻速3次／秒、動作隨攻速加快。僅接tower_boss_9（9／59／109層），原名稱、屬性與技能保持。
+- 來源為使用者提供之蜥蜴獸模型／暫代材質及核准死亡包，來源GLB SHA256為3df3a9e486bb5e513eea3236212b2e61c316cd8a8cf52f1fab2bb5bf3a25cca0；source/inputs.json保留GLB／Blend相對路徑與SHA。六段動畫、73骨、完整模型／權重／貼圖二進位保持，只加統一縮放、置中與接地父節點，宣告後腳步幅量測骨名及正式使用；頭像由同一模型於Blender原生渲染，無外部圖片像素、VFX或音效。
+- 保留正式GLB／可編輯Blend、1080透明頭像、製作與驗證工具、來源與manifest，以及實際遊戲渲染／種子化塔戰／NPC原生表格檢核證據；遊戲經export.cjs同步boss9.glb與boss9_lizard.png，正式核對包含實機QA雜湊與完整死亡退場。
+
 ### codex-authored/boss9-lizard-death-20261126
 
 - 使用者2026-11-26授權自行設計四足野獸死亡，沒有提供死亡GIF；動作編排、姿勢、尾部餘勢與落地控制由Codex自行製作，沒有匯入外部圖片像素、音效或VFX。

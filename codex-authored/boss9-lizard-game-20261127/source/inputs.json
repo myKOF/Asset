@@ -1,0 +1,10 @@
+{
+  "glb": {
+    "libraryPath": "codex-authored/boss9-lizard-death-20261126/exports/boss9_death.glb",
+    "sha256": "3df3a9e486bb5e513eea3236212b2e61c316cd8a8cf52f1fab2bb5bf3a25cca0"
+  },
+  "blend": {
+    "libraryPath": "codex-authored/boss9-lizard-death-20261126/exports/boss9_death.blend",
+    "sha256": "265ad70b95c8659d00ff9e5c397086dac2796cec5d6ae982e548306247b02068"
+  }
+}
