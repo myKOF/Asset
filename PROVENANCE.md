@@ -19,6 +19,13 @@ preset 實際引用到的素材。所以
 
 ## 各 package
 
+### codex-authored/boss9-lizard-variants-20261127
+
+- 使用者2026-11-27提供BOSS9.glb／BOSS9_2.glb／BOSS9_3.glb三個正式模型貼圖，明確要求套用核准五動作並接入遊戲，後續要求連同其表單一起commit。原檔SHA依序5c62fda4a16a033b97d7166cc968891d844b54870d0c7d6da69699a7e34a23d8、1ac5383fd404301c709325478c0495bebf4bd88892df6be7196036b4f4d9a8b4、7e7971e92ebb9ea2bdae569e787418588f602efe3a2c6c783a6c3d09a5804e40，source/original保存完整原檔。因各檔超過100MB，僅這三個來源GLB使用Git LFS，其他輸出保持原有Git流程；換機編修須取得對應LFS物件。
+- 三模型未綁骨，原POSITION／NORMAL／UV／索引完整保持；以完全相同的頂點位置移植已核准73骨與修正權重，重複位置必須同權重。沿用標準Walk／Attack1／Attack2／Attack3／Die，全部sampler／channel與原始動畫資料保持。原生及GLB每套45姿態、六格式共270次比對表面誤差0；只換正式外觀，不重拉動作或改數值。
+- Blender將原始8K／4K的base color、normal及metallic-roughness處理為2K遊戲貼圖，完整原檔保留。保存三個貼圖打包可編輯Blend、正式GLB、1080透明面部近景頭像及獨立2K材質、工具、相對來源SHA、必要QA與manifest；頭像由正式模型原生渲染，無外部美術像素、VFX或音效。非人形採Blender，無MakeHuman人體來源。
+- 遊戲套用第9／59／109、19／69／119、29／79／129層。實際renderer共540姿態、首張待機alpha逐像素一致、三層實戰輪替與四秒死亡／淡出，以及詳情方框／列表圓形縮圖驗證保存在qa。export.cjs同步六個正式遊戲圖像檔，來源與素材／遊戲雜湊一併核對；暫代材質及原製作包保留歷史。
+
 ### codex-authored/boss9-lizard-game-20261127
 
 - 使用者2026-11-27核准死亡v2，要求將這版模型、移動、三攻擊及死亡接入封魔塔BOSS9；另選擇保留NPC表攻速3次／秒、動作隨攻速加快。僅接tower_boss_9（9／59／109層），原名稱、屬性與技能保持。

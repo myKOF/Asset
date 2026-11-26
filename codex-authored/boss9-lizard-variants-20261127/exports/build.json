@@ -1,0 +1,179 @@
+{
+  "masterSHA256": "e451d3ac591d5b08bffff618fbdf6d3c36cd543d73bc3896db9d0aab39240685",
+  "variants": [
+    {
+      "name": "boss9",
+      "sourceSHA256": "5c62fda4a16a033b97d7166cc968891d844b54870d0c7d6da69699a7e34a23d8",
+      "glbSHA256": "b54b14e057c019fe78a537da53d98b7063a394ef1dcc7d274c637f3838474404",
+      "blendSHA256": "94775f45c86716a3122eeb8b72688db6b5ecfbeb4c63a32c08cd810d4d3687a2",
+      "vertices": 18622,
+      "triangles": 10423,
+      "geometrySHA256": {
+        "POSITION": "77c83731cb546c067252a77effa9a2cdcda7e5baaa0e8730b3b797bff423363e",
+        "NORMAL": "d8c6806402db98acc279cf43fc61271361461c39c8240d850537f9e5796772cf",
+        "TEXCOORD_0": "6d176c75d8652240bc4478ad1274df67d2d99047282853a169f77eaca8e6e180",
+        "indices": "e8ad5f25662d04a49d8ee7f9fd0b20ea312797ebf8be9c9c76eed401c99fe9fd"
+      },
+      "exactPositionWeightTransfer": true,
+      "animationsPreserved": true,
+      "skinPreserved": true,
+      "textures": [
+        {
+          "name": "normal",
+          "sourceSize": [
+            4096,
+            4096
+          ],
+          "size": [
+            2048,
+            2048
+          ],
+          "sourceSHA256": "86bf81b98644cd2f30c9cb5083a5367504446f89ebf8628a0ed4f369327eb1a5",
+          "sha256": "c51cd9ae376ee8de22995eeb878a7fa939ee13d270f89b53db1d3c232500a131"
+        },
+        {
+          "name": "texture_0",
+          "sourceSize": [
+            8192,
+            8192
+          ],
+          "size": [
+            2048,
+            2048
+          ],
+          "sourceSHA256": "0092ce6d373367be62b0a69032a7d56a6c7f243eec875f45a579ec1415f168bb",
+          "sha256": "796858e53413c5f7c1f4c13c5b2f4bc9e725bad3761291eb65a4fb9c1dc56dde"
+        },
+        {
+          "name": "texture_0_metallic_roughness",
+          "sourceSize": [
+            4096,
+            4096
+          ],
+          "size": [
+            2048,
+            2048
+          ],
+          "sourceSHA256": "01c043a861d180ad60e387eaa6019f22a0cc9f9c70052b547158321e084d2367",
+          "sha256": "4056519b01e077d1af3f28faaef282d38d96b9246b385b7a725da55581cd6611"
+        }
+      ]
+    },
+    {
+      "name": "boss9_lv2",
+      "sourceSHA256": "1ac5383fd404301c709325478c0495bebf4bd88892df6be7196036b4f4d9a8b4",
+      "glbSHA256": "e48edd4ffb2fc6fc9d79705bc9ac1865e10b2df1fc31ec2526bc0be029419efc",
+      "blendSHA256": "bed45640318e47a61b708c70a3d76e87cd56e5c54339b8f0c04b97739e9856b4",
+      "vertices": 18581,
+      "triangles": 10423,
+      "geometrySHA256": {
+        "POSITION": "f34a27f75e24c0d69fa1fe1952b1711bf091247b5106d2ae0afc573f714e3687",
+        "NORMAL": "5b043db1898a312cae107e64ecfe5a41791f8bc5751f595aab94a1429b70cf1a",
+        "TEXCOORD_0": "cee03770c8ef3a29f0494d44a078a56d257d6209abab8b318bbd70dcc7288d8c",
+        "indices": "82caf1eacbf8f6507dec1fe6d655906c0ac70ca06fdb3360e66c35cfa0aff789"
+      },
+      "exactPositionWeightTransfer": true,
+      "animationsPreserved": true,
+      "skinPreserved": true,
+      "textures": [
+        {
+          "name": "normal",
+          "sourceSize": [
+            4096,
+            4096
+          ],
+          "size": [
+            2048,
+            2048
+          ],
+          "sourceSHA256": "64969dbf2d2bb768ea07177ddae41d5fbe25027c01aa39e9f074b9a529e72db1",
+          "sha256": "d60893ad364cdb44895322d829e22aeea3d5ffd51a1e314efbe574df27af6aff"
+        },
+        {
+          "name": "texture_0",
+          "sourceSize": [
+            8192,
+            8192
+          ],
+          "size": [
+            2048,
+            2048
+          ],
+          "sourceSHA256": "9e4054710e973036b6bf4840eefde35cf5c9cbe26c7a6460011db286ab891946",
+          "sha256": "b8c6e5d2949699d47ad59c0ae389ab423f5c196284ccf1beb4bd41514b196a9f"
+        },
+        {
+          "name": "texture_0_metallic_roughness",
+          "sourceSize": [
+            4096,
+            4096
+          ],
+          "size": [
+            2048,
+            2048
+          ],
+          "sourceSHA256": "afdef754be69c0e780f8900ac118eed6dd66b84ec0baf8f51290483f6c17cc0f",
+          "sha256": "d688dee51ca7ab9be7cc6f75c709120d32cc046f5181677a9fb41ec08e004125"
+        }
+      ]
+    },
+    {
+      "name": "boss9_lv3",
+      "sourceSHA256": "7e7971e92ebb9ea2bdae569e787418588f602efe3a2c6c783a6c3d09a5804e40",
+      "glbSHA256": "979e4ba96940bfd0d21d006e4bb7b580daf18e6844ececdbb4e0971c50381886",
+      "blendSHA256": "85c684e1b5d302aa2fd684f8b8e4ac82921a4e8e88e11940f63d43ec107c7fed",
+      "vertices": 18591,
+      "triangles": 10423,
+      "geometrySHA256": {
+        "POSITION": "8394ab9737116dcbbef28b52adfe0fafea644ba36fe1527aa3b2e8a999954d20",
+        "NORMAL": "dd1095c9c1a8696db62c45241e8231e4774e66f9847f5c18e1d6268aa3f9d293",
+        "TEXCOORD_0": "f1a3d8f435fdd01993ca46bc83764015d21552f46293f49e0a72c69db0a5df07",
+        "indices": "207a4b6e69e7603a78920df4c8152fa724aadedc1a17ea9e1a868d01ef2447f8"
+      },
+      "exactPositionWeightTransfer": true,
+      "animationsPreserved": true,
+      "skinPreserved": true,
+      "textures": [
+        {
+          "name": "normal",
+          "sourceSize": [
+            4096,
+            4096
+          ],
+          "size": [
+            2048,
+            2048
+          ],
+          "sourceSHA256": "0ad34d1816b82c34e58b260f4d612d0f7a1e01ddb81e8b675fcce29b1dd0495b",
+          "sha256": "b8f341a336c316cd0ac12455d11178a002bfcf9ccf90283c470ff70f01045aa7"
+        },
+        {
+          "name": "texture_0",
+          "sourceSize": [
+            8192,
+            8192
+          ],
+          "size": [
+            2048,
+            2048
+          ],
+          "sourceSHA256": "ff37b7b0feebc7cef11584948b83e0e5d33a81dad372d2027c204b116700d23f",
+          "sha256": "5ea3f54057ed5a9273b48b8bbfc13f9b13577c41604a5361d2f4c336f1138180"
+        },
+        {
+          "name": "texture_0_metallic_roughness",
+          "sourceSize": [
+            4096,
+            4096
+          ],
+          "size": [
+            2048,
+            2048
+          ],
+          "sourceSHA256": "3b01bdb45b8316533a4d998451c0a06c3836aab7408064455ab7ddf7d259da41",
+          "sha256": "6d390b8d04d3efba28d1dc0c48c3864c6eadec34f63bde8e894a22489a11ec44"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "id": "boss9-lizard-variants-20261127",
+  "approval": "User provided three final appearance GLBs on 2026-11-27 and requested the approved five clips and game integration. Preserve the table attack rate and standard boss names.",
+  "source": "User supplied mesh and PBR maps, exact coincident-position weight transfer from the approved 73-bone rig; unchanged five animation tracks; 2K game textures and Blender portraits. Full originals retained; no external pixels or VFX.",
+  "files": [
+    {
+      "path": "exports/boss9.blend",
+      "sha256": "94775f45c86716a3122eeb8b72688db6b5ecfbeb4c63a32c08cd810d4d3687a2"
+    },
+    {
+      "path": "exports/boss9.glb",
+      "sha256": "b54b14e057c019fe78a537da53d98b7063a394ef1dcc7d274c637f3838474404",
+      "project": "images/models/npc3d/boss9.glb"
+    },
+    {
+      "path": "exports/boss9_lizard.png",
+      "sha256": "985ae46d090dd56d56471d49f264badac87b020657fa859039737fb2acd43802",
+      "project": "images/sprites/boss/boss9_lizard.png"
+    },
+    {
+      "path": "exports/boss9_lizard_lv2.png",
+      "sha256": "93174bbe5426ae4cfdec3d2340d3c373edf0233b9356ec8aaae2a3d5305063f2",
+      "project": "images/sprites/boss/boss9_lizard_lv2.png"
+    },
+    {
+      "path": "exports/boss9_lizard_lv3.png",
+      "sha256": "5345148fdfd4733a0fdddae9034aaaa93cc64ca3b8c6814f2c0d4ae6ed6d14f5",
+      "project": "images/sprites/boss/boss9_lizard_lv3.png"
+    },
+    {
+      "path": "exports/boss9_lv2.blend",
+      "sha256": "bed45640318e47a61b708c70a3d76e87cd56e5c54339b8f0c04b97739e9856b4"
+    },
+    {
+      "path": "exports/boss9_lv2.glb",
+      "sha256": "e48edd4ffb2fc6fc9d79705bc9ac1865e10b2df1fc31ec2526bc0be029419efc",
+      "project": "images/models/npc3d/boss9_lv2.glb"
+    },
+    {
+      "path": "exports/boss9_lv3.blend",
+      "sha256": "85c684e1b5d302aa2fd684f8b8e4ac82921a4e8e88e11940f63d43ec107c7fed"
+    },
+    {
+      "path": "exports/boss9_lv3.glb",
+      "sha256": "979e4ba96940bfd0d21d006e4bb7b580daf18e6844ececdbb4e0971c50381886",
+      "project": "images/models/npc3d/boss9_lv3.glb"
+    },
+    {
+      "path": "exports/build.json",
+      "sha256": "c33244ae25622d4583c7cad19bb90f7fd635bca7f0d5af11547a4fca7c652b4e"
+    },
+    {
+      "path": "exports/textures/boss9/normal.png",
+      "sha256": "c51cd9ae376ee8de22995eeb878a7fa939ee13d270f89b53db1d3c232500a131"
+    },
+    {
+      "path": "exports/textures/boss9/texture_0.png",
+      "sha256": "796858e53413c5f7c1f4c13c5b2f4bc9e725bad3761291eb65a4fb9c1dc56dde"
+    },
+    {
+      "path": "exports/textures/boss9/texture_0_metallic_roughness.png",
+      "sha256": "4056519b01e077d1af3f28faaef282d38d96b9246b385b7a725da55581cd6611"
+    },
+    {
+      "path": "exports/textures/boss9_lv2/normal.png",
+      "sha256": "d60893ad364cdb44895322d829e22aeea3d5ffd51a1e314efbe574df27af6aff"
+    },
+    {
+      "path": "exports/textures/boss9_lv2/texture_0.png",
+      "sha256": "b8c6e5d2949699d47ad59c0ae389ab423f5c196284ccf1beb4bd41514b196a9f"
+    },
+    {
+      "path": "exports/textures/boss9_lv2/texture_0_metallic_roughness.png",
+      "sha256": "d688dee51ca7ab9be7cc6f75c709120d32cc046f5181677a9fb41ec08e004125"
+    },
+    {
+      "path": "exports/textures/boss9_lv3/normal.png",
+      "sha256": "b8f341a336c316cd0ac12455d11178a002bfcf9ccf90283c470ff70f01045aa7"
+    },
+    {
+      "path": "exports/textures/boss9_lv3/texture_0.png",
+      "sha256": "5ea3f54057ed5a9273b48b8bbfc13f9b13577c41604a5361d2f4c336f1138180"
+    },
+    {
+      "path": "exports/textures/boss9_lv3/texture_0_metallic_roughness.png",
+      "sha256": "6d390b8d04d3efba28d1dc0c48c3864c6eadec34f63bde8e894a22489a11ec44"
+    },
+    {
+      "path": "qa/npc-sheet.json",
+      "sha256": "dbe87b94f79f1d37a81a620b780e1aeffa0f13f8dc4ec58a3810028c702d7d7c"
+    },
+    {
+      "path": "qa/portrait-19-detail.png",
+      "sha256": "080fcd125fab7520f69b1e5bef330036380e15edf68c4721d2a9fa768182d798"
+    },
+    {
+      "path": "qa/portrait-19-list.png",
+      "sha256": "38f7e87ee32dcedc580f551fd744a1132ca073222149877b6143568faaabd64c"
+    },
+    {
+      "path": "qa/portrait-29-detail.png",
+      "sha256": "971b09b88ab34834fd0d251e3122d8b8cbf48a218d8f1525ad4a2599515396b7"
+    },
+    {
+      "path": "qa/portrait-29-list.png",
+      "sha256": "7ff0782be932e07965e6631a8c91ce0670d69c709216aed2cf632d7fa72f50fe"
+    },
+    {
+      "path": "qa/portrait-9-detail.png",
+      "sha256": "698126e21e674cb5d1897920ca35314b980d78c5003043f03b74219427577224"
+    },
+    {
+      "path": "qa/portrait-9-list.png",
+      "sha256": "c611d460593a5a7c78b874811709a41efd5dec2bf63ab463190ed5f719f5615a"
+    },
+    {
+      "path": "qa/runtime-contact-19.png",
+      "sha256": "3cdd3963a32fa0ec2f259f2732b37a06289cb92302516ea50ed45454675b1419"
+    },
+    {
+      "path": "qa/runtime-contact-29.png",
+      "sha256": "96761b76ed65080ea5642a5e19e1d6a75234ba3dbb32084dc949b3a285615250"
+    },
+    {
+      "path": "qa/runtime-contact-9.png",
+      "sha256": "fd7e883274c1449dad3e6dc6d856622987afad88781078c04b9a13b51814ab2d"
+    },
+    {
+      "path": "qa/runtime.json",
+      "sha256": "0deead1424c82e0cd7095ae7ba451b10fec260aa8b0006b56eed9ae7ee05967d"
+    },
+    {
+      "path": "qa/skin.json",
+      "sha256": "d1c492a8dd2880edc7ba8780600f7ad48721835ef21fd76c65dcd9906e9358b3"
+    },
+    {
+      "path": "qa/tower-boss9-19.png",
+      "sha256": "5180ab20ed3abb9598f6db864e418b4d0a32b405d9d10086ac3716bc3b01aa86"
+    },
+    {
+      "path": "qa/tower-boss9-29.png",
+      "sha256": "7f96cd567d3a0315079156b0f98c42fa8a1d6484d8acd0733f50fd447424ffb9"
+    },
+    {
+      "path": "qa/tower-boss9-9.png",
+      "sha256": "f6e50c9d60442b611eaa09a80a789c90ea632c4ef60225dc26bc732e1f3bcbe0"
+    },
+    {
+      "path": "qa/tower-boss9-fallen-19.png",
+      "sha256": "38f2231d687756c30b19294cfb6061ac80f8b7665c07cbf87ad315ad0bb94a65"
+    },
+    {
+      "path": "qa/tower-boss9-fallen-29.png",
+      "sha256": "61fb71ecf4dbe493e984fecb692c248605131b760366fe9370f3c84bd6c557bb"
+    },
+    {
+      "path": "qa/tower-boss9-fallen-9.png",
+      "sha256": "0e631650a5720c586840b02d77ea3fb34f85c5c460d746e23b6d8ea129ec496f"
+    },
+    {
+      "path": "qa/tower-boss9-howl-19.png",
+      "sha256": "7553a563e0c56c7a2b45c347249883920e184ab16f0e067a37bd74ef3c2cb894"
+    },
+    {
+      "path": "qa/tower-boss9-howl-29.png",
+      "sha256": "658227232cd41d42d494f01843e8830683dca6e50f420883e052ea4762ef1865"
+    },
+    {
+      "path": "qa/tower-boss9-howl-9.png",
+      "sha256": "07775c9a96188348b3c9937e7f838147067e19928671fe5dd93bd61117edde4a"
+    },
+    {
+      "path": "source/BOSS9_LIZARD_VARIANTS.md",
+      "sha256": "083bfdd9cb9b4c4af85751fbccfaf65ae9575dbfa99040e8ba1a23d4d2a6098c",
+      "project": "docs/assets/BOSS9_LIZARD_VARIANTS.md"
+    },
+    {
+      "path": "source/inputs.json",
+      "sha256": "b512aea947a36b06a332b647ff6579c94bd9b2bfa754ce42c0d57c368633e314"
+    },
+    {
+      "path": "source/original/BOSS9.glb",
+      "sha256": "5c62fda4a16a033b97d7166cc968891d844b54870d0c7d6da69699a7e34a23d8"
+    },
+    {
+      "path": "source/original/BOSS9_2.glb",
+      "sha256": "1ac5383fd404301c709325478c0495bebf4bd88892df6be7196036b4f4d9a8b4"
+    },
+    {
+      "path": "source/original/BOSS9_3.glb",
+      "sha256": "7e7971e92ebb9ea2bdae569e787418588f602efe3a2c6c783a6c3d09a5804e40"
+    },
+    {
+      "path": "source/tools/build.py",
+      "sha256": "209a818fa0661dcd6661d168e52b0cc6545f812e0b1f52df6d9a4db9ed2b7923",
+      "project": "tools/boss9-lizard/variants/build.py"
+    },
+    {
+      "path": "source/tools/export.cjs",
+      "sha256": "ca61b186a36135dc012a6d730ee4fb36029b803acb0dbc7a7084c6df327ac50e",
+      "project": "tools/boss9-lizard/variants/export.cjs"
+    },
+    {
+      "path": "source/tools/verify-runtime.cjs",
+      "sha256": "2953bd6143948a239556f6acc14f6ace01cb18d3c9cef24296995abe1aa10849",
+      "project": "tools/boss9-lizard/variants/verify-runtime.cjs"
+    },
+    {
+      "path": "source/tools/verify.py",
+      "sha256": "4ec228eb6a44fb2b517f0bdb5f4b481573968d5a49d2d946f36af1ebe43062e3",
+      "project": "tools/boss9-lizard/variants/verify.py"
+    }
+  ]
+}

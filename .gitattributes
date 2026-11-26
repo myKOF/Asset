@@ -12,3 +12,6 @@
 #
 # text=auto 保留 git 的二進位偵測，png／webp 這些不會被碰到。
 * text=auto eol=lf
+
+# Preserve the three supplied >100MB originals without GitHub's blob limit.
+codex-authored/boss9-lizard-variants-20261127/source/original/*.glb filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,33 @@
+{
+  "master": {
+    "libraryPath": "codex-authored/boss9-lizard-game-20261127/exports/boss9.glb",
+    "sha256": "e451d3ac591d5b08bffff618fbdf6d3c36cd543d73bc3896db9d0aab39240685"
+  },
+  "portraitPose": {
+    "libraryPath": "codex-authored/boss9-lizard-death-20261126/exports/boss9_death.glb",
+    "sha256": "3df3a9e486bb5e513eea3236212b2e61c316cd8a8cf52f1fab2bb5bf3a25cca0"
+  },
+  "variants": [
+    {
+      "name": "boss9",
+      "portrait": "boss9_lizard",
+      "floor": 9,
+      "path": "source/original/BOSS9.glb",
+      "sha256": "5c62fda4a16a033b97d7166cc968891d844b54870d0c7d6da69699a7e34a23d8"
+    },
+    {
+      "name": "boss9_lv2",
+      "portrait": "boss9_lizard_lv2",
+      "floor": 19,
+      "path": "source/original/BOSS9_2.glb",
+      "sha256": "1ac5383fd404301c709325478c0495bebf4bd88892df6be7196036b4f4d9a8b4"
+    },
+    {
+      "name": "boss9_lv3",
+      "portrait": "boss9_lizard_lv3",
+      "floor": 29,
+      "path": "source/original/BOSS9_3.glb",
+      "sha256": "7e7971e92ebb9ea2bdae569e787418588f602efe3a2c6c783a6c3d09a5804e40"
+    }
+  ]
+}

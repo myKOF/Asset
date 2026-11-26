@@ -1,0 +1,32 @@
+{
+  "samplesPerFormat": 45,
+  "variants": [
+    {
+      "name": "boss9",
+      "maximumVertexError": {
+        "glb": 0,
+        "blend": 0
+      },
+      "glbSHA256": "b54b14e057c019fe78a537da53d98b7063a394ef1dcc7d274c637f3838474404",
+      "blendSHA256": "94775f45c86716a3122eeb8b72688db6b5ecfbeb4c63a32c08cd810d4d3687a2"
+    },
+    {
+      "name": "boss9_lv2",
+      "maximumVertexError": {
+        "glb": 0,
+        "blend": 0
+      },
+      "glbSHA256": "e48edd4ffb2fc6fc9d79705bc9ac1865e10b2df1fc31ec2526bc0be029419efc",
+      "blendSHA256": "bed45640318e47a61b708c70a3d76e87cd56e5c54339b8f0c04b97739e9856b4"
+    },
+    {
+      "name": "boss9_lv3",
+      "maximumVertexError": {
+        "glb": 0,
+        "blend": 0
+      },
+      "glbSHA256": "979e4ba96940bfd0d21d006e4bb7b580daf18e6844ececdbb4e0971c50381886",
+      "blendSHA256": "85c684e1b5d302aa2fd684f8b8e4ac82921a4e8e88e11940f63d43ec107c7fed"
+    }
+  ]
+}
