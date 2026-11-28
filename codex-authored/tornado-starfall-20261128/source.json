@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "kind": "editable-vfx-source",
+  "source": "Self-authored smoke-funnel composition and perspective flags. Reuses existing shipped particle-pack textures; no new raster artwork or external assets.",
+  "editing": "Editable preset and layout JSON are the complete source. Preserve them after editing in VFX Editor. Runtime routing is in the game repository js/vfx-runtime.js.",
+  "files": {
+    "vfx/presets/en-ground-tornado-wind.json": "fdc59e9c25f7f703c2dc08d73e4fb003029bae04a37ef7b70c065762026ca2d5",
+    "vfx/layouts/en-ground-tornado-wind.json": "db01c4b7176f14dde7b440a83162ffd0ea03817b9f1274927817b34eeb8a64f9",
+    "vfx/presets/proj-starfall.json": "d6e244b64d9db859173b3b3faf1c0ce9f4f25d53d7089810a160208fee8eed2f",
+    "vfx/presets/burst-fire.json": "9626c0e8b56e7a0fb11065590a4ee53b19e4f32ddb2e796faddcb3e1866309a9",
+    "vfx/presets/burst-fire-shockwave.json": "60ddffae98c167c69084634fb2aaad6fa00a340c093cbb02b9d5238ec01099bc"
+  }
+}

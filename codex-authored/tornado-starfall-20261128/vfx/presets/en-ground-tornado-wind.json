@@ -1,0 +1,693 @@
+{
+  "schemaVersion": 1,
+  "id": "en-ground-tornado-wind",
+  "duration": 2,
+  "loop": true,
+  "layers": [
+    {
+      "id": "ground-dust",
+      "type": "sprite",
+      "assetId": "particle-pack/png-transparent/smoke_04.png",
+      "perspective": false,
+      "cameraDepth": true,
+      "blendMode": "normal",
+      "duration": 2,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "scale": {
+        "x": 0.22,
+        "y": 0.1
+      },
+      "alpha": 0.32,
+      "tint": "#59665b"
+    },
+    {
+      "id": "wind-band-0",
+      "type": "empty",
+      "position": {
+        "x": 0,
+        "y": -8
+      },
+      "outerScale": {
+        "x": 1,
+        "y": 0.65
+      },
+      "rotation": 0,
+      "rotationSpeed": 5,
+      "duration": 2
+    },
+    {
+      "id": "swirling-cloud-0",
+      "type": "sprite",
+      "parent": "wind-band-0",
+      "assetId": "particle-pack/png-transparent/smoke_04.png",
+      "perspective": false,
+      "cameraDepth": true,
+      "scale": {
+        "x": 0.03125,
+        "y": 0.03125
+      },
+      "alpha": 0.72,
+      "tint": "#728879",
+      "blendMode": "normal",
+      "duration": 2,
+      "zIndex": 1
+    },
+    {
+      "id": "wind-streak-0",
+      "type": "sprite",
+      "position": {
+        "x": 0,
+        "y": -8
+      },
+      "assetId": "particle-pack/png-black-background/slash_03.png",
+      "perspective": false,
+      "cameraDepth": true,
+      "outerScale": {
+        "x": 1,
+        "y": 0.28
+      },
+      "scale": {
+        "x": 0.03125,
+        "y": 0.03125
+      },
+      "rotation": 0,
+      "rotationSpeed": 6,
+      "alpha": 0.48,
+      "tint": "#bfd6bf",
+      "blendMode": "screen",
+      "duration": 2,
+      "zIndex": 2
+    },
+    {
+      "id": "wind-band-1",
+      "type": "empty",
+      "position": {
+        "x": 1.5680616867919777,
+        "y": -24
+      },
+      "outerScale": {
+        "x": 1,
+        "y": 0.65
+      },
+      "rotation": 0.85,
+      "rotationSpeed": 5.16,
+      "duration": 2
+    },
+    {
+      "id": "swirling-cloud-1",
+      "type": "sprite",
+      "parent": "wind-band-1",
+      "assetId": "particle-pack/png-transparent/smoke_04.png",
+      "perspective": false,
+      "cameraDepth": true,
+      "scale": {
+        "x": 0.05078125,
+        "y": 0.05078125
+      },
+      "alpha": 0.72,
+      "tint": "#9aaea0",
+      "blendMode": "normal",
+      "duration": 2,
+      "zIndex": 3
+    },
+    {
+      "id": "wind-streak-1",
+      "type": "sprite",
+      "position": {
+        "x": 1.5680616867919777,
+        "y": -24
+      },
+      "assetId": "particle-pack/png-black-background/slash_03.png",
+      "perspective": false,
+      "cameraDepth": true,
+      "outerScale": {
+        "x": 1,
+        "y": 0.28
+      },
+      "scale": {
+        "x": 0.05078125,
+        "y": 0.05078125
+      },
+      "rotation": 0.85,
+      "rotationSpeed": 6.18,
+      "alpha": 0.48,
+      "tint": "#bfd6bf",
+      "blendMode": "screen",
+      "duration": 2,
+      "zIndex": 4
+    },
+    {
+      "id": "wind-band-2",
+      "type": "empty",
+      "position": {
+        "x": 2.6736220801843062,
+        "y": -40
+      },
+      "outerScale": {
+        "x": 1,
+        "y": 0.65
+      },
+      "rotation": 1.7,
+      "rotationSpeed": 5.32,
+      "duration": 2
+    },
+    {
+      "id": "swirling-cloud-2",
+      "type": "sprite",
+      "parent": "wind-band-2",
+      "assetId": "particle-pack/png-transparent/smoke_04.png",
+      "perspective": false,
+      "cameraDepth": true,
+      "scale": {
+        "x": 0.07421875,
+        "y": 0.07421875
+      },
+      "alpha": 0.72,
+      "tint": "#728879",
+      "blendMode": "normal",
+      "duration": 2,
+      "zIndex": 5
+    },
+    {
+      "id": "wind-streak-2",
+      "type": "sprite",
+      "position": {
+        "x": 2.6736220801843062,
+        "y": -40
+      },
+      "assetId": "particle-pack/png-black-background/slash_03.png",
+      "perspective": false,
+      "cameraDepth": true,
+      "outerScale": {
+        "x": 1,
+        "y": 0.28
+      },
+      "scale": {
+        "x": 0.07421875,
+        "y": 0.07421875
+      },
+      "rotation": 1.7,
+      "rotationSpeed": 6.36,
+      "alpha": 0.48,
+      "tint": "#bfd6bf",
+      "blendMode": "screen",
+      "duration": 2,
+      "zIndex": 6
+    },
+    {
+      "id": "wind-band-3",
+      "type": "empty",
+      "position": {
+        "x": 2.9905950853617567,
+        "y": -56
+      },
+      "outerScale": {
+        "x": 1,
+        "y": 0.65
+      },
+      "rotation": 2.55,
+      "rotationSpeed": 5.48,
+      "duration": 2
+    },
+    {
+      "id": "swirling-cloud-3",
+      "type": "sprite",
+      "parent": "wind-band-3",
+      "assetId": "particle-pack/png-transparent/smoke_04.png",
+      "perspective": false,
+      "cameraDepth": true,
+      "scale": {
+        "x": 0.09765625,
+        "y": 0.09765625
+      },
+      "alpha": 0.72,
+      "tint": "#9aaea0",
+      "blendMode": "normal",
+      "duration": 2,
+      "zIndex": 7
+    },
+    {
+      "id": "wind-streak-3",
+      "type": "sprite",
+      "position": {
+        "x": 2.9905950853617567,
+        "y": -56
+      },
+      "assetId": "particle-pack/png-black-background/slash_03.png",
+      "perspective": false,
+      "cameraDepth": true,
+      "outerScale": {
+        "x": 1,
+        "y": 0.28
+      },
+      "scale": {
+        "x": 0.09765625,
+        "y": 0.09765625
+      },
+      "rotation": 2.55,
+      "rotationSpeed": 6.54,
+      "alpha": 0.48,
+      "tint": "#bfd6bf",
+      "blendMode": "screen",
+      "duration": 2,
+      "zIndex": 8
+    },
+    {
+      "id": "wind-band-4",
+      "type": "empty",
+      "position": {
+        "x": 2.4254892114587703,
+        "y": -72
+      },
+      "outerScale": {
+        "x": 1,
+        "y": 0.65
+      },
+      "rotation": 3.4,
+      "rotationSpeed": 5.64,
+      "duration": 2
+    },
+    {
+      "id": "swirling-cloud-4",
+      "type": "sprite",
+      "parent": "wind-band-4",
+      "assetId": "particle-pack/png-transparent/smoke_04.png",
+      "perspective": false,
+      "cameraDepth": true,
+      "scale": {
+        "x": 0.12109375,
+        "y": 0.12109375
+      },
+      "alpha": 0.72,
+      "tint": "#728879",
+      "blendMode": "normal",
+      "duration": 2,
+      "zIndex": 9
+    },
+    {
+      "id": "wind-streak-4",
+      "type": "sprite",
+      "position": {
+        "x": 2.4254892114587703,
+        "y": -72
+      },
+      "assetId": "particle-pack/png-black-background/slash_03.png",
+      "perspective": false,
+      "cameraDepth": true,
+      "outerScale": {
+        "x": 1,
+        "y": 0.28
+      },
+      "scale": {
+        "x": 0.12109375,
+        "y": 0.12109375
+      },
+      "rotation": 3.4,
+      "rotationSpeed": 6.72,
+      "alpha": 0.48,
+      "tint": "#bfd6bf",
+      "blendMode": "screen",
+      "duration": 2,
+      "zIndex": 10
+    },
+    {
+      "id": "wind-band-5",
+      "type": "empty",
+      "position": {
+        "x": 1.144982976156995,
+        "y": -88
+      },
+      "outerScale": {
+        "x": 1,
+        "y": 0.65
+      },
+      "rotation": 4.25,
+      "rotationSpeed": 5.8,
+      "duration": 2
+    },
+    {
+      "id": "swirling-cloud-5",
+      "type": "sprite",
+      "parent": "wind-band-5",
+      "assetId": "particle-pack/png-transparent/smoke_04.png",
+      "perspective": false,
+      "cameraDepth": true,
+      "scale": {
+        "x": 0.14453125,
+        "y": 0.14453125
+      },
+      "alpha": 0.72,
+      "tint": "#9aaea0",
+      "blendMode": "normal",
+      "duration": 2,
+      "zIndex": 11
+    },
+    {
+      "id": "wind-streak-5",
+      "type": "sprite",
+      "position": {
+        "x": 1.144982976156995,
+        "y": -88
+      },
+      "assetId": "particle-pack/png-black-background/slash_03.png",
+      "perspective": false,
+      "cameraDepth": true,
+      "outerScale": {
+        "x": 1,
+        "y": 0.28
+      },
+      "scale": {
+        "x": 0.14453125,
+        "y": 0.14453125
+      },
+      "rotation": 4.25,
+      "rotationSpeed": 6.9,
+      "alpha": 0.48,
+      "tint": "#bfd6bf",
+      "blendMode": "screen",
+      "duration": 2,
+      "zIndex": 12
+    },
+    {
+      "id": "wind-band-6",
+      "type": "empty",
+      "position": {
+        "x": -0.47323708242974594,
+        "y": -104
+      },
+      "outerScale": {
+        "x": 1,
+        "y": 0.65
+      },
+      "rotation": 5.1,
+      "rotationSpeed": 5.96,
+      "duration": 2
+    },
+    {
+      "id": "swirling-cloud-6",
+      "type": "sprite",
+      "parent": "wind-band-6",
+      "assetId": "particle-pack/png-transparent/smoke_04.png",
+      "perspective": false,
+      "cameraDepth": true,
+      "scale": {
+        "x": 0.16796875,
+        "y": 0.16796875
+      },
+      "alpha": 0.72,
+      "tint": "#728879",
+      "blendMode": "normal",
+      "duration": 2,
+      "zIndex": 13
+    },
+    {
+      "id": "wind-streak-6",
+      "type": "sprite",
+      "position": {
+        "x": -0.47323708242974594,
+        "y": -104
+      },
+      "assetId": "particle-pack/png-black-background/slash_03.png",
+      "perspective": false,
+      "cameraDepth": true,
+      "outerScale": {
+        "x": 1,
+        "y": 0.28
+      },
+      "scale": {
+        "x": 0.16796875,
+        "y": 0.16796875
+      },
+      "rotation": 5.1,
+      "rotationSpeed": 7.08,
+      "alpha": 0.48,
+      "tint": "#bfd6bf",
+      "blendMode": "screen",
+      "duration": 2,
+      "zIndex": 14
+    },
+    {
+      "id": "wind-band-7",
+      "type": "empty",
+      "position": {
+        "x": -1.951875411195503,
+        "y": -120
+      },
+      "outerScale": {
+        "x": 1,
+        "y": 0.65
+      },
+      "rotation": 5.95,
+      "rotationSpeed": 6.12,
+      "duration": 2
+    },
+    {
+      "id": "swirling-cloud-7",
+      "type": "sprite",
+      "parent": "wind-band-7",
+      "assetId": "particle-pack/png-transparent/smoke_04.png",
+      "perspective": false,
+      "cameraDepth": true,
+      "scale": {
+        "x": 0.19140625,
+        "y": 0.19140625
+      },
+      "alpha": 0.72,
+      "tint": "#9aaea0",
+      "blendMode": "normal",
+      "duration": 2,
+      "zIndex": 15
+    },
+    {
+      "id": "wind-streak-7",
+      "type": "sprite",
+      "position": {
+        "x": -1.951875411195503,
+        "y": -120
+      },
+      "assetId": "particle-pack/png-black-background/slash_03.png",
+      "perspective": false,
+      "cameraDepth": true,
+      "outerScale": {
+        "x": 1,
+        "y": 0.28
+      },
+      "scale": {
+        "x": 0.19140625,
+        "y": 0.19140625
+      },
+      "rotation": 5.95,
+      "rotationSpeed": 7.26,
+      "alpha": 0.48,
+      "tint": "#bfd6bf",
+      "blendMode": "screen",
+      "duration": 2,
+      "zIndex": 16
+    },
+    {
+      "id": "wind-band-8",
+      "type": "empty",
+      "position": {
+        "x": -2.8548062216685484,
+        "y": -136
+      },
+      "outerScale": {
+        "x": 1,
+        "y": 0.65
+      },
+      "rotation": 6.8,
+      "rotationSpeed": 6.28,
+      "duration": 2
+    },
+    {
+      "id": "swirling-cloud-8",
+      "type": "sprite",
+      "parent": "wind-band-8",
+      "assetId": "particle-pack/png-transparent/smoke_04.png",
+      "perspective": false,
+      "cameraDepth": true,
+      "scale": {
+        "x": 0.2109375,
+        "y": 0.2109375
+      },
+      "alpha": 0.72,
+      "tint": "#728879",
+      "blendMode": "normal",
+      "duration": 2,
+      "zIndex": 17
+    },
+    {
+      "id": "wind-streak-8",
+      "type": "sprite",
+      "position": {
+        "x": -2.8548062216685484,
+        "y": -136
+      },
+      "assetId": "particle-pack/png-black-background/slash_03.png",
+      "perspective": false,
+      "cameraDepth": true,
+      "outerScale": {
+        "x": 1,
+        "y": 0.28
+      },
+      "scale": {
+        "x": 0.2109375,
+        "y": 0.2109375
+      },
+      "rotation": 6.8,
+      "rotationSpeed": 7.4399999999999995,
+      "alpha": 0.48,
+      "tint": "#bfd6bf",
+      "blendMode": "screen",
+      "duration": 2,
+      "zIndex": 18
+    },
+    {
+      "id": "wind-band-9",
+      "type": "empty",
+      "position": {
+        "x": -2.9157092082054623,
+        "y": -152
+      },
+      "outerScale": {
+        "x": 1,
+        "y": 0.65
+      },
+      "rotation": 7.6499999999999995,
+      "rotationSpeed": 6.4399999999999995,
+      "duration": 2
+    },
+    {
+      "id": "swirling-cloud-9",
+      "type": "sprite",
+      "parent": "wind-band-9",
+      "assetId": "particle-pack/png-transparent/smoke_04.png",
+      "perspective": false,
+      "cameraDepth": true,
+      "scale": {
+        "x": 0.2265625,
+        "y": 0.2265625
+      },
+      "alpha": 0.72,
+      "tint": "#9aaea0",
+      "blendMode": "normal",
+      "duration": 2,
+      "zIndex": 19
+    },
+    {
+      "id": "wind-streak-9",
+      "type": "sprite",
+      "position": {
+        "x": -2.9157092082054623,
+        "y": -152
+      },
+      "assetId": "particle-pack/png-black-background/slash_03.png",
+      "perspective": false,
+      "cameraDepth": true,
+      "outerScale": {
+        "x": 1,
+        "y": 0.28
+      },
+      "scale": {
+        "x": 0.2265625,
+        "y": 0.2265625
+      },
+      "rotation": 7.6499999999999995,
+      "rotationSpeed": 7.62,
+      "alpha": 0.48,
+      "tint": "#bfd6bf",
+      "blendMode": "screen",
+      "duration": 2,
+      "zIndex": 20
+    },
+    {
+      "id": "lifted-debris",
+      "type": "particle",
+      "assetId": "particle-pack/png-transparent/smoke_04.png",
+      "perspective": false,
+      "cameraDepth": true,
+      "worldSpace": false,
+      "zIndex": 24,
+      "tint": "#8fa282",
+      "blendMode": "normal",
+      "emission": {
+        "mode": "rate",
+        "rate": 14
+      },
+      "lifetime": [
+        0.9,
+        1.4
+      ],
+      "spawn": {
+        "shape": "circle",
+        "radius": 12
+      },
+      "speed": [
+        52,
+        85
+      ],
+      "direction": -90,
+      "spread": 14,
+      "orbitalSpeed": 4.8,
+      "radialSpeed": 9,
+      "drag": 0.15,
+      "startScale": [
+        0.016,
+        0.035
+      ],
+      "rotationStart": [
+        0,
+        6.283185307179586
+      ],
+      "rotationSpeed": [
+        -2,
+        2
+      ],
+      "alphaOverLife": [
+        [
+          0,
+          0
+        ],
+        [
+          0.15,
+          0.5
+        ],
+        [
+          0.65,
+          0.35
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "scaleOverLife": [
+        [
+          0,
+          0.5
+        ],
+        [
+          0.5,
+          1
+        ],
+        [
+          1,
+          0.25
+        ]
+      ]
+    }
+  ],
+  "sizing": {
+    "shape": "custom",
+    "widthM": 11.6,
+    "heightM": 19,
+    "authored": {
+      "radius": 58,
+      "width": 116,
+      "height": 190
+    }
+  }
+}
