@@ -32,7 +32,8 @@
     "mouthRimFaces": 4,
     "cornerHighlights": 4,
     "exposedRoofPixels": 19.601974487304688,
-    "capSourceAlphaMin": 0.988235354423523
+    "capSourceAlphaMin": 0.988235354423523,
+    "seamRails": 0
   },
   {
     "name": "fine",
@@ -67,7 +68,8 @@
     "mouthRimFaces": 4,
     "cornerHighlights": 4,
     "exposedRoofPixels": 19.601974487304688,
-    "capSourceAlphaMin": 0.9843137860298157
+    "capSourceAlphaMin": 0.9843137860298157,
+    "seamRails": 0
   },
   {
     "name": "epic",
@@ -102,7 +104,8 @@
     "mouthRimFaces": 4,
     "cornerHighlights": 4,
     "exposedRoofPixels": 19.601974487304688,
-    "capSourceAlphaMin": 0.988235354423523
+    "capSourceAlphaMin": 0.988235354423523,
+    "seamRails": 0
   },
   {
     "name": "legendary",
@@ -137,7 +140,8 @@
     "mouthRimFaces": 4,
     "cornerHighlights": 4,
     "exposedRoofPixels": 19.601974487304688,
-    "capSourceAlphaMin": 0.9843137860298157
+    "capSourceAlphaMin": 0.9843137860298157,
+    "seamRails": 0
   },
   {
     "name": "mythic",
@@ -172,6 +176,7 @@
     "mouthRimFaces": 4,
     "cornerHighlights": 4,
     "exposedRoofPixels": 19.601974487304688,
-    "capSourceAlphaMin": 0.9843137860298157
+    "capSourceAlphaMin": 0.9843137860298157,
+    "seamRails": 0
   }
 ]
