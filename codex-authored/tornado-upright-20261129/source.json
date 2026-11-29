@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "kind": "editable-vfx-source",
+  "source": "Existing project tornado compositions. Only perspective:false added to drawable layers; no new raster artwork or external assets.",
+  "editing": "Preset and unchanged layout JSON preserve the complete editable compositions. Keep cameraDepth enabled for distance scaling. Runtime uses the existing billboard route in the game repository.",
+  "files": {
+    "vfx/presets/field-fire-tornado.json": "fe5a5e234dfee1d5b068585822c9f25e6062321f169bc5f217b6b69a86b88641",
+    "vfx/layouts/field-fire-tornado.json": "f2b767504455460723bc9a81b64d48d0400e30738dd3f68a94a55cf5ea05fd32",
+    "vfx/presets/field-water-tornado.json": "29ea54ddc6cb85e8140696925b52703f4329dceb655835dbe62c61370f9ecdff",
+    "vfx/layouts/field-water-tornado.json": "623b5e5d3c057fa48b494ff9447ad495fdeee18584cdfa5a0575617c9c70436c",
+    "vfx/presets/fire-tornado.json": "73c624597c00839060f3d74583f00ee32e19addcbf62411eabcc324db66c5ed6",
+    "vfx/layouts/fire-tornado.json": "1ad8aa36cbcdf6807d1fca7bec20be41a620fdaa45f3616977959c7814ceafa5",
+    "vfx/presets/fire-tornado-inferno.json": "673d967b002003bcf949cb33cc143bf713bc2c779389ffa9396b08f9dc3a50ae",
+    "vfx/layouts/fire-tornado-inferno.json": "4786758386d4a9f1c09d014eb547d3067c2c7925322020827e2c3e3df1eb917d",
+    "vfx/presets/fire-tornado-infinite.json": "8e5cb3bd1cbecbbae0f0328121f6eac8cf406b65529060cf45558874a797624b",
+    "vfx/layouts/fire-tornado-infinite.json": "c2aaca04482e65c10168bec3aa72c58812d1ba1384432ea8cd252c5e71cb7a19",
+    "vfx/presets/ground-tornado-fire.json": "08ded9bf45d27564c2ac7f89bb37316c5f55c9159ba1d1bf4a4b74819144a868",
+    "vfx/layouts/ground-tornado-fire.json": "22a3ad702fe675ec8287f90de38a4b6327ae86553cc287d00020c6ceefed2938",
+    "vfx/presets/ground-tornado-water.json": "d8737ce483f6761c0ad497b16bfb280523ce18b2504d4a0c0431b6c599b57624",
+    "vfx/layouts/ground-tornado-water.json": "3d6f762a94f9b6b77e0dcd779d0da6f18cadeabf58a502b20996022f23878555",
+    "vfx/presets/ground-tornado-wind.json": "148eb02caa9ac3865e27509d9f72ef856cb767b531f66a13cf60a56ef6f0dad8",
+    "vfx/layouts/ground-tornado-wind.json": "6c9850c9e5d37ecf3994080991ad46aa48c5f86bec329700b6662e62088bc1cb"
+  }
+}

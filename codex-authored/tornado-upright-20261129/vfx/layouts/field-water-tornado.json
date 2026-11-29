@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "presetId": "field-water-tornado",
+  "groups": [
+    {
+      "id": "field-water-tornado",
+      "name": "field-water-tornado",
+      "layerIds": [
+        "halo",
+        "baked-water-column",
+        "sprite-5",
+        "sprite-5-copy"
+      ]
+    }
+  ],
+  "order": [
+    "group:field-water-tornado"
+  ]
+}

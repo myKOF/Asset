@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "id": "field-water-tornado",
+  "duration": 4,
+  "loop": true,
+  "layers": [
+    {
+      "id": "halo",
+      "type": "sprite",
+      "perspective": false,
+      "assetId": "particle-pack/png-transparent/light_01.png",
+      "zIndex": 0,
+      "position": {
+        "x": -0.0548,
+        "y": -56.7852
+      },
+      "scale": {
+        "x": 0.1591,
+        "y": 0.2475
+      },
+      "alpha": 0.14,
+      "tint": "#219dff",
+      "blendMode": "add",
+      "duration": 4
+    },
+    {
+      "id": "baked-water-column",
+      "type": "sprite",
+      "perspective": false,
+      "enabled": true,
+      "assetId": "codex-authored/tornado/water-flow.png",
+      "zIndex": 1,
+      "position": {
+        "x": -0.4724,
+        "y": -5.0956
+      },
+      "scale": {
+        "x": 0.884,
+        "y": 0.884
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.6875
+      },
+      "alpha": 0.9,
+      "tint": "#52fff3",
+      "blendMode": "normal",
+      "duration": 4,
+      "sheet": {
+        "columns": 10,
+        "count": 80,
+        "fps": 20,
+        "loop": true,
+        "mode": "fps",
+        "rows": 8
+      }
+    },
+    {
+      "id": "sprite-5",
+      "type": "sprite",
+      "perspective": false,
+      "assetId": "new_materials/orb/energyball_1.png",
+      "position": {
+        "x": -5.8824,
+        "y": -228.9564
+      },
+      "scale": {
+        "x": 0.2038,
+        "y": 0.2038
+      },
+      "alpha": 1,
+      "tint": "#0665fe",
+      "blendMode": "normal",
+      "rotationOverLife": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          -6.283185
+        ]
+      ],
+      "offsetXOverLife": [
+        [
+          0,
+          10.608
+        ],
+        [
+          0.5247,
+          3.536
+        ],
+        [
+          0.9877,
+          9.724
+        ]
+      ],
+      "outerScale": {
+        "x": 1,
+        "y": 0.6
+      },
+      "projection": {
+        "x": 1,
+        "y": 0.5
+      }
+    },
+    {
+      "id": "sprite-5-copy",
+      "type": "sprite",
+      "perspective": false,
+      "assetId": "new_materials/orb/energyball_1.png",
+      "position": {
+        "x": -2.4732,
+        "y": -224.7807
+      },
+      "scale": {
+        "x": 0.1398,
+        "y": 0.1398
+      },
+      "alpha": 1,
+      "tint": "#1ce9c0",
+      "blendMode": "screen",
+      "rotationOverLife": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          -6.283185
+        ]
+      ],
+      "offsetXOverLife": [
+        [
+          0,
+          10.608
+        ],
+        [
+          0.5247,
+          3.536
+        ],
+        [
+          0.9877,
+          9.724
+        ]
+      ],
+      "outerScale": {
+        "x": 1,
+        "y": 0.6
+      },
+      "projection": {
+        "x": 1,
+        "y": 0.5
+      }
+    }
+  ],
+  "sizing": {
+    "authored": {
+      "height": 115.6,
+      "radius": 28,
+      "width": 56
+    },
+    "heightM": 21,
+    "shape": "custom",
+    "widthM": 10
+  }
+}

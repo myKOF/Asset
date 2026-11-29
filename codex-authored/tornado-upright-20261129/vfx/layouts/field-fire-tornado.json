@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "presetId": "field-fire-tornado",
+  "groups": [
+    {
+      "id": "field-fire-tornado",
+      "name": "field-fire-tornado",
+      "layerIds": [
+        "halo",
+        "dust",
+        "spray",
+        "ground-flames",
+        "crown-flame-jets",
+        "baked-fire-column"
+      ]
+    }
+  ],
+  "order": [
+    "group:field-fire-tornado"
+  ]
+}
