@@ -1,0 +1,80 @@
+{
+  "date": "2026-11-30",
+  "changes": [
+    {
+      "key": "burning_skull",
+      "before": {
+        "cellW": 64,
+        "cellH": 64,
+        "anchorX": 0.5156,
+        "anchorY": 0.75,
+        "scale": 1.1111,
+        "facing": 1,
+        "height": 50
+      },
+      "after": {
+        "cellW": 64,
+        "cellH": 64,
+        "anchorX": 0.5156,
+        "anchorY": 0.75,
+        "scale": 1.1111,
+        "facing": -1,
+        "height": 50
+      }
+    },
+    {
+      "key": "burning_skull_blue",
+      "before": {
+        "cellW": 64,
+        "cellH": 64,
+        "anchorX": 0.5156,
+        "anchorY": 0.75,
+        "scale": 1.1111,
+        "facing": 1,
+        "height": 50
+      },
+      "after": {
+        "cellW": 64,
+        "cellH": 64,
+        "anchorX": 0.5156,
+        "anchorY": 0.75,
+        "scale": 1.1111,
+        "facing": -1,
+        "height": 50
+      }
+    }
+  ],
+  "auditedSprites": [
+    "burning_skull",
+    "burning_skull_blue",
+    "skull_candle",
+    "memento_skeleton",
+    "large_skull",
+    "skeleton_warrior_sword",
+    "skeleton_warrior_axe",
+    "skeleton_mage_staff",
+    "skeleton_mage_book",
+    "desert_skeleton",
+    "npc_icefield_11",
+    "npc_god_battlefield_6"
+  ],
+  "modelsReviewed": [
+    "boss1",
+    "boss1_lv2",
+    "boss1_lv3"
+  ],
+  "modelFacing": "+Z",
+  "metadataWithoutCorrectedFacingSHA256": "a1a2ef238268f8444218564483273478104589a28fe57dd7fd20350e768e422d",
+  "pngCount": 496,
+  "pngTreeSHA256": "f654ce8e47240ee091abb9b279a9a959f654db68d0780115514178966731d6a7",
+  "changedCharacterPngSHA256": {
+    "burning_skull_attack.png": "bcbe9e5a9e6f261df9ccd7016d90924b1d5f5d3bda23a21a7bb05af552b5205b",
+    "burning_skull_blue_attack.png": "939cdf129ca51cf6ce745db4b9f4107340edca2cdd4a85a84a136e4ba4be7684",
+    "burning_skull_blue_die.png": "6a9ccc005abc28777273b029139aa54d648d99d399ea0b9d8eba30b88a2d3552",
+    "burning_skull_blue_idle.png": "133a67f72858c25a34e745de60100e9474cfbd3f8a7f6788d8c51f9db402df23",
+    "burning_skull_blue_walk.png": "94d6a47c3ed7c1a05e86564bf8af0b1ef72cf7607217a58659fd033ad038539e",
+    "burning_skull_die.png": "10b503aa6447d3c1a96f3c0f1a30068fbfa80d563c81f97d443fc37a6d4936db",
+    "burning_skull_idle.png": "309c4aad2ac74f0a358e42f1e1bafb8a5b39c5dbb6432b7e464e08559e09f2ba",
+    "burning_skull_walk.png": "d7adf29c28abf35ff9722fc907ffbbab87da708f6c47a55e21edbe46770b111e"
+  }
+}

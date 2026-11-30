@@ -19,6 +19,11 @@ preset 實際引用到的素材。所以
 
 ## 各 package
 
+### codex-authored/npc-skeleton-facing-20261130
+
+- 使用者回報熔岩山燃燒骷髏背對主角，核對發現橘色burning_skull與藍色burning_skull_blue原圖朝左而metadata標朝右。只修兩個facing與原打包來源，沒有新增或修改美術／3D模型／動畫像素。
+- 沿用專案既有購入並授權使用的素材，沒有從參考庫引入圖片。本包保存與遊戲逐位相同的metadata、before／after、其餘metadata與全部PNG雜湊、12款骷髏／頭顱／骸骨盤點及三款塔骷髏王方向核對記錄；來源與驗證方式見SOURCE.md及verify.cjs。既有轉向邏輯與所有戰鬥數值保持。
+
 ### codex-authored/boss9-lizard-variants-20261127
 
 - 使用者2026-11-27提供BOSS9.glb／BOSS9_2.glb／BOSS9_3.glb三個正式模型貼圖，明確要求套用核准五動作並接入遊戲，後續要求連同其表單一起commit。原檔SHA依序5c62fda4a16a033b97d7166cc968891d844b54870d0c7d6da69699a7e34a23d8、1ac5383fd404301c709325478c0495bebf4bd88892df6be7196036b4f4d9a8b4、7e7971e92ebb9ea2bdae569e787418588f602efe3a2c6c783a6c3d09a5804e40，source/original保存完整原檔。因各檔超過100MB，僅這三個來源GLB使用Git LFS，其他輸出保持原有Git流程；換機編修須取得對應LFS物件。
