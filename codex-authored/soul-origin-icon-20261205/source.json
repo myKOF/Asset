@@ -1,0 +1,22 @@
+{
+  "task": "SOUL-ORIGIN-REWARD-ICON-20261205",
+  "tool": "Built-in image_gen; transparent_background=true",
+  "provenance": "Original AI-generated asset, no external image input. User explicitly approved this image on 2026-12-05. RPG Mote Studio availability checked; fine painted crystal/flame output used built-in image_gen.",
+  "prompt": "Use case: stylized-concept. Asset type: a single premium dark-fantasy RPG inventory resource icon for the material 'Demon Soul Origin' (魔魂本源). Create an ORIGINAL exquisitely painted game item: one dense faceted violet-amethyst soul core, a brilliant pale lavender-white inner soul flame visible through translucent crystal, two or three elegant curling wisps of spectral purple fire hugging the core, tiny dark silver mineral facets at its base. Rich jewel material, sharp polished highlights, deep violet shadows, restrained magenta glow, hand-painted realistic fantasy item illustration, luxurious detailed finish matching a mature dark RPG interface. Clear chunky teardrop silhouette and a large luminous center remain readable at 16px, 24px, 32px. Centered upright three-quarter view, tightly composed occupying 85 percent of a square canvas with a small even transparent margin. Actual transparent alpha background, isolated item only; no rectangular tile, no frame, no scenery, no lettering, no watermark, no drop shadow on a surface, no eye symbol, no face, no skull, no extra separate objects. Render a production-quality resource icon, not a UI mockup.",
+  "approved": {
+    "file": "approved.png",
+    "sha256": "e925b429b4a467b887510789d4e57e5e7f57321714f95c0a1aaa7373f9bba645"
+  },
+  "icon": {
+    "file": "icon_soul_origin.png",
+    "sha256": "2708ace520939447e5b1f38d422dd2b2b2eb62605a5bcf0b45e92ecbca361a56"
+  },
+  "export": {
+    "size": [
+      128,
+      128
+    ],
+    "format": "RGBA PNG",
+    "resize": "sharp lanczos3; whole approved square preserved, no redraw, recrop, recolor or alpha removal"
+  }
+}
