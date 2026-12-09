@@ -1,0 +1,78 @@
+{
+  "asset": "boss11-axe-demon-material-1",
+  "author": "Claude",
+  "files": [
+    {
+      "source": "SOURCE.md",
+      "sha256": "a053c9efdfa1672627df2cf0e3022202937336804efeb67f51d0f2f130d3c3f4"
+    },
+    {
+      "source": "exports/axe/BOSS11_Axe.blend",
+      "sha256": "66b4ab6bb877fc7f01995f3d69b6978e284b894e92fa162857766987bc84f893"
+    },
+    {
+      "source": "exports/axe/BOSS11_Axe.glb",
+      "sha256": "be0095ca790ffaa37d561170dd21bf6904c468df1f203662f85b371648235520"
+    },
+    {
+      "source": "exports/boss11.blend",
+      "sha256": "aa5a4ce6a51327ee01b2b1870def5ab68e630ddae50db6c29a305f8242970b5e"
+    },
+    {
+      "source": "exports/boss11.glb",
+      "sha256": "6ecb0e28468cc3111fed6a7ce96d13e42d153514bf851849769a256a0572c2a3"
+    },
+    {
+      "source": "exports/boss11_axe_demon.png",
+      "sha256": "d779c4b65380511ed20e6ab22abe904e1f083da573c2e18ed37d03af278c83fa"
+    },
+    {
+      "source": "exports/params.json",
+      "sha256": "9da9ae02c0d756608894243f6a1a1f7c5e12b1d7a52fcf3820d6db4417d4e613"
+    },
+    {
+      "source": "qa/runtime-contact.png",
+      "sha256": "94061a95aa75e3604ce3b6f6db4817a2082121057ca92ff018a28d5444f9b938"
+    },
+    {
+      "source": "qa/runtime.json",
+      "sha256": "d53e95876c986cb78bd8ec0cc05c366d93822f013c5a8c05b8cd2c183e2b0b16"
+    },
+    {
+      "source": "qa/tower-boss11-dying.png",
+      "sha256": "176f3a3320496b0e590f5b3fa2bcb637ba096d426db26c295aa8b3907b4f1e3b"
+    },
+    {
+      "source": "qa/tower-boss11.png",
+      "sha256": "fe0aec1b9caa08bd9a036e7dee6bdf7ed544847434b65fd7979f68d4c5f1e9fd"
+    },
+    {
+      "source": "sources/BOSS11.glb",
+      "sha256": "bd8a6b5edfd469f22108ec824a1d2e7583b2af11f0eff1cd7c69e31aa8f1d534"
+    },
+    {
+      "source": "tools/axe.py",
+      "sha256": "f4c42ac55c00b7e8d109fc33dd635d732ed4bdf98dce1ef084a3f106d73b6d31"
+    },
+    {
+      "source": "tools/build.py",
+      "sha256": "f77616eeb1b710c51a14f8c0ea88df88e9f7ed7edec12267f17f9d165c2688ac"
+    },
+    {
+      "source": "tools/gif.py",
+      "sha256": "249d6c00c0f99d751194e9176d69d5c61bcae3619ae094d4145d6492464b298a"
+    },
+    {
+      "source": "tools/portrait.py",
+      "sha256": "5432417ed3316e2dd07549c9b3d637c9408d5205bd64b74c6cceadaa85773b48"
+    },
+    {
+      "source": "tools/render.py",
+      "sha256": "98104526174cad7482c5b78372a3928e01db485b7f312ea1007039869266c354"
+    },
+    {
+      "source": "tools/search_axe.py",
+      "sha256": "1e6e71948266a38aba77ceeafb711fd7c7798453ef0b617ebfb362a678f72e42"
+    }
+  ]
+}
