@@ -1,0 +1,50 @@
+{
+  "asset": "boss11-axe-demon-materials-2-3",
+  "author": "Codex",
+  "files": [
+    {
+      "sha256": "3ad218c294b7e5e8388490c511889c7e3e55edf71113512fc858eece659ad2ca",
+      "source": "exports/boss11_axe_demon_lv2.png"
+    },
+    {
+      "sha256": "49974cf1316bcae3e1e66f98e2ea3cdbbf5bb5c3e7446177294f5376adfcfefd",
+      "source": "exports/boss11_axe_demon_lv3.png"
+    },
+    {
+      "sha256": "b443cc9b2cd552d952941a606e588b289cd146b6789fb3a9bab934e838e482ac",
+      "source": "exports/boss11_lv2.blend"
+    },
+    {
+      "sha256": "cf7c1cb6c67dfaa3f72036cc59f9fa2a051c49888e672cd5a1f60feef8f2140f",
+      "source": "exports/boss11_lv2.glb"
+    },
+    {
+      "sha256": "4c991255763c28038ff0331253f1b6d5df6162090e26ff389ea22b98a074ba3d",
+      "source": "exports/boss11_lv3.blend"
+    },
+    {
+      "sha256": "3c0437abf9503a0d5356fbc73fb11bc48b15b4051697a8447830eb29e9c2c6a1",
+      "source": "exports/boss11_lv3.glb"
+    },
+    {
+      "sha256": "0c9f7d950ce301b6f1bdcc27a0d3f401ff27ade3cf2f72e723e4ea7275ad211a",
+      "source": "SOURCE.md"
+    },
+    {
+      "sha256": "5e1807d533edfbbc8e94e62d60d4594b87dde78a35b01bd52b6aae38358b730a",
+      "source": "sources/BOSS11_2.glb"
+    },
+    {
+      "sha256": "8f77754d1bfb0014da7d3536b985e6a582853a4f170429a0f48cc8e00a947f2e",
+      "source": "sources/BOSS11_3.glb"
+    },
+    {
+      "sha256": "b8ec86b017388dab3a537b4aa9a8e1850279fcb722a3a709c1f2abbbeb5427e0",
+      "source": "tools/build_variants.py"
+    },
+    {
+      "sha256": "9f27b5f636c610e633ec1fd8b9dce4c797ef00a8d1f6a431ada09af1c497e320",
+      "source": "tools/verify_variants.py"
+    }
+  ]
+}
