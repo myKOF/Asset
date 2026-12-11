@@ -11,6 +11,8 @@ GLB, OUT, CLIP = a[0], a[1], a[2]
 FR = [int(x) for x in a[3].split(',')]
 VIEWS = a[4].split(',') if len(a) > 4 else ['side', 'q34']
 RES = int(a[5]) if len(a) > 5 else 400
+ZOOM = float(a[6]) if len(a) > 6 else 3.0
+TZ = float(a[7]) if len(a) > 7 else 1.45
 bpy.ops.wm.read_factory_settings(use_empty=True)
 sc = bpy.context.scene
 sc.render.fps = 30
@@ -43,9 +45,9 @@ sc.eevee.taa_render_samples = 16
 sc.view_settings.view_transform = 'AgX'
 sc.render.resolution_x = sc.render.resolution_y = RES
 sc.render.image_settings.file_format = 'PNG'
-cd = bpy.data.cameras.new('Cam'); cd.type = 'ORTHO'; cd.ortho_scale = 3.0
+cd = bpy.data.cameras.new('Cam'); cd.type = 'ORTHO'; cd.ortho_scale = ZOOM
 cam = bpy.data.objects.new('Cam', cd); sc.collection.objects.link(cam); sc.camera = cam
-target = Vector((0, -0.35, 1.45))
+target = Vector((0, -0.35 if ZOOM > 2 else -0.15, TZ))
 POS = {'side': Vector((-7, -0.35, 1.6)), 'q34': Vector((-4.6, -5.6, 2.9)), 'front': Vector((0, -7, 1.6)),
        'back': Vector((0.0, 7.0, 2.2))}
 for view in VIEWS:

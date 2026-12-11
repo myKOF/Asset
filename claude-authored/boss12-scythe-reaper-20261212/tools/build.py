@@ -191,9 +191,66 @@ dist, tt = line_dist(CO, cen, SD)
 BLADE = WEAPON & (tt > T_UPPER + 0.05)
 print('RIP weapon faces', len(wfaces), 'verts', nv0, '->', NV, 'weapon verts', int(WEAPON.sum()))
 
+# 5) the hands slide down the staff (new grips), so rebuild the staff where the old grips covered it:
+#    drop what is left of it there and paste a copy of the clean section just below, moved up the axis
+PATCH = ((0.49, 0.62, 0.13), (0.745, 0.875, 0.13))      # (from t, to t, copy offset)
+bm = bmesh.new(); bm.from_mesh(me); bm.verts.ensure_lookup_table(); bm.faces.ensure_lookup_table()
+sdv = Vector(SD)
+ISW = bm.verts.layers.int.new('isw')               # scythe membership survives duplicate/delete
+for v in bm.verts:
+    v[ISW] = int(WEAPON[v.index])
+
+
+def face_t(fc):
+    c = sum((v.co for v in fc.verts), Vector()) / len(fc.verts)
+    t = (np.array(c) - cen) @ SD
+    d = np.linalg.norm(np.array(c) - (cen + t * SD))
+    return t, d
+
+
+staff_faces = [(fc,) + face_t(fc) for fc in bm.faces if all(WEAPON[v.index] for v in fc.verts)]
+kill, made = [], 0
+for lo, hi, off in PATCH:
+    kill += [fc for fc, t, d in staff_faces if lo <= t < hi and d < 0.05]
+    src = [fc for fc, t, d in staff_faces if lo - off <= t < hi - off and d < 0.05]
+    dup = bmesh.ops.duplicate(bm, geom=src)
+    nv = [g for g in dup['geom'] if isinstance(g, bmesh.types.BMVert)]
+    bmesh.ops.translate(bm, verts=nv, vec=sdv * off)
+    for v in nv:
+        v[ISW] = 1
+    made += len([g for g in dup['geom'] if isinstance(g, bmesh.types.BMFace)])
+bmesh.ops.delete(bm, geom=list(set(kill)), context='FACES')
+bm.verts.index_update(); bm.verts.ensure_lookup_table()
+bm.to_mesh(me); bm.free(); me.update()
+verts = me.vertices
+NV = len(verts)
+CO = np.array([v.co[:] for v in verts])
+dist, tt = line_dist(CO, cen, SD)
+# weapon = original scythe vertices plus the pasted staff pieces (tracked through the isw layer)
+_isw = np.zeros(NV, dtype=np.int32); me.attributes['isw'].data.foreach_get('value', _isw)
+WEAPON = _isw.astype(bool)
+me.attributes.remove(me.attributes['isw'])
+BLADE = WEAPON & (tt > T_UPPER + 0.05)
+print('PATCH removed faces', len(set(kill)), 'pasted faces', made, 'verts', NV, 'weapon verts', int(WEAPON.sum()))
+if STAGE == 'profile':
+    for t0 in np.arange(-0.40, 1.40, 0.05):
+        sl = (tt >= t0) & (tt < t0 + 0.05)
+        w = sl & WEAPON & (dist < 0.07); b = sl & ~WEAPON & (dist < 0.05)
+        print('PROF t %+.2f weapon n%3d dist p50 %.3f p90 %.3f | body<5cm n%3d dist p10 %.3f' % (
+            t0, w.sum(), np.median(dist[w]) if w.any() else 0, np.percentile(dist[w], 90) if w.any() else 0,
+            b.sum(), np.percentile(dist[b], 10) if b.any() else 0))
+    raise SystemExit(0)
+
 # ================================================================ skeleton
 T_LOWER = float((HAND_GRIP['Left'] - cen) @ SD)
-P_REST = Vector(cen + SD * 0.5 * (T_UPPER + T_LOWER))       # weapon pivot: on the axis between the grips
+# handle runs from the butt (t -0.35) to where the blade starts (t 1.20): right hand at its middle,
+# left hand a quarter of the way up from the butt
+HANDLE = (-0.35, 1.20)
+GRIP_NEW = {'Right': 0.5 * (HANDLE[0] + HANDLE[1]), 'Left': HANDLE[0] + 0.25 * (HANDLE[1] - HANDLE[0])}
+GRIP_OLD = {'Right': T_UPPER, 'Left': T_LOWER}
+P_REST = Vector(cen + SD * 0.5 * (GRIP_NEW['Right'] + GRIP_NEW['Left']))   # weapon pivot: between the new grips
+P_HOLD = Vector(cen + SD * 0.5 * (T_UPPER + T_LOWER))       # idle: pivot where the modelled hands meet the staff
+SLIDE = {s: Matrix.Translation(Vector(SD) * (GRIP_NEW[s] - GRIP_OLD[s])) for s in GRIP_NEW}
 S_REST = Vector(SD)
 _tb = CO[BLADE & (dist > 0.06)]
 _bl = Vector(_tb.mean(0)) - P_REST
@@ -521,14 +578,14 @@ def grip(G, chest_q):
         Gs = Matrix.Translation(shift) @ G
         tot = Vector(); bad = 0.0
         for s in ('Left', 'Right'):
-            ex, u = reach_excess(s, (Gs @ REST[s + 'Hand']).translation)
+            ex, u = reach_excess(s, (Gs @ SLIDE[s] @ REST[s + 'Hand']).translation)
             tot -= u * ex; bad = max(bad, ex)
         if bad < 1e-4:
             break
         shift += tot * 1.05
     Gs = Matrix.Translation(shift) @ G
     pbs['Weapon'].matrix = Gs @ REST['Weapon']; upd()
-    miss = max(solve_arm(s, Gs @ REST[s + 'Hand'], chest_q) for s in ('Left', 'Right'))
+    miss = max(solve_arm(s, Gs @ SLIDE[s] @ REST[s + 'Hand'], chest_q) for s in ('Left', 'Right'))
     return Gs, shift.length, miss
 
 
@@ -590,7 +647,7 @@ def robe_targets(chans, f):
     loc = rz(-yaw) @ vel                 # into the hips' heading frame
     fwd = -loc.y + vf
     side = loc.x
-    return Vector((0.9 * yaw, 0.7 * hp + K_DRAG * fwd, 0.7 * hr + K_DRAG * side)), fwd, side
+    return Vector((yaw, 0.7 * hp + K_DRAG * fwd, 0.7 * hr + K_DRAG * side)), fwd, side
 
 
 def robe_sim(chans, loop, init=None, flutter=False):
@@ -630,11 +687,15 @@ def robe_sim(chans, loop, init=None, flutter=False):
             for k in range(4):
                 ph = 2 * math.pi * (f / n - 0.11 * k)
                 out[f][k] = out[f][k] + Vector((0, FLUTTER[k] * math.sin(ph), 0.7 * FLUTTER[k] * math.sin(ph + 1.3)))
+    for f in range(n + 1):            # the hem turns with the hips (no twist lag), only swing/roll trail
+        for k in range(4):
+            out[f][k] = Vector((chans[f]['hyaw'], out[f][k].y, out[f][k].z))
     if init and not loop:             # land back on the idle hem pose
         for f in range(max(0, n - 12), n + 1):
             u = smooth((f - (n - 12)) / 12)
             for k in range(4):
-                out[f][k] = out[f][k].lerp(Vector(init[k]), u)
+                tgt = Vector((out[f][k].x, init[k][1], init[k][2]))
+                out[f][k] = out[f][k].lerp(tgt, u)
     return [[tuple(a) for a in fr] for fr in out]
 
 
@@ -700,7 +761,7 @@ def walk_chans(f):
 def walk_weapon(f):
     p = 2 * math.pi * f / NW
     q = Quaternion((1, 0, 0), D(1.6 * math.sin(p - 1.0))) @ Quaternion((0, 1, 0), D(1.2 * math.sin(p - 0.4)))
-    return P_REST + Vector((0, 0, 0.008 * math.sin(p - 1.2))), (q @ Q_W0)
+    return P_HOLD + Vector((0, 0, 0.008 * math.sin(p - 1.2))), (q @ Q_W0)
 
 
 WALK_CHANS = [walk_chans(f) for f in range(NW + 1)]
@@ -747,7 +808,7 @@ def sbw(P, S, lead):
     S = Vector(S).normalized(); L = Vector(lead)
     return (Vector(P), S, (L - L.dot(S) * S).normalized())
 A2_COIL = sbw((-0.25, -0.10, 1.62), (-0.55, 0.45, 0.70), (0.3, -1.0, 0.2))
-A2_OUT = sbw((0.05, -0.35, 1.60), (-0.45, -0.60, 0.60), (1.0, 0.0, -0.2))
+A2_OUT = sbw((0.05, -0.35, 1.65), (-0.45, -0.60, 0.0), (1.0, 0.0, -0.2))
 A2 = [(0, True, ready()),
       (8, True, dict(hz=-0.04, hp=12, sp=6, hyaw=8, w=(RP + Vector((0.0, 0.0, -0.05)), RS, RB))),
       (16, True, dict(hz=0.08, hyaw=-50, hp=2, hr=-5, syaw=-22, sp=-2, sr=-3, nyaw=30, np=-6, w=A2_COIL)),
@@ -758,7 +819,7 @@ A2 = [(0, True, ready()),
       (34, False, dict(hz=0.03, hyaw=285, syaw=12, nyaw=-10)),
       (38, False, dict(hz=0.02, hyaw=345, hr=4, syaw=12, nyaw=-8, hp=11)),
       (42, True, dict(hz=0.0, hyaw=368, hr=2, syaw=10, sp=5, nyaw=-6, hp=11,
-                      w=sbw((0.04, -0.33, 1.58), (-0.42, -0.55, 0.70), (1.0, 0.1, -0.1)))),
+                      w=sbw((0.04, -0.33, 1.62), (-0.42, -0.55, 0.15), (1.0, 0.1, -0.1)))),
       (50, True, dict(hz=0.0, hyaw=358, hr=0, syaw=2, sp=5, nyaw=-2, hp=10,
                       w=(RP + Vector((0.03, -0.05, 0.0)), RS, RB))),
       (60, True, ready(hyaw=360.0 + W0['hyaw']))]
@@ -772,8 +833,8 @@ def s_aer(az, el, roll):
     return S, math.cos(D(roll)) * p1 + math.sin(D(roll)) * p2
 
 
-S_IMP, B_IMP = s_aer(-40, 45, 105)
-K3 = Vector((-0.766, 0.643, 0.0)).normalized()     # chop axis: + raises the blade end up and back
+S_IMP, B_IMP = s_aer(-60, -15, 120)
+K3 = Vector((-0.5, 0.866, 0.0)).normalized()     # chop axis: + raises the blade end up and back
 
 
 def a3w(deg, x, y, z):
@@ -784,13 +845,13 @@ def a3w(deg, x, y, z):
 A3 = [(0, True, ready()),
       (8, True, dict(hz=-0.05, hp=14, sp=8, np=-4, w=(RP + Vector((0.0, -0.02, -0.05)), RS, RB))),
       (20, True, dict(hz=0.22, hy=0.06, hp=-10, sp=-10, np=-12, hyaw=-6, syaw=-5, nyaw=6,
-                      ww=a3w(100, -0.05, -0.05, 2.15))),
-      (24, True, dict(hz=0.25, hy=0.07, hp=-12, sp=-12, np=-12, hyaw=-7, syaw=-6, ww=a3w(106, -0.05, -0.03, 2.19))),
-      (28, False, dict(hz=0.10, hy=-0.10, hp=6, sp=2, np=-12, hyaw=-2, syaw=-2, nyaw=2, ww=a3w(48, 0.0, -0.45, 1.78))),
-      (31, False, dict(hz=-0.10, hy=-0.26, hp=24, sp=15, np=-16, hyaw=0, syaw=0, nyaw=0, ww=a3w(0, 0.09, -0.76, 1.15))),
-      (34, True, dict(hz=-0.12, hy=-0.28, hp=26, sp=16, np=-15, ww=a3w(-6, 0.10, -0.78, 1.12))),
-      (40, True, dict(hz=-0.10, hy=-0.27, hp=24, sp=15, np=-14, ww=a3w(-3, 0.09, -0.77, 1.14))),
-      (48, True, dict(hz=0.0, hy=-0.10, hp=13, sp=8, np=-10, ww=a3w(35, 0.02, -0.50, 1.42))),
+                      ww=a3w(140, -0.15, -0.25, 2.00))),
+      (24, True, dict(hz=0.25, hy=0.07, hp=-12, sp=-12, np=-12, hyaw=-7, syaw=-6, ww=a3w(146, -0.15, -0.23, 2.04))),
+      (28, False, dict(hz=0.10, hy=-0.10, hp=6, sp=2, np=-12, hyaw=-2, syaw=-2, nyaw=2, ww=a3w(60, -0.04, -0.45, 1.75))),
+      (31, False, dict(hz=-0.10, hy=-0.26, hp=24, sp=15, np=-16, hyaw=0, syaw=0, nyaw=0, ww=a3w(0, -0.03, -0.77, 1.31))),
+      (34, True, dict(hz=-0.12, hy=-0.28, hp=26, sp=16, np=-15, ww=a3w(-6, -0.03, -0.79, 1.28))),
+      (40, True, dict(hz=-0.10, hy=-0.27, hp=24, sp=15, np=-14, ww=a3w(-3, -0.03, -0.78, 1.30))),
+      (48, True, dict(hz=0.0, hy=-0.10, hp=13, sp=8, np=-10, ww=a3w(40, -0.02, -0.50, 1.50))),
       (64, True, ready())]
 ATTACKS = {'Attack1': (A1, 24), 'Attack2': (A2, 25), 'Attack3': (A3, 31)}
 

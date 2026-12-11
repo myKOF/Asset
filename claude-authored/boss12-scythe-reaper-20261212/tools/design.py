@@ -4,9 +4,11 @@ P0 = np.array([-0.064, -0.194, 1.546]); S0 = np.array([-0.439, -0.011, 0.898]); 
 def frame(S, B):
     y = S / np.linalg.norm(S); z = B - B @ y * y; z /= np.linalg.norm(z); return np.c_[np.cross(y, z), y, z]
 F0 = frame(S0, B0)
+POLD = P0.copy()
+P0 = POLD + S0 * (0.2325 - 0.687)          # pivot between the new grips (right: handle middle, left: lower quarter)
 loc = lambda p: F0.T @ (np.array(p) - P0)
-TIP, BUTT, TOP = loc([-0.55, -0.31, 1.13]), loc(P0 - 1.003 * S0), loc(P0 + 0.599 * S0)
-WR = {'L': loc([0.06, -0.14, 1.45]), 'R': loc([-0.18, -0.14, 1.63])}
+TIP, BUTT, TOP = loc([-0.55, -0.31, 1.13]), loc(POLD - 1.003 * S0), loc(POLD + 0.599 * S0)
+WR = {'L': loc(np.array([0.06, -0.14, 1.45]) + S0 * (0.04 - 0.560)), 'R': loc(np.array([-0.18, -0.14, 1.63]) + S0 * (0.425 - 0.814))}
 SH = {'L': np.array([0.17, 0.02, 1.73]), 'R': np.array([-0.17, 0.02, 1.73])}
 def segd(p, a, b):
     ab = b - a; t = np.clip((p - a) @ ab / (ab @ ab), 0, 1); return np.linalg.norm(p - (a + t * ab))
