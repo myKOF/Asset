@@ -11,10 +11,6 @@
       "sha256": "a7f49463b21259204559fa7522876a23cddd4b6ec738c613ac311b2bf50356a0"
     },
     {
-      "source": "exports/boss12.blend1",
-      "sha256": "0068717b508bf2257b63c3a3831a3ce17145f47762fd7572d16f5c2e84adc6e4"
-    },
-    {
       "source": "exports/boss12.glb",
       "sha256": "aeedf8bf34c3acfee9e352621b1dfc3442b352440089e1c98dfc70519becbe44"
     },
