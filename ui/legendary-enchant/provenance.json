@@ -1,0 +1,17 @@
+{
+  "author": "Idle-RPG project original procedural artwork",
+  "date": "2026-12-12",
+  "source": "source/skill-icon-painter.js",
+  "exportTool": "tools/skill-icons/export-legendary-categories.cjs",
+  "dimensions": [
+    128,
+    128
+  ],
+  "hashes": {
+    "attack": "f13a11bfceb7ad95cd350e01bd780b99b2756ef19959190c2b1c14d4d3f034fe",
+    "defense": "72904284994cb70966913a12fb72762c4510c9c93baf486391391012442ed319",
+    "other": "72d414afe2b4de651e289ea517347ef72fa6681f7e70cc94a16db3ef64f8bd2a"
+  },
+  "license": "Project-owned original art; no external pixels or assets.",
+  "workflow": "RPG Mote Studio inspected; pixel animation workflow did not match existing smooth skill icons. Extended the project-native Canvas skill painter with three original compositions."
+}
