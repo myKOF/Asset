@@ -43,10 +43,6 @@
       "sha256": "9feff8bcd6efed7c6e79a7c1a02552c7651471f2321a82ec4ce00c870c32def2"
     },
     {
-      "source": "tools/__pycache__/rigdef.cpython-313.pyc",
-      "sha256": "bb6bd50ec43e1d762dede08bef6c9d991a35ba77ff3d86e46fca2e8fa48d45ec"
-    },
-    {
       "source": "tools/build.py",
       "sha256": "6eb78345c6e711cce6d45621eb30e11287ce15cea543c0ad6313a0b4e5b07128"
     },
