@@ -833,8 +833,12 @@ def s_aer(az, el, roll):
     return S, math.cos(D(roll)) * p1 + math.sin(D(roll)) * p2
 
 
-S_IMP, B_IMP = s_aer(-60, -15, 120)
-K3 = Vector((-0.5, 0.866, 0.0)).normalized()     # chop axis: + raises the blade end up and back
+# vertical chop: the staff swings in an upright plane (turned 15 deg so the tip lands in front of the body
+# centre), the blade lies in that plane and leads, so its hook points at the target the whole way down
+S_IMP = Vector((0.255, -0.951, 0.174)).normalized()
+B_IMP = Vector((0.045, -0.168, -0.985))
+B_IMP = (B_IMP - B_IMP.dot(S_IMP) * S_IMP).normalized()
+K3 = Vector((-0.966, -0.259, 0.0)).normalized()    # chop axis: + raises the blade end up and back
 
 
 def a3w(deg, x, y, z):
@@ -844,14 +848,14 @@ def a3w(deg, x, y, z):
 
 A3 = [(0, True, ready()),
       (8, True, dict(hz=-0.05, hp=14, sp=8, np=-4, w=(RP + Vector((0.0, -0.02, -0.05)), RS, RB))),
-      (20, True, dict(hz=0.22, hy=0.06, hp=-10, sp=-10, np=-12, hyaw=-6, syaw=-5, nyaw=6,
-                      ww=a3w(140, -0.15, -0.25, 2.00))),
-      (24, True, dict(hz=0.25, hy=0.07, hp=-12, sp=-12, np=-12, hyaw=-7, syaw=-6, ww=a3w(146, -0.15, -0.23, 2.04))),
-      (28, False, dict(hz=0.10, hy=-0.10, hp=6, sp=2, np=-12, hyaw=-2, syaw=-2, nyaw=2, ww=a3w(60, -0.04, -0.45, 1.75))),
-      (31, False, dict(hz=-0.10, hy=-0.26, hp=24, sp=15, np=-16, hyaw=0, syaw=0, nyaw=0, ww=a3w(0, -0.03, -0.77, 1.31))),
-      (34, True, dict(hz=-0.12, hy=-0.28, hp=26, sp=16, np=-15, ww=a3w(-6, -0.03, -0.79, 1.28))),
-      (40, True, dict(hz=-0.10, hy=-0.27, hp=24, sp=15, np=-14, ww=a3w(-3, -0.03, -0.78, 1.30))),
-      (48, True, dict(hz=0.0, hy=-0.10, hp=13, sp=8, np=-10, ww=a3w(40, -0.02, -0.50, 1.50))),
+      (20, True, dict(hz=0.15, hy=0.06, hp=-10, sp=-10, np=-12, hyaw=-6, syaw=-5, nyaw=6,
+                      ww=a3w(140, -0.22, 0.05, 2.12))),
+      (24, True, dict(hz=0.17, hy=0.07, hp=-12, sp=-12, np=-12, hyaw=-7, syaw=-6, ww=a3w(146, -0.22, 0.06, 2.15))),
+      (28, False, dict(hz=0.10, hy=-0.10, hp=6, sp=2, np=-12, hyaw=-2, syaw=-2, nyaw=2, ww=a3w(60, -0.18, -0.42, 1.78))),
+      (31, False, dict(hz=-0.10, hy=-0.26, hp=24, sp=15, np=-16, hyaw=0, syaw=0, nyaw=0, ww=a3w(0, -0.14, -0.71, 1.27))),
+      (34, True, dict(hz=-0.12, hy=-0.28, hp=26, sp=16, np=-15, ww=a3w(-6, -0.14, -0.73, 1.24))),
+      (40, True, dict(hz=-0.10, hy=-0.27, hp=24, sp=15, np=-14, ww=a3w(-3, -0.14, -0.72, 1.26))),
+      (48, True, dict(hz=0.0, hy=-0.10, hp=13, sp=8, np=-10, ww=a3w(40, -0.14, -0.45, 1.50))),
       (64, True, ready())]
 ATTACKS = {'Attack1': (A1, 24), 'Attack2': (A2, 25), 'Attack3': (A3, 31)}
 

@@ -4,15 +4,15 @@
   "files": [
     {
       "source": "SOURCE.md",
-      "sha256": "72e05cf83c15ec60d16c938d670fd7575a88b56c4edccd84fda5776bd7859e18"
+      "sha256": "a180497054dae683f7200ee14c5f4cafcf150e890adab6f03c0eac8b6b5f2e94"
     },
     {
       "source": "exports/boss12.blend",
-      "sha256": "a7f49463b21259204559fa7522876a23cddd4b6ec738c613ac311b2bf50356a0"
+      "sha256": "be5ac1e3d709a330a0368db3fa3068d01c3f4dc7e5a8353a354dc094d51ddd2e"
     },
     {
       "source": "exports/boss12.glb",
-      "sha256": "aeedf8bf34c3acfee9e352621b1dfc3442b352440089e1c98dfc70519becbe44"
+      "sha256": "1f510946f77af66b4bcd44b39604a9b81d7445444b465b55ad155f6e00f6e1cc"
     },
     {
       "source": "exports/params.json",
@@ -28,7 +28,7 @@
     },
     {
       "source": "qa/BOSS12_Attack3.gif",
-      "sha256": "db39cb2d4aa7c9c8ac70441d5eab65d5dadaec82be258dc4eecaa586cce166fa"
+      "sha256": "9bb3cf68c33889361b50a1b8cfcb9b7891487358305fa61d2579abef371961ff"
     },
     {
       "source": "qa/BOSS12_Die.gif",
@@ -44,7 +44,7 @@
     },
     {
       "source": "tools/build.py",
-      "sha256": "d0701db1f418988a1ec7128966bb702a90aad035b54cbfc2df4d4a7c43d449db"
+      "sha256": "1d70da8ca566621faceac45d579ac78011ff3914abfc98a06ff993b5c7577358"
     },
     {
       "source": "tools/design.py",
