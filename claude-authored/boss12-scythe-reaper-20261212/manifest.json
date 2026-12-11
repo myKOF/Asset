@@ -1,0 +1,78 @@
+{
+  "asset": "boss12-scythe-reaper-material-1",
+  "author": "Claude",
+  "files": [
+    {
+      "source": "SOURCE.md",
+      "sha256": "55833138e675fb6189b0a3f8b62835ef52e2cb51fd53dd581daff92a84633f54"
+    },
+    {
+      "source": "exports/boss12.blend",
+      "sha256": "0068717b508bf2257b63c3a3831a3ce17145f47762fd7572d16f5c2e84adc6e4"
+    },
+    {
+      "source": "exports/boss12.glb",
+      "sha256": "4b42c54313d2b89a31ceba6966d5800b1188f7136b35dc5061e15c78e68ea899"
+    },
+    {
+      "source": "exports/params.json",
+      "sha256": "97365e53a9a15fc71cc58a954309c1cc0c0f89456c020a006671b3c76f8927e3"
+    },
+    {
+      "source": "qa/BOSS12_Attack1.gif",
+      "sha256": "517a337a6301da69fdb248de003e3c64eedf0ae14747f56a4e0fd319bb34553a"
+    },
+    {
+      "source": "qa/BOSS12_Attack2.gif",
+      "sha256": "3f4aa65dc1ecfcf1a95e1319f917e79ddf69c3c0b704fb1604db715937c022db"
+    },
+    {
+      "source": "qa/BOSS12_Attack3.gif",
+      "sha256": "53be470a594655656e4ea28129e3e4e29e5d2dadb21450abca106d306d72d4bc"
+    },
+    {
+      "source": "qa/BOSS12_Die.gif",
+      "sha256": "53ee68982393e515c871a02bac083f1e4156bb0e36a13bb96e888ed626176889"
+    },
+    {
+      "source": "qa/BOSS12_Walk.gif",
+      "sha256": "896de6d442ff41cb06ae51d3a5c36b0d9873210aa7a19d283c8e41e547097556"
+    },
+    {
+      "source": "sources/BOSS12.glb",
+      "sha256": "9feff8bcd6efed7c6e79a7c1a02552c7651471f2321a82ec4ce00c870c32def2"
+    },
+    {
+      "source": "tools/__pycache__/rigdef.cpython-313.pyc",
+      "sha256": "bb6bd50ec43e1d762dede08bef6c9d991a35ba77ff3d86e46fca2e8fa48d45ec"
+    },
+    {
+      "source": "tools/build.py",
+      "sha256": "6eb78345c6e711cce6d45621eb30e11287ce15cea543c0ad6313a0b4e5b07128"
+    },
+    {
+      "source": "tools/design.py",
+      "sha256": "62dab9eb4102d342fe4043ca30f0f38556375fa852b64cf1b87511aaed525b16"
+    },
+    {
+      "source": "tools/gif.py",
+      "sha256": "a85d76f2111d3f2a7ae623d21ceb387782b55aaa7068c75866e0750027395b84"
+    },
+    {
+      "source": "tools/overlay.py",
+      "sha256": "f3185d58bf188f0d74839269152668b63dc2baa0c0de907b183adc6edef7ccd5"
+    },
+    {
+      "source": "tools/render.py",
+      "sha256": "c1befd958b816e848c7a3c64eae8810add5ae29b450f28ba4180167251e9b1c8"
+    },
+    {
+      "source": "tools/rigdef.py",
+      "sha256": "0cc522eab9e46e18a070dda660037ca0e1b80b27973466b60a452870fb8e21c4"
+    },
+    {
+      "source": "tools/sheet.py",
+      "sha256": "e2d9f313eb1564e77db9d37155b18c2b4e35ee4f929d59e3814abc10f3564b16"
+    }
+  ]
+}
