@@ -4,19 +4,19 @@
   "files": [
     {
       "source": "SOURCE.md",
-      "sha256": "be66a5a8ca33a5facb800ac811562932b0ba053167e99bc8e32bf05ad62829fa"
+      "sha256": "558c0585678db3daa9cab28a71036c251e28376e18a30277f86807cfa1956d16"
     },
     {
       "source": "exports/boss13.blend",
-      "sha256": "e1fd6edc9ca0a355935bc20a25d109b1b81561c95af9ff440f3d590e60869705"
+      "sha256": "ccc3957f564c031d2103f0080cb5cf14a2b3094c43ae7bdce500a3490b2c89d2"
     },
     {
       "source": "exports/boss13.glb",
-      "sha256": "c6091acf0d678901ebace35e9f47327846ea2f1e6c033f695a46fb919d3d7615"
+      "sha256": "7b61e4fe6bfc497d2659abe9b4be4230bde1c506695706227e175fa386730911"
     },
     {
       "source": "exports/boss13_lich.png",
-      "sha256": "eac73b548c62eae792077fdc650b37a9a3dd13399dfe51c8ab35567429f09efd"
+      "sha256": "caeb56cc5c19d493b9e20090299c1f962eb53983b95cae1872b0148d6385d392"
     },
     {
       "source": "exports/params.json",
@@ -24,71 +24,71 @@
     },
     {
       "source": "qa/boss13_Attack1.gif",
-      "sha256": "9724873cb71dce2128006ba431335c81c4c19110cdb041c6b2602d548eea08e0"
+      "sha256": "ead04ef3fccb467e648929cfef3d666bb6a347a4c93aec9387bca478ce92e199"
     },
     {
       "source": "qa/boss13_Attack2.gif",
-      "sha256": "51a6b2a5a4b3b44004c79417c030b2c602c3dca0f73613260311896af0c3e387"
+      "sha256": "29291b8b78bd71258b8de8ed243ac625cc601dd8d54d8f93c8dd78cb769c97b7"
     },
     {
       "source": "qa/boss13_Attack3.gif",
-      "sha256": "e8dde4d3d1644becac80fea4eac1ec9488756e5b59a46c7f4ad3c1b117e1e165"
+      "sha256": "edeba5d310e58020a57a9dd7ce0854b436b618b2c6dbc9344a4edcf3beb0f1eb"
     },
     {
       "source": "qa/boss13_Die.gif",
-      "sha256": "ad6bdaf66c6dbc5f12a83830f67341138f47dd7cde1478b0f2f0e60f8163547e"
+      "sha256": "2092fc29acee6bbe6a9e5ee940dc6fb2a599689dfabfa93d77934ea487627e3a"
     },
     {
       "source": "qa/boss13_Walk.gif",
-      "sha256": "e3f5d58c64cd85b3662c6e98e4d53317c605c1c62656c36243875e390d6aabd3"
+      "sha256": "320f995b440346a54dbcbf20aaea9d107885667179b777a45dfb79936af33286"
     },
     {
       "source": "qa/keyposes/sheet_Attack1.png",
-      "sha256": "d233f5447028649e8861fc5626eb3ee2e0cb025491fca896d5837724beb96b55"
+      "sha256": "6f9329b2a8dd145164794ca8b12ad31f4d8bafbe9616e0eb8448bc407d1bbcdd"
     },
     {
       "source": "qa/keyposes/sheet_Attack2.png",
-      "sha256": "477b9d5383c24836e42230280ab82d98e2128f91ff2b28e58a5c266d28a3c742"
+      "sha256": "9c18354fdf46e81c9bb866488da4abdf22019ee3440969e5ae9a9940ddab94d0"
     },
     {
       "source": "qa/keyposes/sheet_Attack3.png",
-      "sha256": "78c139a213f858b757c1f79b847796e37d84c91b061b6ca1d77d3fba807c34f2"
+      "sha256": "4e1f1c31dae9cfc1a471ce7199b3b4498f4b1879184e9f008086c014e7a4bb40"
     },
     {
       "source": "qa/keyposes/sheet_Die.png",
-      "sha256": "8f10ca4ef8846588369094f2366ecac7e0eca8a5725acf0faed548a2b1b1a500"
+      "sha256": "f5a38bd6cf2d9e62236425c21f3293adf1124c63d8635c60c46f5d37ef567b66"
     },
     {
       "source": "qa/runtime/runtime-contact.png",
-      "sha256": "fba6b71e4a98ed37c7a5a2e8a709b9484658b4b1cac02a4ac452ff8bf5568cc1"
+      "sha256": "dd622a846aefce02314a52e53530ced2048c4b7c665ec46baea146144dccef9b"
     },
     {
       "source": "qa/runtime/runtime.json",
-      "sha256": "3a8ddde857e39975f8544ff13d3885ae0638a01e89ea2ce23a413c29864e6b21"
+      "sha256": "c03f683fdbda07922f6600a6307d76be5b686580fd49123c8901214e5779baf6"
     },
     {
       "source": "qa/runtime/tower-boss13-bolt-1.png",
-      "sha256": "cddc7051ba67ecac88474be5e49ca365e2220816897f191d1bbff06785fbb981"
+      "sha256": "430b63e7b437a8fcee1cee683b6cbffe09308371826a226cf8899fc626d5c2b1"
     },
     {
       "source": "qa/runtime/tower-boss13-bolt-2.png",
-      "sha256": "fdb9a39ed3a67a9c9f2c448468bbb269279268f0fea15b9cec007e87dedbf135"
+      "sha256": "6db746a8b731f1d6682c1c5432f22d2a53ea54e5a8e435bda80bc814b8f55c84"
     },
     {
       "source": "qa/runtime/tower-boss13-bolt-3.png",
-      "sha256": "00ac7a9bfe4616e6a27f67c660f4661b3d5f710a0fe356bfe568c8f6251e1bb0"
+      "sha256": "137caaa7f64b0b76f04be9d171404504fbef8f121439a7e222d8b1c982b2df0e"
     },
     {
       "source": "qa/runtime/tower-boss13-dying.png",
-      "sha256": "00dd633911dcf268355dd79125ef6e59910de35edc77df88925d33d8188432bf"
+      "sha256": "f252ebb8d0afba00f1a5ba4b6502856515277bd70433d47b10681b0ad8f04ba5"
     },
     {
       "source": "qa/runtime/tower-boss13.png",
-      "sha256": "6b7aceff4bdea5b7d3a083b762ff0580d8d8b3737eadac3127edb9201d263ae9"
+      "sha256": "89e9bf1378f14c38fa98357c075c6f99c76b9345a24c8df1ffb41971a28643b6"
     },
     {
       "source": "qa/runtime/tower-portraits.png",
-      "sha256": "1ae73dad3be3de7dde5fcabb1fdbbd093f6faa9b13d1a6ad442beb8e35642438"
+      "sha256": "56215076ca9426eed8d9a35c09422ef779b5ba4044e899b9f2dc7f7f648fa066"
     },
     {
       "source": "sources/BOSS13.glb",
@@ -104,11 +104,11 @@
     },
     {
       "source": "tools/build_anim.py",
-      "sha256": "3b32d0d3094e6fa7be7c6f859e224d6d75e2082509c316243da6e1e589e908fa"
+      "sha256": "228b1b34dd53299f87f11ca2196a8b6702c1a4694142e287709938ff566ad4d2"
     },
     {
       "source": "tools/build_rig.py",
-      "sha256": "76d10333fe888cc5e2778e095e9d0d67bd40e6eb51f1cfe9a70bb2614ec2d459"
+      "sha256": "908c1d44235d938eb822e232ab8c046432820eba7f8aea311873d4413e24c890"
     },
     {
       "source": "tools/floor_check.py",
@@ -128,11 +128,19 @@
     },
     {
       "source": "tools/rigdef.py",
-      "sha256": "a0595dff62b9215a457c850fdbfa55029fbe2ac79c3a11e4d9eb014dd1f4e549"
+      "sha256": "fd5ed536438a5adc6a9d5b11c93653aae385d586d978a225a5f2a06dd6ee4e3a"
     },
     {
       "source": "tools/sheet.py",
       "sha256": "e2d9f313eb1564e77db9d37155b18c2b4e35ee4f929d59e3814abc10f3564b16"
+    },
+    {
+      "source": "tools/sleeve_seg.py",
+      "sha256": "317471790ed93998f8c41b1623cb09dca71ab787dbc0f963efac0aeaf4c7e25f"
+    },
+    {
+      "source": "tools/stretch.py",
+      "sha256": "682f9b0ec5c97cdf6709543158d3a16e330b2647bdfeb42d0f4f3b818a2fdd7c"
     }
   ]
 }

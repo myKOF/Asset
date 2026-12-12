@@ -70,6 +70,7 @@ for n, par, h, t in BONES:
 bpy.ops.object.mode_set(mode='OBJECT')
 BONE_NAMES = [b.name for b in arm_data.bones]
 PROP_BONES = ('Staff', 'Fx_Staff', 'Fx_Orb')
+SLEEVE_BONES = tuple(s + n for s in ('Left', 'Right') for n in ('Sleeve1', 'Sleeve2'))
 
 
 # ================================================================ skin weights (body via a watertight proxy, props rigid)
@@ -110,7 +111,7 @@ def make_proxy(voxel):
     return px, empty
 
 
-for n in PROP_BONES:
+for n in PROP_BONES + SLEEVE_BONES:
     arm_data.bones[n].use_deform = False
 for voxel in (0.014, 0.018, 0.022, 0.012, 0.026):
     proxy, empty = make_proxy(voxel)
@@ -119,7 +120,7 @@ for voxel in (0.014, 0.018, 0.022, 0.012, 0.026):
     bpy.data.objects.remove(proxy, do_unlink=True)
 else:
     raise SystemExit('bone heat weighting failed for every voxel size')
-for n in PROP_BONES:
+for n in PROP_BONES + SLEEVE_BONES:
     arm_data.bones[n].use_deform = True
 bpy.ops.object.select_all(action='DESELECT')
 for n in BONE_NAMES:
@@ -144,7 +145,7 @@ def seg_dist(p, a, b):
 REACH = {n: 0.45 for n in BONE_NAMES}
 REACH.update({s + n: r for s in ('Left', 'Right') for n, r in (('Hand', 0.075), ('Fingers', 0.065),
                                                                 ('ForeArm', 0.24), ('Arm', 0.30))})
-BODY_BONES = [n for n in BONE_NAMES if n not in PROP_BONES]
+BODY_BONES = [n for n in BONE_NAMES if n not in PROP_BONES + SLEEVE_BONES]
 W = []
 fixed = 0
 for v in verts:
@@ -178,6 +179,58 @@ for _ in range(2):
                 acc[g] = acc.get(g, 0.0) + x * k
         new[i] = {g: x / tot for g, x in acc.items()}
     W = new
+# ---- hanging sleeves: the flaps below the forearms (outside the robe ring) go to the Sleeve chains, which
+# hang from the forearm and swing; the heat weights glued their lower ends to the hips / robe.
+from sleeve_seg import sleeve_membership, smoothstep, welded_edges  # noqa: E402
+SLEEVE_M = np.zeros(NV)
+_tri = np.array([p.vertices[:3] for p in me.polygons])
+assert all(len(p.vertices) == 3 for p in me.polygons)
+WELD_E = welded_edges(CO, _tri)
+for side, sx in (('Left', 1), ('Right', -1)):
+    ia, ifo = vg[side + 'Arm'].index, vg[side + 'ForeArm'].index
+    i1, i2 = vg[side + 'Sleeve1'].index, vg[side + 'Sleeve2'].index
+    share = np.array([W[i].get(ia, 0.0) + W[i].get(ifo, 0.0) for i in range(NV)])
+    root = arm_data.bones[side + 'Sleeve1'].head_local; joint = arm_data.bones[side + 'Sleeve2'].head_local
+    m = sleeve_membership(CO, share, PROPS, sx, root.z, WELD_E)
+    t = smoothstep((root.z - 0.02 - CO[:, 2]) / 0.16)
+    b = smoothstep((joint.z + 0.08 - CO[:, 2]) / 0.16)
+    for i in np.where(m > 1e-3)[0]:
+        a_, f_ = W[i].get(ia, 0.0), W[i].get(ifo, 0.0)
+        armpart = {ia: a_ / (a_ + f_), ifo: f_ / (a_ + f_)} if a_ + f_ > 0.05 else {ifo: 1.0}
+        S = {g: x * (1 - t[i]) for g, x in armpart.items()}
+        S[i1] = t[i] * (1 - b[i]); S[i2] = t[i] * b[i]
+        new = {g: x * (1 - m[i]) for g, x in W[i].items()}
+        for g, x in S.items():
+            new[g] = new.get(g, 0.0) + x * m[i]
+        W[i] = new
+    SLEEVE_M = np.maximum(SLEEVE_M, m * t)
+    print('SLEEVE', side, 'verts', int((m > 0.5).sum()), 'hanging', int((m * t > 0.5).sum()))
+# The flap is sewn to the robe along its inner top edge (the underarm). Spread that seam over a few rings of
+# triangles so a raised arm stretches a band of cloth instead of one row of slivers.
+NB = len(vg)
+Wd = np.zeros((NV, NB))
+for i in range(NV):
+    for g, x in W[i].items():
+        Wd[i, g] += x
+_ea, _eb = WELD_E[:, 0], WELD_E[:, 1]
+for side, sx in (('Left', 1), ('Right', -1)):
+    mv = Wd[:, [vg[side + n].index for n in ('Shoulder', 'Arm', 'ForeArm', 'Hand', 'Fingers', 'Sleeve1', 'Sleeve2')]].sum(1)
+    root = arm_data.bones[side + 'Sleeve1'].head_local
+    region = (~PROPS) & (CO[:, 2] < root.z + 0.05) & (CO[:, 2] > 0.5) & (CO[:, 0] * sx > 0.08)
+    hard = np.abs(mv[_ea] - mv[_eb]) > 0.35
+    near = np.zeros(NV, bool); near[_ea[hard]] = True; near[_eb[hard]] = True
+    for _ in range(3):
+        grow = near.copy(); grow[_ea[near[_eb]]] = True; grow[_eb[near[_ea]]] = True; near = grow
+    near &= region
+    deg = np.bincount(np.r_[_ea, _eb], minlength=NV).astype(float)
+    for _ in range(10):
+        acc = np.zeros_like(Wd)
+        np.add.at(acc, _ea, Wd[_eb]); np.add.at(acc, _eb, Wd[_ea])
+        avg = acc / np.maximum(deg, 1)[:, None]
+        Wd[near] = 0.5 * Wd[near] + 0.5 * avg[near]
+    print('SEAM', side, 'hard edges', int(hard.sum()), 'smoothed verts', int(near.sum()))
+for i in range(NV):
+    W[i] = {g: Wd[i, g] for g in np.nonzero(Wd[i] > 1e-4)[0]}
 for v in verts:
     for gi in [g.group for g in v.groups]:
         vg[gi].remove([v.index])

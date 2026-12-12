@@ -115,18 +115,48 @@ ARM_L = {s: ((REST[s + 'ForeArm'].translation - REST[s + 'Arm'].translation).len
              (REST[s + 'Hand'].translation - REST[s + 'ForeArm'].translation).length) for s in ('Left', 'Right')}
 
 
+REST_ARM = {}
+for _s in ('Left', 'Right'):
+    _S0, _E0, _W0 = (REST[_s + n].translation.copy() for n in ('Arm', 'ForeArm', 'Hand'))
+    _u = (_W0 - _S0).normalized(); _pr = _E0 - _S0
+    REST_ARM[_s] = (_S0, _E0, _W0, (_pr - _pr.dot(_u) * _u).normalized(), (_E0 - _S0).cross(_W0 - _E0).normalized())
+
+
+def basis(d, n):
+    y = d.normalized(); z = (n - n.dot(y) * y).normalized()
+    return Matrix((y.cross(z), y, z)).transposed()
+
+
+def limb_q(d0, d, n0, n):
+    """Rotation taking a rest limb (direction d0, elbow-plane normal n0) to (d, n): keeps the rest twist, so the
+    sleeves on the arm keep hanging the way they were modelled instead of spinning about the arm."""
+    return (basis(d, n) @ basis(d0, n0).inverted()).to_quaternion()
+
+
+def arm_pole(side, chest_q, S, Wt):
+    """Elbow direction: the rest elbow (down and a little back) in the chest frame; with the hand raised above
+    the shoulder the elbow turns outward instead (an overhead pole along the arm axis would be degenerate)."""
+    sx = 1 if side == 'Left' else -1
+    u = chest_q.inverted() @ (Wt - S)
+    up = max(0.0, u.normalized().z) if u.length > 1e-6 else 0.0
+    k = smooth(min(1.0, up / 0.8))
+    return chest_q @ REST_ARM[side][3].lerp(Vector((sx, 0.15, -0.2)).normalized(), 0.85 * k)
+
+
 def solve_arm(side, Hm, chest_q):
     """Hand bone to armature matrix Hm (wrist at Hm.translation) with an analytic two-bone IK."""
-    sx = 1 if side == 'Left' else -1
     arm, fore, hand, fing = (side + n for n in ('Arm', 'ForeArm', 'Hand', 'Fingers'))
+    S0, E0, W0, _, n0 = REST_ARM[side]
     S = pbs[arm].head.copy()
     Wt = Hm.translation.copy()
     L1, L2 = ARM_L[side]
-    pole = chest_q @ Vector((sx * 0.9, 0.35, -0.35))
-    E, Wr = two_bone(S, Wt, L1, L2, pole)
-    place(arm, S, aim(arm, E - S))
+    E, Wr = two_bone(S, Wt, L1, L2, arm_pole(side, chest_q, S, Wt))
+    nrm = (E - S).cross(Wr - E)
+    if nrm.length < 1e-5:
+        nrm = chest_q @ n0
+    place(arm, S, limb_q(E0 - S0, E - S, n0, nrm))
     d = (Wr - E).normalized()
-    q0 = aim(fore, d)
+    q0 = limb_q(W0 - E0, Wr - E, n0, nrm)
     xf = (q0 @ REST[fore].to_quaternion()) @ Vector((1, 0, 0))
     xh = Hm.to_quaternion() @ Vector((1, 0, 0))
     xh = (xh - xh.dot(d) * d)
@@ -179,6 +209,123 @@ def place_orb(carry, of, free=None):
         G = Matrix.Translation(carry.to_quaternion() @ Vector(of)) @ (pbs['LeftHand'].matrix @ REST['LeftHand'].inverted())
     pbs['Fx_Orb'].matrix = G @ REST['Fx_Orb']; upd()
     return G
+
+
+# ================================================================ hanging sleeves
+# Sleeve1 hangs from the middle of the forearm, Sleeve2 below it. They hang with gravity (world down, turned with
+# the chest yaw), Sleeve1 follows a little of the forearm's turn, and both swing behind the root's acceleration
+# (damped pendulum cascade). Tips never go through the floor.
+SIDES = ('Left', 'Right')
+SLEEVE_FOLLOW = 0.35
+S_GAIN = 1.4                       # how far the flap swings for a given root acceleration
+S_OMEGA = (7.0, 5.5)
+S_ZETA = 0.30
+S_DRAG = 6.0                       # degrees of trail per m/s of glide
+S_FLUTTER = ((2.2, 1.6), (3.4, 2.4))
+S_FLOOR = 0.05
+
+
+def chest_yaw(q):
+    f = q @ Vector((0, -1, 0))
+    return math.degrees(math.atan2(f.x, -f.y))
+
+
+def sleeve_probe():
+    """Sleeve roots (world) and chest yaw of the current pose: the input of sleeve_sim."""
+    upd()
+    return {s: pbs[s + 'Sleeve1'].head.copy() for s in SIDES}, chest_yaw(chest_carry().to_quaternion())
+
+
+def sleeve_sim(probe, vfs, loop, init=None, flutter=False):
+    """probe: per frame (roots, yaw). Returns per frame {side: [(pitch1, roll1), (pitch2, roll2)]} in degrees;
+    + pitch swings the flap back, + roll swings it toward the character's left."""
+    n = len(probe) - 1
+    span = n if loop else n + 1
+
+    def pos(f, s):
+        if loop:
+            return probe[f % n][0][s]
+        return probe[max(0, min(n, f))][0][s]
+    reps = 4 if loop else 1
+    st = {s: None for s in SIDES}
+    out = []
+    for r in range(reps):
+        for f in range(span):
+            fr = {}
+            for s in SIDES:
+                A = (pos(f + 1, s) - 2 * pos(f, s) + pos(f - 1, s)) * FPS * FPS
+                if not loop and (f == 0 or f == n):
+                    A = Vector()
+                loc = rz(-probe[f % (n if loop else n + 1)][1]) @ A
+                eq = Vector((math.degrees(-loc.y / 9.81) * S_GAIN + S_DRAG * vfs[f],
+                             math.degrees(loc.x / 9.81) * S_GAIN))
+                eq = Vector((max(-55.0, min(55.0, eq.x)), max(-40.0, min(40.0, eq.y))))
+                if st[s] is None:
+                    base = [Vector(x) for x in init[s]] if init else [eq.copy(), eq.copy()]
+                    st[s] = [[base[k].copy(), Vector((0, 0))] for k in range(2)]
+                res = []
+                goal = eq
+                for k in range(2):
+                    a, v = st[s][k]
+                    w = S_OMEGA[k]
+                    for _ in range(4):
+                        dt_ = 1 / FPS / 4
+                        acc = w * w * (goal - a) - 2 * S_ZETA * w * v
+                        v = v + acc * dt_
+                        a = a + v * dt_
+                    st[s][k] = [a, v]
+                    res.append(a.copy())
+                    goal = a + 0.3 * eq
+                fr[s] = res
+            if r == reps - 1:
+                out.append(fr)
+    if loop:
+        out.append({s: [x.copy() for x in out[0][s]] for s in SIDES})
+    if flutter:
+        for f in range(n + 1):
+            for s in SIDES:
+                for k in range(2):
+                    ph = 2 * math.pi * (f / n - 0.12 * k) + (0.0 if s == 'Left' else 2.1)
+                    ap, ar = S_FLUTTER[k]
+                    out[f][s][k] = out[f][s][k] + Vector((ap * math.sin(ph), ar * math.sin(ph + 1.3)))
+    if init and not loop:
+        out[0] = {s: [Vector(x) for x in init[s]] for s in SIDES}
+        for f in range(max(0, n - 12), n + 1):
+            u = smooth((f - (n - 12)) / 12)
+            for s in SIDES:
+                for k in range(2):
+                    out[f][s][k] = out[f][s][k].lerp(Vector(init[s][k]), u)
+    return [{s: [tuple(x) for x in fr[s]] for s in SIDES} for fr in out]
+
+
+def pose_sleeves(ang, follow=SLEEVE_FOLLOW):
+    yaw = chest_yaw(chest_carry().to_quaternion())
+    for s in SIDES:
+        fore = s + 'ForeArm'
+        q_fore = pbs[fore].matrix.to_quaternion() @ REST[fore].to_quaternion().inverted()
+        tail = None
+        for k in range(2):
+            nm = s + 'Sleeve%d' % (k + 1)
+            a, b = ang[s][k]
+            q = rz(yaw) @ rx(a) @ ry(b)
+            if k == 0:
+                if q.dot(q_fore) < 0:
+                    q_fore.negate()
+                q = q.slerp(q_fore, follow)
+            head = pbs[nm].head.copy() if k == 0 else tail
+            L = arm_data.bones[nm].length
+            d = q @ (REST[nm].to_3x3() @ Vector((0, 1, 0))).normalized()
+            if head.z + d.z * L < S_FLOOR:
+                dz = max(-1.0, min(1.0, (S_FLOOR - head.z) / L))
+                h = Vector((d.x, d.y, 0))
+                if h.length < 1e-4:
+                    h = Vector((1 if s == 'Left' else -1, 0, 0))
+                h = h.normalized() * math.sqrt(max(0.0, 1 - dz * dz))
+                dn = Vector((h.x, h.y, dz))
+                q = d.rotation_difference(dn) @ q
+                d = dn
+            place(nm, head, q)
+            tail = head + d * L
 
 
 # ---- contact / clearance diagnostics
@@ -481,7 +628,7 @@ def report(name, rows):
           f'STAFF_CLEAR_MIN {clr:.3f} at f{[r[2] for r in rows].index(clr)} STAFF_MIN_Z {wz:.3f} at f{[r[3] for r in rows].index(wz)}')
 
 
-def pose_frame(c, robe, srel):
+def pose_frame(c, robe, srel, slv=None):
     qh = pose_trunk(c)
     robe_pose(qh, robe)
     upd()
@@ -495,6 +642,8 @@ def pose_frame(c, robe, srel):
     if lift > 0:
         G = Matrix.Translation((0, 0, lift)) @ G
     G, shift, miss = hold_staff(G, chest_q)
+    if slv is not None:
+        pose_sleeves(slv)
     return G, shift, miss, lmiss
 
 
@@ -504,10 +653,18 @@ def anchor(name):
 
 ARM_MOD.show_viewport = False
 CLIPS = {}
+_probe = []
+for f in range(NW + 1):
+    pose_frame(WALK_CHANS[f], WALK_ROBE[f], walk_staff(f))
+    _probe.append(sleeve_probe())
+WALK_SLV = sleeve_sim(_probe, [c['vf'] for c in WALK_CHANS], True, flutter=True)
+IDLE_SLV = WALK_SLV[0]
+print('SLEEVE walk range', [round(min(fr[s][k][j] for fr in WALK_SLV), 1) for s in SIDES for k in range(2) for j in range(2)],
+      [round(max(fr[s][k][j] for fr in WALK_SLV), 1) for s in SIDES for k in range(2) for j in range(2)])
 act = new_action('Walk'); prev = {}; rows = []
 for f in range(NW + 1):
     sc.frame_set(f)
-    G, sh, ms, lm = pose_frame(WALK_CHANS[f], WALK_ROBE[f], walk_staff(f))
+    G, sh, ms, lm = pose_frame(WALK_CHANS[f], WALK_ROBE[f], walk_staff(f), WALK_SLV[f])
     rows.append((sh, ms, staff_body_clearance(G), staff_min_z(G), lm))
     keyframe(f, prev)
 finish(act, NW, True)
@@ -523,15 +680,21 @@ for name, (spec, rel, src) in ATTACKS.items():
     n = keys[-1]['f']
     chans = [chans_at(keys, f) for f in range(n + 1)]
     robe = robe_sim(chans, False, init=IDLE_ROBE)
+    _probe = []
+    for f in range(n + 1):
+        pose_frame(chans[f], robe[f], staff_rel(keys, f))
+        _probe.append(sleeve_probe())
+    slv = sleeve_sim(_probe, [0.0] * (n + 1), False, init=IDLE_SLV)
+    print('SLEEVE', name, 'max swing', round(max(abs(x) for fr in slv for s in SIDES for k in range(2) for x in fr[s][k]), 1))
     act = new_action(name); prev = {}; rows = []
     for f in range(n + 1):
-        G, sh, ms, lm = pose_frame(chans[f], robe[f], staff_rel(keys, f))
+        G, sh, ms, lm = pose_frame(chans[f], robe[f], staff_rel(keys, f), slv[f])
         rows.append((sh, ms, staff_body_clearance(G), staff_min_z(G), lm))
         keyframe(f, prev)
     finish(act, n, False)
     report(name, rows)
     for f in (rel - 4, rel, rel + 2):
-        pose_frame(chans[f], robe[f], staff_rel(keys, f))
+        pose_frame(chans[f], robe[f], staff_rel(keys, f), slv[f])
         print('  f%d Fx_Orb' % f, anchor('Fx_Orb'), 'Fx_Staff', anchor('Fx_Staff'))
     CLIPS[name] = {'frames': n, 'loop': False, 'release': rel, 'from': 'Fx_Orb' if src == 'orb' else 'Fx_Staff',
                    'charge': [spec[1][0], rel]}
@@ -543,7 +706,7 @@ def body_min_z():
     m = ev.to_mesh()
     z = np.array([v.co.z for v in m.vertices])
     ev.to_mesh_clear()
-    return float(z[~PROPS].min())
+    return float(z[~PROPS & (SLEEVE_M < 0.5)].min())
 
 
 def robe_squash(hz):
@@ -552,7 +715,7 @@ def robe_squash(hz):
     return (1 + 0.35 * (1 - s), s, 1 + 0.35 * (1 - s))
 
 
-def die_pose(f, keys, chans, robe, lift, fall, orb_fall):
+def die_pose(f, keys, chans, robe, lift, fall, orb_fall, slv=None):
     c = dict(chans[f]); c['hz'] += lift
     qh = pose_trunk(c)
     robe_pose(qh, die_robe(f, robe[f]))
@@ -564,6 +727,8 @@ def die_pose(f, keys, chans, robe, lift, fall, orb_fall):
         place_orb(carry, c['of'])
         G = carry @ staff_G(*staff_rel(keys, f))
         G, _, _ = hold_staff(G, chest_q)
+        if slv is not None:
+            pose_sleeves(slv[f])
         return G
     G = fall[f]
     pbs['Staff'].matrix = G @ REST['Staff']; upd()
@@ -585,6 +750,8 @@ def die_pose(f, keys, chans, robe, lift, fall, orb_fall):
         pbs[fing].rotation_quaternion = Quaternion((1, 0, 0), D(-25 * u))
         upd()
     place_orb(carry, None, free=orb_fall[f])
+    if slv is not None:
+        pose_sleeves(slv[f], SLEEVE_FOLLOW * (1 - u) + 0.1 * u)
     return G
 
 
@@ -642,10 +809,17 @@ if not ONLY or ONLY == 'Die':
         R0 = G_ORB_RF.to_quaternion()
         q = Quaternion(axis, ang) @ R0
         orb_fall[f] = Matrix.Translation(P) @ q.to_matrix().to_4x4() @ Matrix.Translation(-P_ORB)
+    _probe = []
+    for f in range(n + 1):
+        die_pose(f, keys, chans, robe, 0.0, fall, orb_fall)
+        _probe.append(sleeve_probe())
+    slv = sleeve_sim(_probe, [0.0] * (n + 1), False, init=IDLE_SLV)
+    for f in range(n - 11, n + 1):                 # Die does not return to idle: hold the settled hang
+        slv[f] = slv[n - 12]
     ARM_MOD.show_viewport = True
     need = []
     for f in range(n + 1):
-        die_pose(f, keys, chans, robe, 0.0, fall, orb_fall)
+        die_pose(f, keys, chans, robe, 0.0, fall, orb_fall, slv)
         need.append(max(0.0, -body_min_z()))
     lift = [max(need[max(0, f - 3):f + 4]) for f in range(n + 1)]
     lift = [sum(lift[max(0, f - 2):f + 3]) / len(lift[max(0, f - 2):f + 3]) for f in range(n + 1)]
@@ -653,7 +827,7 @@ if not ONLY or ONLY == 'Die':
     print('DIE lift', [round(x, 3) for x in lift])
     act = new_action('Die'); prev = {}; rows = []
     for f in range(n + 1):
-        G = die_pose(f, keys, chans, robe, lift[f], fall, orb_fall)
+        G = die_pose(f, keys, chans, robe, lift[f], fall, orb_fall, slv)
         rows.append((0.0, 0.0, staff_body_clearance(G), staff_min_z(G), 0.0))
         keyframe(f, prev)
     print('DIE body_min_z final', round(body_min_z(), 3))
