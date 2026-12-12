@@ -1,0 +1,44 @@
+{
+ "clips": {
+  "Walk": {
+   "frames": 40,
+   "loop": true,
+   "speed": 0.03333333333333333
+  },
+  "Attack1": {
+   "frames": 52,
+   "loop": false,
+   "release": 24,
+   "from": "Fx_Orb",
+   "charge": [
+    6,
+    24
+   ]
+  },
+  "Attack2": {
+   "frames": 58,
+   "loop": false,
+   "release": 30,
+   "from": "Fx_Staff",
+   "charge": [
+    8,
+    30
+   ]
+  },
+  "Attack3": {
+   "frames": 66,
+   "loop": false,
+   "release": 38,
+   "from": "Fx_Orb",
+   "charge": [
+    10,
+    38
+   ]
+  },
+  "Die": {
+   "frames": 90,
+   "loop": false,
+   "release": 11
+  }
+ }
+}

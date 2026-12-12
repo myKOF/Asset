@@ -1,0 +1,51 @@
+# 骸骨巫妖 BOSS13（法師）
+
+- 來源：`sources/BOSS13.glb` 是使用者提供的角色模型（沒有骨架與動作，2026-12-12 由桌面交付）。一個網格、15,690 個頂點、三張 2048 貼圖；法杖、左手的法球與身體焊在同一個網格裡。
+- 自製：骨架綁定，以及 Walk、Attack1、Attack2、Attack3、Die 五段動作，都由 Claude 在 Blender 5.2 中以腳本製作，沒有使用第三方素材。動作依 keyframe-coach 規範製作：匯出目標為本專案 three.js（GLB），寫實風格。使用者指定這隻是法師：三段攻擊都是遠程施法，不拿法杖近戰打人。
+- 專屬法術子彈特效（Preset `boss-lich-*`）在專案裡製作與播放：`tools/vfx/authoring/author/boss-lich.cjs`、`js/boss-lich-fx.js`。
+- `tools/build.py`（接著執行 `build_rig.py`、`build_anim.py`）一次完成：法杖與法球分割、骨架、蒙皮、五段動作、可編輯的 `exports/boss13.blend`、成品 `exports/boss13.glb` 及動作參數 `exports/params.json`。
+- 頭像 `exports/boss13_lich.png` 由 `tools/portrait.py` 從成品的 Walk 第 0 格算繪，1080×1080 透明底，半身、略偏左前方（杖頭骷髏與法球都在畫面內）。
+
+## 模型與骨架
+
+- 網格平移，讓身體軸心落在原點。長袍拖地、沒有腿；成品讓下擺離地 0.07 米懸浮，全高約 1.9 米，面向 −Y（glTF 為 +Z）。
+- 23 根骨骼：Hips、Spine～Spine2、Neck、Head，左右 Shoulder／Arm／ForeArm／Hand／Fingers，長袍鏈 Robe1～Robe4（取代腿），法杖 Staff、杖頭骷髏掛點 Fx_Staff（不帶權重），以及法球 Fx_Orb。遊戲的法術特效以 Fx_Orb（法球中心）與 Fx_Staff（杖頭骷髏中心）兩個具名節點當發射點。
+- 法杖分割：在右手處切開網格，杖頭骷髏與上方吊飾會自成一塊；手下方的杖身用最小平方法擬合軸線，取半徑 4 公分內的部分（握把內只取杖芯 2.1 公分）。法球以球面擬合（球心、半徑 8.5 公分）選出。法杖與法球的面另外複製共用頂點與身體分開，各自剛性綁在 Staff、Fx_Orb 骨上。
+- 身體權重：刪去法杖與法球後做體素重網格代理（0.018），只保留最大的連通殼，再用 Blender 的熱擴散自動權重，轉移回原網格；移除距離過遠的影響，3.5 公分內空間平滑，每個頂點最多 4 根骨骼。
+
+## 動作
+
+左右以角色自己為準。右手全程剛性握住法杖（兩骨 IK）；左手以兩骨 IK 擺位，法球浮在掌上並可往上飄。長袍用四節串接的阻尼彈簧跟隨身體，拖地長袍只輕微擺動，水平轉向直接跟著臀部。
+
+| 遊戲動作 | 內容 | 格數（30fps） |
+| --- | --- | ---: |
+| Walk | 原地懸浮滑行：上下浮動、左右輕擺，法球在掌上輕輕起伏（循環，站立共用第 0 格） | 40（1.33 秒） |
+| Attack1 | 左手把法球收到頭側蓄力（上身向左扭），再朝目標推掌，法術子彈從法球射出（出手第 24 格） | 52（1.73 秒） |
+| Attack2 | 雙手把法杖高舉過頭（杖頭骷髏在鹿角上方），再往右前方砸地，杖身略往前傾，子彈從杖頭骷髏射出（出手第 30 格） | 58（1.93 秒） |
+| Attack3 | 先下沉，接著浮空升起約 0.2 米、雙手高舉，法球離掌上飄蓄力；停在頂點後左掌往前推出大法球，法杖仍高舉（出手第 38 格） | 66（2.20 秒） |
+| Die | 被擊退，第 11 格鬆手：法杖倒向右側平躺、法球落地彈兩下滾到左前方；身體沉進長袍，長袍縮成一堆，上身前傾癱在上面 | 90（3.00 秒） |
+
+- 敵方攻擊依規範給可讀的預備動作（蓄力 14～22 格）。`params.json` 記錄每段攻擊的蓄力起點、出手格（`release`）與發射掛點（`from`）。
+- 三段攻擊的第 0 格與最後一格、死亡的第 0 格都等於 Walk 第 0 格。Walk 循環接縫為 0。
+- 檢查：keyframe-coach `audit.py` 五段都沒有回報問題（無腳，所以沒做腳部檢查）；`tools/audit_run.py` 另外確認各段與站立姿勢銜接。製作過程每格檢查法杖是否穿進軀幹／頭部、手臂 IK 是否失準、法杖與長袍是否低於地面（`tools/floor_check.py`：Walk 最低 −1 公分，三段攻擊都在地面之上）。
+
+## 重建與檢查
+
+```
+blender -b --factory-startup --python-exit-code 1 -P tools/build.py -- sources/BOSS13.glb exports
+blender -b --factory-startup --python-exit-code 1 -P tools/portrait.py -- exports/boss13.glb exports/boss13_lich.png
+blender -b exports/boss13.blend --python-exit-code 1 -P tools/audit_run.py
+blender -b exports/boss13.blend --python-exit-code 1 -P tools/floor_check.py
+blender -b --factory-startup -P tools/render.py -- exports/boss13.glb <輸出資料夾> <動作名> 0,1,2,... side,q34 360 2.6 1.15
+python tools/gif.py <輸出資料夾> qa/boss13_<動作名>.gif <動作名> <最後一格>
+```
+
+`BOSS13_ONLY=<動作名>` 只重烤該段（加上 Walk）；`BOSS13_STAGE=seg` 或 `weights` 只輸出分割或權重的上色檢查圖。`qa/` 的五個 GIF 都是半速（側面與 3/4 視角並排），`qa/keyposes/` 是各段關鍵格的三視角接觸表。
+
+## 遊戲中的位置
+
+封魔塔第 13 隻 BOSS（18 隻 × 3 套材質排法）的第 1 套已接入；遊戲端的匯出與驗證用專案的 `tools/boss13/export.cjs`、`tools/boss13/verify-runtime.cjs`，說明見專案 `docs/assets/BOSS13_SOURCE.md`。`qa/runtime/` 是實機驗證結果。
+
+| 材質 | NPC 表識別碼 | 封魔塔樓層 | 模型 | 頭像 |
+| --- | --- | --- | --- | --- |
+| 第 1 套 | `tower_boss_13` 骸骨巫妖 | 13／63／113 | `images/models/npc3d/boss13.glb` | `sprites/boss/boss13_lich.png` |

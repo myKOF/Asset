@@ -1,0 +1,138 @@
+{
+  "asset": "boss13-antler-lich",
+  "author": "Claude",
+  "files": [
+    {
+      "source": "SOURCE.md",
+      "sha256": "be66a5a8ca33a5facb800ac811562932b0ba053167e99bc8e32bf05ad62829fa"
+    },
+    {
+      "source": "exports/boss13.blend",
+      "sha256": "e1fd6edc9ca0a355935bc20a25d109b1b81561c95af9ff440f3d590e60869705"
+    },
+    {
+      "source": "exports/boss13.glb",
+      "sha256": "c6091acf0d678901ebace35e9f47327846ea2f1e6c033f695a46fb919d3d7615"
+    },
+    {
+      "source": "exports/boss13_lich.png",
+      "sha256": "eac73b548c62eae792077fdc650b37a9a3dd13399dfe51c8ab35567429f09efd"
+    },
+    {
+      "source": "exports/params.json",
+      "sha256": "c7ada5aee588c5d7b108d0b9ef370dc9682c944cfc3c03f719bbc6b77019b997"
+    },
+    {
+      "source": "qa/boss13_Attack1.gif",
+      "sha256": "9724873cb71dce2128006ba431335c81c4c19110cdb041c6b2602d548eea08e0"
+    },
+    {
+      "source": "qa/boss13_Attack2.gif",
+      "sha256": "51a6b2a5a4b3b44004c79417c030b2c602c3dca0f73613260311896af0c3e387"
+    },
+    {
+      "source": "qa/boss13_Attack3.gif",
+      "sha256": "e8dde4d3d1644becac80fea4eac1ec9488756e5b59a46c7f4ad3c1b117e1e165"
+    },
+    {
+      "source": "qa/boss13_Die.gif",
+      "sha256": "ad6bdaf66c6dbc5f12a83830f67341138f47dd7cde1478b0f2f0e60f8163547e"
+    },
+    {
+      "source": "qa/boss13_Walk.gif",
+      "sha256": "e3f5d58c64cd85b3662c6e98e4d53317c605c1c62656c36243875e390d6aabd3"
+    },
+    {
+      "source": "qa/keyposes/sheet_Attack1.png",
+      "sha256": "d233f5447028649e8861fc5626eb3ee2e0cb025491fca896d5837724beb96b55"
+    },
+    {
+      "source": "qa/keyposes/sheet_Attack2.png",
+      "sha256": "477b9d5383c24836e42230280ab82d98e2128f91ff2b28e58a5c266d28a3c742"
+    },
+    {
+      "source": "qa/keyposes/sheet_Attack3.png",
+      "sha256": "78c139a213f858b757c1f79b847796e37d84c91b061b6ca1d77d3fba807c34f2"
+    },
+    {
+      "source": "qa/keyposes/sheet_Die.png",
+      "sha256": "8f10ca4ef8846588369094f2366ecac7e0eca8a5725acf0faed548a2b1b1a500"
+    },
+    {
+      "source": "qa/runtime/runtime-contact.png",
+      "sha256": "fba6b71e4a98ed37c7a5a2e8a709b9484658b4b1cac02a4ac452ff8bf5568cc1"
+    },
+    {
+      "source": "qa/runtime/runtime.json",
+      "sha256": "3a8ddde857e39975f8544ff13d3885ae0638a01e89ea2ce23a413c29864e6b21"
+    },
+    {
+      "source": "qa/runtime/tower-boss13-bolt-1.png",
+      "sha256": "cddc7051ba67ecac88474be5e49ca365e2220816897f191d1bbff06785fbb981"
+    },
+    {
+      "source": "qa/runtime/tower-boss13-bolt-2.png",
+      "sha256": "fdb9a39ed3a67a9c9f2c448468bbb269279268f0fea15b9cec007e87dedbf135"
+    },
+    {
+      "source": "qa/runtime/tower-boss13-bolt-3.png",
+      "sha256": "00ac7a9bfe4616e6a27f67c660f4661b3d5f710a0fe356bfe568c8f6251e1bb0"
+    },
+    {
+      "source": "qa/runtime/tower-boss13-dying.png",
+      "sha256": "00dd633911dcf268355dd79125ef6e59910de35edc77df88925d33d8188432bf"
+    },
+    {
+      "source": "qa/runtime/tower-boss13.png",
+      "sha256": "6b7aceff4bdea5b7d3a083b762ff0580d8d8b3737eadac3127edb9201d263ae9"
+    },
+    {
+      "source": "qa/runtime/tower-portraits.png",
+      "sha256": "1ae73dad3be3de7dde5fcabb1fdbbd093f6faa9b13d1a6ad442beb8e35642438"
+    },
+    {
+      "source": "sources/BOSS13.glb",
+      "sha256": "7fa18cb35210da83630e7b91dcf1c160805bf54e3b57c824eab1d8091fa0798f"
+    },
+    {
+      "source": "tools/audit_run.py",
+      "sha256": "cfb0e4640cc6348b9d46424d8e06e8b533ff041cfb1cf1640db17e73a880daab"
+    },
+    {
+      "source": "tools/build.py",
+      "sha256": "c8514b3814e4b4eec78cd2a163dc97c131dd203f65e001408b2af40687016cf0"
+    },
+    {
+      "source": "tools/build_anim.py",
+      "sha256": "3b32d0d3094e6fa7be7c6f859e224d6d75e2082509c316243da6e1e589e908fa"
+    },
+    {
+      "source": "tools/build_rig.py",
+      "sha256": "76d10333fe888cc5e2778e095e9d0d67bd40e6eb51f1cfe9a70bb2614ec2d459"
+    },
+    {
+      "source": "tools/floor_check.py",
+      "sha256": "2637bb6894940de5e2dfd0c4f34536bb66db2838c1dcde653dd761284db57141"
+    },
+    {
+      "source": "tools/gif.py",
+      "sha256": "a85d76f2111d3f2a7ae623d21ceb387782b55aaa7068c75866e0750027395b84"
+    },
+    {
+      "source": "tools/portrait.py",
+      "sha256": "deb6ba83fb06a021d6968e9b06e7767ce9a85da7ff9e39056e826ee088316388"
+    },
+    {
+      "source": "tools/render.py",
+      "sha256": "38df3ed165ff4fd9d14adfc10e872f94f3b53a1cb35a1d1743d8b4b5a2d1dcaa"
+    },
+    {
+      "source": "tools/rigdef.py",
+      "sha256": "a0595dff62b9215a457c850fdbfa55029fbe2ac79c3a11e4d9eb014dd1f4e549"
+    },
+    {
+      "source": "tools/sheet.py",
+      "sha256": "e2d9f313eb1564e77db9d37155b18c2b4e35ee4f929d59e3814abc10f3564b16"
+    }
+  ]
+}
