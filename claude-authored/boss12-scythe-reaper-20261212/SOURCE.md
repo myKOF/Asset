@@ -1,8 +1,11 @@
-# 鐮刀死神 BOSS12 首套材質
+# 鐮刀死神 BOSS12（第 1、2 套材質）
 
 - 來源：`sources/BOSS12.glb` 是使用者提供的角色模型（沒有骨架與動作，2026-12-12 由桌面交付）。一個網格、17,443 個頂點、三張 2048 貼圖；長柄鐮刀與身體焊在同一個網格裡。
 - 自製：骨架綁定，以及 Walk、Attack1、Attack2、Attack3、Die 五段動作，都由 Claude 在 Blender 5.2 中以腳本製作，沒有使用第三方素材。動作依 keyframe-coach 規範製作：匯出目標為本專案 three.js（GLB），寫實風格。
-- `tools/build.py` 一次完成：鐮刀分割、骨架、蒙皮、五段動作、可編輯的 `exports/boss12.blend`、成品 `exports/boss12.glb` 及動作參數 `exports/params.json`。從原檔重建的 GLB 逐位元相同。
+- 第 2 套：`sources/BOSS12_2.glb`（使用者 2026-12-12 交付）網格與首套逐頂點相同，只換三張貼圖（橄欖綠長袍、綠色刀刃）。
+- `tools/build.py` 一次完成：鐮刀分割、骨架、蒙皮、五段動作、可編輯的 `exports/boss12.blend`、成品 `exports/boss12.glb` 及動作參數 `exports/params.json`。第三個參數指定輸出檔名，第 2 套以 `boss12_lv2` 產生 `exports/boss12_lv2.glb`／`.blend`／`_params.json`。從原檔重建的 GLB 逐位元相同。
+- 骨架、權重與動作只由幾何決定（貼圖顏色只用於除錯統計），兩套 GLB 除了貼圖以外的 252 個資料區塊（網格、權重、骨架、五段動畫）逐位元相同。
+- 頭像 `exports/boss12_reaper.png`、`exports/boss12_reaper_lv2.png` 由 `tools/portrait.py` 從成品的 Walk 第 0 格算繪，1080×1080 透明底，半身、3/4 側（鐮刀刃超出畫面上緣）。
 
 ## 模型與骨架
 
@@ -32,6 +35,9 @@
 
 ```
 blender -b --factory-startup --python-exit-code 1 -P tools/build.py -- sources/BOSS12.glb exports
+blender -b --factory-startup --python-exit-code 1 -P tools/build.py -- sources/BOSS12_2.glb exports boss12_lv2
+blender -b --factory-startup --python-exit-code 1 -P tools/portrait.py -- exports/boss12.glb exports/boss12_reaper.png
+blender -b --factory-startup --python-exit-code 1 -P tools/portrait.py -- exports/boss12_lv2.glb exports/boss12_reaper_lv2.png
 blender -b --factory-startup -P tools/render.py -- exports/boss12.glb <輸出資料夾> <動作名> 0,1,2,... side,q34 360
 python tools/gif.py <輸出資料夾> qa/BOSS12_<動作名>.gif <動作名> <最後一格>
 ```
@@ -40,4 +46,9 @@ python tools/gif.py <輸出資料夾> qa/BOSS12_<動作名>.gif <動作名> <最
 
 ## 遊戲中的位置
 
-尚未接入遊戲（NPC 表、名稱、頭像都還沒做）。
+封魔塔第 12 隻 BOSS（18 隻 × 3 套材質排法），兩套都已接入；遊戲端的匯出與驗證用專案的 `tools/boss12/export.cjs`、`tools/boss12/verify-runtime.cjs`，說明見專案 `docs/assets/BOSS12_SOURCE.md`。`qa/runtime/`、`qa/runtime_lv2/` 是實機驗證結果（逐動作 180 個姿勢取樣、封魔塔實戰截圖與 `runtime.json`）。
+
+| 材質 | NPC 表識別碼 | 封魔塔樓層 | 模型 | 頭像 |
+| --- | --- | --- | --- | --- |
+| 第 1 套 | `tower_boss_12` 冥府死神 | 12／62／112 | `images/models/npc3d/boss12.glb` | `sprites/boss/boss12_reaper.png` |
+| 第 2 套 | `tower_boss_30` 腐朽死神 | 30／80／130 | `images/models/npc3d/boss12_lv2.glb` | `sprites/boss/boss12_reaper_lv2.png` |

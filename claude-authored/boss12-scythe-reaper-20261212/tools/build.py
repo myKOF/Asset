@@ -15,7 +15,9 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 from rigdef import BONES, SHIFT  # noqa: E402
 
-SRC, OUT = sys.argv[sys.argv.index('--') + 1:][:2]
+_args = sys.argv[sys.argv.index('--') + 1:]
+SRC, OUT = _args[:2]
+NAME = _args[2] if len(_args) > 2 else 'boss12'   # output stem: boss12 / boss12_lv2 (same mesh, other texture set)
 OUT = Path(OUT)
 OUT.mkdir(parents=True, exist_ok=True)
 STAGE = os.environ.get('BOSS12_STAGE', '')
@@ -1068,12 +1070,12 @@ if not ONLY or ONLY == 'Die':
 rig.animation_data.action = bpy.data.actions['Walk']
 sc.frame_start, sc.frame_end = 0, NW
 sc.frame_set(0)
-(OUT / 'params.json').write_text(json.dumps({'clips': CLIPS}, indent=1))
-bpy.ops.wm.save_as_mainfile(filepath=str(OUT / 'boss12.blend'))
+(OUT / (NAME + '_params.json' if NAME != 'boss12' else 'params.json')).write_text(json.dumps({'clips': CLIPS}, indent=1))
+bpy.ops.wm.save_as_mainfile(filepath=str(OUT / (NAME + '.blend')))
 bpy.ops.object.select_all(action='DESELECT')
 rig.select_set(True); body.select_set(True)
 bpy.ops.export_scene.gltf(
-    filepath=str(OUT / 'boss12.glb'), export_format='GLB', use_selection=True,
+    filepath=str(OUT / (NAME + '.glb')), export_format='GLB', use_selection=True,
     export_animation_mode='ACTIONS', export_force_sampling=True, export_frame_step=1,
     export_def_bones=True, export_skins=True, export_yup=True)
 print('BUILD_OK', json.dumps({'bones': len(arm_data.bones), 'clips': CLIPS}))

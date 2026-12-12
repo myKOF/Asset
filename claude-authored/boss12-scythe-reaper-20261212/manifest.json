@@ -4,15 +4,35 @@
   "files": [
     {
       "source": "SOURCE.md",
-      "sha256": "a180497054dae683f7200ee14c5f4cafcf150e890adab6f03c0eac8b6b5f2e94"
+      "sha256": "da007769a28ee31be50e02b3a85317723aeb7d1deeb07886ddf03cd64595d332"
     },
     {
       "source": "exports/boss12.blend",
-      "sha256": "be5ac1e3d709a330a0368db3fa3068d01c3f4dc7e5a8353a354dc094d51ddd2e"
+      "sha256": "3be595e80ccd91ecf62205a5d3edef59d4b5daefa45e8596ae3b40ac4acb0803"
     },
     {
       "source": "exports/boss12.glb",
       "sha256": "1f510946f77af66b4bcd44b39604a9b81d7445444b465b55ad155f6e00f6e1cc"
+    },
+    {
+      "source": "exports/boss12_lv2.blend",
+      "sha256": "226ff6ee0301bbf8d5aface1beadfe33eab22011547ac1816c6e0e1748d1e1ed"
+    },
+    {
+      "source": "exports/boss12_lv2.glb",
+      "sha256": "79fa655de498f76a3fba2fedffc49cff5b8aaee42b41cf981a12983ee6b22382"
+    },
+    {
+      "source": "exports/boss12_lv2_params.json",
+      "sha256": "97365e53a9a15fc71cc58a954309c1cc0c0f89456c020a006671b3c76f8927e3"
+    },
+    {
+      "source": "exports/boss12_reaper.png",
+      "sha256": "4b0b081a3061f59954d40704afa7a08dfad50e99acb144ca3aae14af4eabfd50"
+    },
+    {
+      "source": "exports/boss12_reaper_lv2.png",
+      "sha256": "0095f2e3523f6257e7d893fb353a4a9f3d2fed4bcf1deae9afcb0123552b9166"
     },
     {
       "source": "exports/params.json",
@@ -39,12 +59,56 @@
       "sha256": "b20e54f6ff36afb660e19ca999b9eda786f3c667eabc28d7fe829778a99227c5"
     },
     {
+      "source": "qa/runtime/runtime-contact.png",
+      "sha256": "334946b6013a776438a01f48c27a55b7e46a1a7ffebf756c62dff2eab41a5f8a"
+    },
+    {
+      "source": "qa/runtime/runtime.json",
+      "sha256": "25b5229e7585ce4e03db2dfd4d5420b3536e04afde50e3a7ab655effd79d0e80"
+    },
+    {
+      "source": "qa/runtime/tower-boss12-dying.png",
+      "sha256": "57397ecae9b2b53dc32613628a4df67204dbba36cad5c07a4fe87a6be1f7f01c"
+    },
+    {
+      "source": "qa/runtime/tower-boss12.png",
+      "sha256": "8a63f73cdb3df0784ed6a7ff0e49d06260ced6db5c812941ea84cd483795113c"
+    },
+    {
+      "source": "qa/runtime/tower-portraits.png",
+      "sha256": "1db44d569296c4c3383c71d9fbb91f3c4cba4f62c4b0f74cf695be6fcf5e9930"
+    },
+    {
+      "source": "qa/runtime_lv2/runtime-contact.png",
+      "sha256": "44d72be3745c580bae8916ea15125ee28f4e3d32cf5b7ee49211c6449fca8a71"
+    },
+    {
+      "source": "qa/runtime_lv2/runtime.json",
+      "sha256": "b63e264049b731cf09b6382a55d6b6c5dad2e8493e0eb7f27b0337e5be76fe54"
+    },
+    {
+      "source": "qa/runtime_lv2/tower-boss12-dying.png",
+      "sha256": "14f174d7816075b1e85791343690681ceb682e0999f4aa9c1910e3f96931d334"
+    },
+    {
+      "source": "qa/runtime_lv2/tower-boss12.png",
+      "sha256": "ab879f0c493529e6bccdc95ee4545e786b33cf3b585a3ff698ad900f5b005d36"
+    },
+    {
+      "source": "qa/runtime_lv2/tower-portraits.png",
+      "sha256": "42a448d8cb20bdd7077334409b4a6cf11ac1ae3a7ec94147d80655d7cfcf999b"
+    },
+    {
       "source": "sources/BOSS12.glb",
       "sha256": "9feff8bcd6efed7c6e79a7c1a02552c7651471f2321a82ec4ce00c870c32def2"
     },
     {
+      "source": "sources/BOSS12_2.glb",
+      "sha256": "7d443dd0dead1da96efd36dec29da8201c47402525879636a0eebfa135ef1541"
+    },
+    {
       "source": "tools/build.py",
-      "sha256": "1d70da8ca566621faceac45d579ac78011ff3914abfc98a06ff993b5c7577358"
+      "sha256": "e093f9963b04a0f582e6af4f016c539a5c4139a4c372db205b4cad6e97208948"
     },
     {
       "source": "tools/design.py",
@@ -57,6 +121,10 @@
     {
       "source": "tools/overlay.py",
       "sha256": "f3185d58bf188f0d74839269152668b63dc2baa0c0de907b183adc6edef7ccd5"
+    },
+    {
+      "source": "tools/portrait.py",
+      "sha256": "20ba5d298af52a7544b963ff000d0aa53c6feaa45b6411af741479928686c3b0"
     },
     {
       "source": "tools/render.py",

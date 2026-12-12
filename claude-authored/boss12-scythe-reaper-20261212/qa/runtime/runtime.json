@@ -1,0 +1,3116 @@
+{
+  "floor": 12,
+  "model": "images/models/npc3d/boss12.glb",
+  "portraits": {
+    "file": "sprites/boss/boss12_reaper.png",
+    "detail": 1080,
+    "thumbnail": 1080
+  },
+  "glbSHA256": "1f510946f77af66b4bcd44b39604a9b81d7445444b465b55ad155f6e00f6e1cc",
+  "testMode": {
+    "seed": 12,
+    "fixedSimulationSteps": true,
+    "autoAdvance": false,
+    "muted": true
+  },
+  "render": {
+    "frames": [
+      {
+        "clip": "Walk",
+        "t": 0,
+        "yaw": 0,
+        "bounds": {
+          "minX": 190,
+          "maxX": 288,
+          "minY": 160,
+          "maxY": 296
+        },
+        "solid": 4843
+      },
+      {
+        "clip": "Walk",
+        "t": 0.1666666716337204,
+        "yaw": 0,
+        "bounds": {
+          "minX": 191,
+          "maxX": 287,
+          "minY": 160,
+          "maxY": 293
+        },
+        "solid": 4741
+      },
+      {
+        "clip": "Walk",
+        "t": 0.3333333432674408,
+        "yaw": 0,
+        "bounds": {
+          "minX": 192,
+          "maxX": 286,
+          "minY": 164,
+          "maxY": 290
+        },
+        "solid": 4618
+      },
+      {
+        "clip": "Walk",
+        "t": 0.5000000149011612,
+        "yaw": 0,
+        "bounds": {
+          "minX": 191,
+          "maxX": 287,
+          "minY": 167,
+          "maxY": 288
+        },
+        "solid": 4538
+      },
+      {
+        "clip": "Walk",
+        "t": 0.6666666865348816,
+        "yaw": 0,
+        "bounds": {
+          "minX": 189,
+          "maxX": 288,
+          "minY": 169,
+          "maxY": 289
+        },
+        "solid": 4581
+      },
+      {
+        "clip": "Walk",
+        "t": 0.833333358168602,
+        "yaw": 0,
+        "bounds": {
+          "minX": 188,
+          "maxX": 289,
+          "minY": 168,
+          "maxY": 292
+        },
+        "solid": 4675
+      },
+      {
+        "clip": "Walk",
+        "t": 1.0000000298023224,
+        "yaw": 0,
+        "bounds": {
+          "minX": 187,
+          "maxX": 290,
+          "minY": 165,
+          "maxY": 295
+        },
+        "solid": 4804
+      },
+      {
+        "clip": "Walk",
+        "t": 1.1666667014360428,
+        "yaw": 0,
+        "bounds": {
+          "minX": 188,
+          "maxX": 289,
+          "minY": 162,
+          "maxY": 297
+        },
+        "solid": 4871
+      },
+      {
+        "clip": "Walk",
+        "t": 1.3333333730697632,
+        "yaw": 0,
+        "bounds": {
+          "minX": 190,
+          "maxX": 288,
+          "minY": 160,
+          "maxY": 296
+        },
+        "solid": 4843
+      },
+      {
+        "clip": "Walk",
+        "t": 0,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 224,
+          "maxX": 292,
+          "minY": 159,
+          "maxY": 308
+        },
+        "solid": 3600
+      },
+      {
+        "clip": "Walk",
+        "t": 0.1666666716337204,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 224,
+          "maxX": 295,
+          "minY": 156,
+          "maxY": 309
+        },
+        "solid": 3684
+      },
+      {
+        "clip": "Walk",
+        "t": 0.3333333432674408,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 222,
+          "maxX": 298,
+          "minY": 155,
+          "maxY": 308
+        },
+        "solid": 3729
+      },
+      {
+        "clip": "Walk",
+        "t": 0.5000000149011612,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 220,
+          "maxX": 300,
+          "minY": 158,
+          "maxY": 307
+        },
+        "solid": 3711
+      },
+      {
+        "clip": "Walk",
+        "t": 0.6666666865348816,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 219,
+          "maxX": 299,
+          "minY": 162,
+          "maxY": 307
+        },
+        "solid": 3638
+      },
+      {
+        "clip": "Walk",
+        "t": 0.833333358168602,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 220,
+          "maxX": 296,
+          "minY": 165,
+          "maxY": 307
+        },
+        "solid": 3549
+      },
+      {
+        "clip": "Walk",
+        "t": 1.0000000298023224,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 224,
+          "maxX": 292,
+          "minY": 166,
+          "maxY": 308
+        },
+        "solid": 3495
+      },
+      {
+        "clip": "Walk",
+        "t": 1.1666667014360428,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 225,
+          "maxX": 291,
+          "minY": 163,
+          "maxY": 309
+        },
+        "solid": 3521
+      },
+      {
+        "clip": "Walk",
+        "t": 1.3333333730697632,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 224,
+          "maxX": 292,
+          "minY": 159,
+          "maxY": 308
+        },
+        "solid": 3600
+      },
+      {
+        "clip": "Walk",
+        "t": 0,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 223,
+          "maxX": 321,
+          "minY": 132,
+          "maxY": 323
+        },
+        "solid": 5959
+      },
+      {
+        "clip": "Walk",
+        "t": 0.1666666716337204,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 224,
+          "maxX": 320,
+          "minY": 128,
+          "maxY": 321
+        },
+        "solid": 5982
+      },
+      {
+        "clip": "Walk",
+        "t": 0.3333333432674408,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 225,
+          "maxX": 319,
+          "minY": 125,
+          "maxY": 322
+        },
+        "solid": 6057
+      },
+      {
+        "clip": "Walk",
+        "t": 0.5000000149011612,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 224,
+          "maxX": 320,
+          "minY": 126,
+          "maxY": 323
+        },
+        "solid": 6089
+      },
+      {
+        "clip": "Walk",
+        "t": 0.6666666865348816,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 223,
+          "maxX": 322,
+          "minY": 128,
+          "maxY": 325
+        },
+        "solid": 6118
+      },
+      {
+        "clip": "Walk",
+        "t": 0.833333358168602,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 222,
+          "maxX": 323,
+          "minY": 131,
+          "maxY": 326
+        },
+        "solid": 6032
+      },
+      {
+        "clip": "Walk",
+        "t": 1.0000000298023224,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 221,
+          "maxX": 324,
+          "minY": 135,
+          "maxY": 326
+        },
+        "solid": 6004
+      },
+      {
+        "clip": "Walk",
+        "t": 1.1666667014360428,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 222,
+          "maxX": 323,
+          "minY": 135,
+          "maxY": 325
+        },
+        "solid": 5934
+      },
+      {
+        "clip": "Walk",
+        "t": 1.3333333730697632,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 223,
+          "maxX": 321,
+          "minY": 132,
+          "maxY": 323
+        },
+        "solid": 5959
+      },
+      {
+        "clip": "Walk",
+        "t": 0,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 219,
+          "maxX": 287,
+          "minY": 133,
+          "maxY": 311
+        },
+        "solid": 3778
+      },
+      {
+        "clip": "Walk",
+        "t": 0.1666666716337204,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 216,
+          "maxX": 287,
+          "minY": 133,
+          "maxY": 306
+        },
+        "solid": 3704
+      },
+      {
+        "clip": "Walk",
+        "t": 0.3333333432674408,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 213,
+          "maxX": 289,
+          "minY": 132,
+          "maxY": 304
+        },
+        "solid": 3677
+      },
+      {
+        "clip": "Walk",
+        "t": 0.5000000149011612,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 211,
+          "maxX": 291,
+          "minY": 134,
+          "maxY": 303
+        },
+        "solid": 3705
+      },
+      {
+        "clip": "Walk",
+        "t": 0.6666666865348816,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 212,
+          "maxX": 292,
+          "minY": 134,
+          "maxY": 306
+        },
+        "solid": 3751
+      },
+      {
+        "clip": "Walk",
+        "t": 0.833333358168602,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 215,
+          "maxX": 291,
+          "minY": 134,
+          "maxY": 310
+        },
+        "solid": 3810
+      },
+      {
+        "clip": "Walk",
+        "t": 1.0000000298023224,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 219,
+          "maxX": 287,
+          "minY": 134,
+          "maxY": 313
+        },
+        "solid": 3835
+      },
+      {
+        "clip": "Walk",
+        "t": 1.1666667014360428,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 220,
+          "maxX": 286,
+          "minY": 133,
+          "maxY": 313
+        },
+        "solid": 3822
+      },
+      {
+        "clip": "Walk",
+        "t": 1.3333333730697632,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 219,
+          "maxX": 287,
+          "minY": 133,
+          "maxY": 311
+        },
+        "solid": 3778
+      },
+      {
+        "clip": "Attack1",
+        "t": 0,
+        "yaw": 0,
+        "bounds": {
+          "minX": 190,
+          "maxX": 288,
+          "minY": 160,
+          "maxY": 296
+        },
+        "solid": 4843
+      },
+      {
+        "clip": "Attack1",
+        "t": 0.22499999403953552,
+        "yaw": 0,
+        "bounds": {
+          "minX": 196,
+          "maxX": 289,
+          "minY": 184,
+          "maxY": 305
+        },
+        "solid": 4447
+      },
+      {
+        "clip": "Attack1",
+        "t": 0.44999998807907104,
+        "yaw": 0,
+        "bounds": {
+          "minX": 219,
+          "maxX": 339,
+          "minY": 125,
+          "maxY": 302
+        },
+        "solid": 4727
+      },
+      {
+        "clip": "Attack1",
+        "t": 0.6749999821186066,
+        "yaw": 0,
+        "bounds": {
+          "minX": 215,
+          "maxX": 344,
+          "minY": 123,
+          "maxY": 306
+        },
+        "solid": 4858
+      },
+      {
+        "clip": "Attack1",
+        "t": 0.8999999761581421,
+        "yaw": 0,
+        "bounds": {
+          "minX": 213,
+          "maxX": 299,
+          "minY": 209,
+          "maxY": 320
+        },
+        "solid": 3937
+      },
+      {
+        "clip": "Attack1",
+        "t": 1.1249999701976776,
+        "yaw": 0,
+        "bounds": {
+          "minX": 215,
+          "maxX": 299,
+          "minY": 207,
+          "maxY": 318
+        },
+        "solid": 3995
+      },
+      {
+        "clip": "Attack1",
+        "t": 1.3499999642372131,
+        "yaw": 0,
+        "bounds": {
+          "minX": 188,
+          "maxX": 309,
+          "minY": 200,
+          "maxY": 305
+        },
+        "solid": 4699
+      },
+      {
+        "clip": "Attack1",
+        "t": 1.5749999582767487,
+        "yaw": 0,
+        "bounds": {
+          "minX": 193,
+          "maxX": 291,
+          "minY": 184,
+          "maxY": 304
+        },
+        "solid": 5007
+      },
+      {
+        "clip": "Attack1",
+        "t": 1.7999999523162842,
+        "yaw": 0,
+        "bounds": {
+          "minX": 190,
+          "maxX": 288,
+          "minY": 160,
+          "maxY": 296
+        },
+        "solid": 4843
+      },
+      {
+        "clip": "Attack1",
+        "t": 0,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 224,
+          "maxX": 292,
+          "minY": 159,
+          "maxY": 308
+        },
+        "solid": 3600
+      },
+      {
+        "clip": "Attack1",
+        "t": 0.22499999403953552,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 230,
+          "maxX": 311,
+          "minY": 169,
+          "maxY": 315
+        },
+        "solid": 3909
+      },
+      {
+        "clip": "Attack1",
+        "t": 0.44999998807907104,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 210,
+          "maxX": 288,
+          "minY": 113,
+          "maxY": 306
+        },
+        "solid": 4839
+      },
+      {
+        "clip": "Attack1",
+        "t": 0.6749999821186066,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 202,
+          "maxX": 285,
+          "minY": 112,
+          "maxY": 305
+        },
+        "solid": 5059
+      },
+      {
+        "clip": "Attack1",
+        "t": 0.8999999761581421,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 236,
+          "maxX": 349,
+          "minY": 183,
+          "maxY": 318
+        },
+        "solid": 4659
+      },
+      {
+        "clip": "Attack1",
+        "t": 1.1249999701976776,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 239,
+          "maxX": 347,
+          "minY": 183,
+          "maxY": 320
+        },
+        "solid": 4821
+      },
+      {
+        "clip": "Attack1",
+        "t": 1.3499999642372131,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 236,
+          "maxX": 338,
+          "minY": 182,
+          "maxY": 317
+        },
+        "solid": 4317
+      },
+      {
+        "clip": "Attack1",
+        "t": 1.5749999582767487,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 231,
+          "maxX": 316,
+          "minY": 181,
+          "maxY": 314
+        },
+        "solid": 3800
+      },
+      {
+        "clip": "Attack1",
+        "t": 1.7999999523162842,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 224,
+          "maxX": 292,
+          "minY": 159,
+          "maxY": 308
+        },
+        "solid": 3600
+      },
+      {
+        "clip": "Attack1",
+        "t": 0,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 223,
+          "maxX": 321,
+          "minY": 132,
+          "maxY": 323
+        },
+        "solid": 5959
+      },
+      {
+        "clip": "Attack1",
+        "t": 0.22499999403953552,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 222,
+          "maxX": 315,
+          "minY": 134,
+          "maxY": 323
+        },
+        "solid": 5755
+      },
+      {
+        "clip": "Attack1",
+        "t": 0.44999998807907104,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 171,
+          "maxX": 292,
+          "minY": 160,
+          "maxY": 312
+        },
+        "solid": 4635
+      },
+      {
+        "clip": "Attack1",
+        "t": 0.6749999821186066,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 167,
+          "maxX": 296,
+          "minY": 157,
+          "maxY": 305
+        },
+        "solid": 4322
+      },
+      {
+        "clip": "Attack1",
+        "t": 0.8999999761581421,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 213,
+          "maxX": 298,
+          "minY": 174,
+          "maxY": 315
+        },
+        "solid": 4814
+      },
+      {
+        "clip": "Attack1",
+        "t": 1.1249999701976776,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 212,
+          "maxX": 297,
+          "minY": 174,
+          "maxY": 319
+        },
+        "solid": 4852
+      },
+      {
+        "clip": "Attack1",
+        "t": 1.3499999642372131,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 201,
+          "maxX": 324,
+          "minY": 169,
+          "maxY": 318
+        },
+        "solid": 5725
+      },
+      {
+        "clip": "Attack1",
+        "t": 1.5749999582767487,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 220,
+          "maxX": 318,
+          "minY": 143,
+          "maxY": 320
+        },
+        "solid": 6045
+      },
+      {
+        "clip": "Attack1",
+        "t": 1.7999999523162842,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 223,
+          "maxX": 321,
+          "minY": 132,
+          "maxY": 323
+        },
+        "solid": 5959
+      },
+      {
+        "clip": "Attack1",
+        "t": 0,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 219,
+          "maxX": 287,
+          "minY": 133,
+          "maxY": 311
+        },
+        "solid": 3778
+      },
+      {
+        "clip": "Attack1",
+        "t": 0.22499999403953552,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 200,
+          "maxX": 281,
+          "minY": 149,
+          "maxY": 314
+        },
+        "solid": 3956
+      },
+      {
+        "clip": "Attack1",
+        "t": 0.44999998807907104,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 222,
+          "maxX": 301,
+          "minY": 154,
+          "maxY": 309
+        },
+        "solid": 4611
+      },
+      {
+        "clip": "Attack1",
+        "t": 0.6749999821186066,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 226,
+          "maxX": 309,
+          "minY": 163,
+          "maxY": 306
+        },
+        "solid": 4483
+      },
+      {
+        "clip": "Attack1",
+        "t": 0.8999999761581421,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 163,
+          "maxX": 276,
+          "minY": 201,
+          "maxY": 314
+        },
+        "solid": 3674
+      },
+      {
+        "clip": "Attack1",
+        "t": 1.1249999701976776,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 164,
+          "maxX": 273,
+          "minY": 200,
+          "maxY": 307
+        },
+        "solid": 3756
+      },
+      {
+        "clip": "Attack1",
+        "t": 1.3499999642372131,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 173,
+          "maxX": 276,
+          "minY": 167,
+          "maxY": 306
+        },
+        "solid": 4082
+      },
+      {
+        "clip": "Attack1",
+        "t": 1.5749999582767487,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 195,
+          "maxX": 281,
+          "minY": 136,
+          "maxY": 311
+        },
+        "solid": 4121
+      },
+      {
+        "clip": "Attack1",
+        "t": 1.7999999523162842,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 219,
+          "maxX": 287,
+          "minY": 133,
+          "maxY": 311
+        },
+        "solid": 3778
+      },
+      {
+        "clip": "Attack2",
+        "t": 0,
+        "yaw": 0,
+        "bounds": {
+          "minX": 190,
+          "maxX": 288,
+          "minY": 160,
+          "maxY": 296
+        },
+        "solid": 4843
+      },
+      {
+        "clip": "Attack2",
+        "t": 0.25,
+        "yaw": 0,
+        "bounds": {
+          "minX": 195,
+          "maxX": 289,
+          "minY": 177,
+          "maxY": 306
+        },
+        "solid": 4652
+      },
+      {
+        "clip": "Attack2",
+        "t": 0.5,
+        "yaw": 0,
+        "bounds": {
+          "minX": 200,
+          "maxX": 285,
+          "minY": 124,
+          "maxY": 305
+        },
+        "solid": 4295
+      },
+      {
+        "clip": "Attack2",
+        "t": 0.75,
+        "yaw": 0,
+        "bounds": {
+          "minX": 156,
+          "maxX": 287,
+          "minY": 183,
+          "maxY": 308
+        },
+        "solid": 4710
+      },
+      {
+        "clip": "Attack2",
+        "t": 1,
+        "yaw": 0,
+        "bounds": {
+          "minX": 216,
+          "maxX": 300,
+          "minY": 169,
+          "maxY": 315
+        },
+        "solid": 5027
+      },
+      {
+        "clip": "Attack2",
+        "t": 1.25,
+        "yaw": 0,
+        "bounds": {
+          "minX": 181,
+          "maxX": 290,
+          "minY": 189,
+          "maxY": 303
+        },
+        "solid": 4244
+      },
+      {
+        "clip": "Attack2",
+        "t": 1.5,
+        "yaw": 0,
+        "bounds": {
+          "minX": 197,
+          "maxX": 295,
+          "minY": 190,
+          "maxY": 305
+        },
+        "solid": 4270
+      },
+      {
+        "clip": "Attack2",
+        "t": 1.75,
+        "yaw": 0,
+        "bounds": {
+          "minX": 192,
+          "maxX": 288,
+          "minY": 168,
+          "maxY": 304
+        },
+        "solid": 4806
+      },
+      {
+        "clip": "Attack2",
+        "t": 2,
+        "yaw": 0,
+        "bounds": {
+          "minX": 190,
+          "maxX": 288,
+          "minY": 160,
+          "maxY": 296
+        },
+        "solid": 4843
+      },
+      {
+        "clip": "Attack2",
+        "t": 0,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 224,
+          "maxX": 292,
+          "minY": 159,
+          "maxY": 308
+        },
+        "solid": 3600
+      },
+      {
+        "clip": "Attack2",
+        "t": 0.25,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 231,
+          "maxX": 305,
+          "minY": 166,
+          "maxY": 315
+        },
+        "solid": 3742
+      },
+      {
+        "clip": "Attack2",
+        "t": 0.5,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 170,
+          "maxX": 288,
+          "minY": 162,
+          "maxY": 303
+        },
+        "solid": 4701
+      },
+      {
+        "clip": "Attack2",
+        "t": 0.75,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 233,
+          "maxX": 331,
+          "minY": 177,
+          "maxY": 306
+        },
+        "solid": 3715
+      },
+      {
+        "clip": "Attack2",
+        "t": 1,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 156,
+          "maxX": 283,
+          "minY": 184,
+          "maxY": 309
+        },
+        "solid": 3934
+      },
+      {
+        "clip": "Attack2",
+        "t": 1.25,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 229,
+          "maxX": 348,
+          "minY": 181,
+          "maxY": 311
+        },
+        "solid": 3981
+      },
+      {
+        "clip": "Attack2",
+        "t": 1.5,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 229,
+          "maxX": 353,
+          "minY": 180,
+          "maxY": 315
+        },
+        "solid": 3999
+      },
+      {
+        "clip": "Attack2",
+        "t": 1.75,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 229,
+          "maxX": 299,
+          "minY": 160,
+          "maxY": 311
+        },
+        "solid": 3705
+      },
+      {
+        "clip": "Attack2",
+        "t": 2,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 224,
+          "maxX": 292,
+          "minY": 159,
+          "maxY": 308
+        },
+        "solid": 3600
+      },
+      {
+        "clip": "Attack2",
+        "t": 0,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 223,
+          "maxX": 321,
+          "minY": 132,
+          "maxY": 323
+        },
+        "solid": 5959
+      },
+      {
+        "clip": "Attack2",
+        "t": 0.25,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 222,
+          "maxX": 316,
+          "minY": 134,
+          "maxY": 323
+        },
+        "solid": 5811
+      },
+      {
+        "clip": "Attack2",
+        "t": 0.5,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 226,
+          "maxX": 311,
+          "minY": 177,
+          "maxY": 310
+        },
+        "solid": 3582
+      },
+      {
+        "clip": "Attack2",
+        "t": 0.75,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 224,
+          "maxX": 356,
+          "minY": 170,
+          "maxY": 309
+        },
+        "solid": 5153
+      },
+      {
+        "clip": "Attack2",
+        "t": 1,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 210,
+          "maxX": 295,
+          "minY": 188,
+          "maxY": 305
+        },
+        "solid": 4100
+      },
+      {
+        "clip": "Attack2",
+        "t": 1.25,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 222,
+          "maxX": 330,
+          "minY": 173,
+          "maxY": 319
+        },
+        "solid": 4874
+      },
+      {
+        "clip": "Attack2",
+        "t": 1.5,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 216,
+          "maxX": 314,
+          "minY": 156,
+          "maxY": 319
+        },
+        "solid": 5230
+      },
+      {
+        "clip": "Attack2",
+        "t": 1.75,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 223,
+          "maxX": 319,
+          "minY": 129,
+          "maxY": 320
+        },
+        "solid": 5923
+      },
+      {
+        "clip": "Attack2",
+        "t": 2,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 223,
+          "maxX": 321,
+          "minY": 132,
+          "maxY": 323
+        },
+        "solid": 5959
+      },
+      {
+        "clip": "Attack2",
+        "t": 0,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 219,
+          "maxX": 287,
+          "minY": 133,
+          "maxY": 311
+        },
+        "solid": 3778
+      },
+      {
+        "clip": "Attack2",
+        "t": 0.25,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 206,
+          "maxX": 280,
+          "minY": 145,
+          "maxY": 314
+        },
+        "solid": 3688
+      },
+      {
+        "clip": "Attack2",
+        "t": 0.5,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 223,
+          "maxX": 341,
+          "minY": 137,
+          "maxY": 311
+        },
+        "solid": 5070
+      },
+      {
+        "clip": "Attack2",
+        "t": 0.75,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 179,
+          "maxX": 278,
+          "minY": 142,
+          "maxY": 311
+        },
+        "solid": 4463
+      },
+      {
+        "clip": "Attack2",
+        "t": 1,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 228,
+          "maxX": 355,
+          "minY": 176,
+          "maxY": 311
+        },
+        "solid": 4024
+      },
+      {
+        "clip": "Attack2",
+        "t": 1.25,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 163,
+          "maxX": 283,
+          "minY": 182,
+          "maxY": 310
+        },
+        "solid": 4229
+      },
+      {
+        "clip": "Attack2",
+        "t": 1.5,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 158,
+          "maxX": 282,
+          "minY": 165,
+          "maxY": 309
+        },
+        "solid": 4248
+      },
+      {
+        "clip": "Attack2",
+        "t": 1.75,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 212,
+          "maxX": 283,
+          "minY": 136,
+          "maxY": 313
+        },
+        "solid": 3900
+      },
+      {
+        "clip": "Attack2",
+        "t": 2,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 219,
+          "maxX": 287,
+          "minY": 133,
+          "maxY": 311
+        },
+        "solid": 3778
+      },
+      {
+        "clip": "Attack3",
+        "t": 0,
+        "yaw": 0,
+        "bounds": {
+          "minX": 190,
+          "maxX": 288,
+          "minY": 160,
+          "maxY": 296
+        },
+        "solid": 4843
+      },
+      {
+        "clip": "Attack3",
+        "t": 0.2666666805744171,
+        "yaw": 0,
+        "bounds": {
+          "minX": 190,
+          "maxX": 288,
+          "minY": 184,
+          "maxY": 306
+        },
+        "solid": 4535
+      },
+      {
+        "clip": "Attack3",
+        "t": 0.5333333611488342,
+        "yaw": 0,
+        "bounds": {
+          "minX": 215,
+          "maxX": 287,
+          "minY": 112,
+          "maxY": 301
+        },
+        "solid": 5137
+      },
+      {
+        "clip": "Attack3",
+        "t": 0.8000000417232513,
+        "yaw": 0,
+        "bounds": {
+          "minX": 215,
+          "maxX": 285,
+          "minY": 100,
+          "maxY": 302
+        },
+        "solid": 5405
+      },
+      {
+        "clip": "Attack3",
+        "t": 1.0666667222976685,
+        "yaw": 0,
+        "bounds": {
+          "minX": 224,
+          "maxX": 288,
+          "minY": 226,
+          "maxY": 327
+        },
+        "solid": 2920
+      },
+      {
+        "clip": "Attack3",
+        "t": 1.3333334028720856,
+        "yaw": 0,
+        "bounds": {
+          "minX": 224,
+          "maxX": 288,
+          "minY": 222,
+          "maxY": 322
+        },
+        "solid": 3004
+      },
+      {
+        "clip": "Attack3",
+        "t": 1.6000000834465027,
+        "yaw": 0,
+        "bounds": {
+          "minX": 224,
+          "maxX": 288,
+          "minY": 189,
+          "maxY": 306
+        },
+        "solid": 3670
+      },
+      {
+        "clip": "Attack3",
+        "t": 1.8666667640209198,
+        "yaw": 0,
+        "bounds": {
+          "minX": 215,
+          "maxX": 288,
+          "minY": 178,
+          "maxY": 310
+        },
+        "solid": 4304
+      },
+      {
+        "clip": "Attack3",
+        "t": 2.133333444595337,
+        "yaw": 0,
+        "bounds": {
+          "minX": 190,
+          "maxX": 288,
+          "minY": 160,
+          "maxY": 296
+        },
+        "solid": 4843
+      },
+      {
+        "clip": "Attack3",
+        "t": 0,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 224,
+          "maxX": 292,
+          "minY": 159,
+          "maxY": 308
+        },
+        "solid": 3600
+      },
+      {
+        "clip": "Attack3",
+        "t": 0.2666666805744171,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 230,
+          "maxX": 305,
+          "minY": 172,
+          "maxY": 315
+        },
+        "solid": 3679
+      },
+      {
+        "clip": "Attack3",
+        "t": 0.5333333611488342,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 197,
+          "maxX": 295,
+          "minY": 148,
+          "maxY": 306
+        },
+        "solid": 4137
+      },
+      {
+        "clip": "Attack3",
+        "t": 0.8000000417232513,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 166,
+          "maxX": 291,
+          "minY": 131,
+          "maxY": 301
+        },
+        "solid": 4566
+      },
+      {
+        "clip": "Attack3",
+        "t": 1.0666667222976685,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 242,
+          "maxX": 396,
+          "minY": 199,
+          "maxY": 319
+        },
+        "solid": 4443
+      },
+      {
+        "clip": "Attack3",
+        "t": 1.3333334028720856,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 244,
+          "maxX": 393,
+          "minY": 197,
+          "maxY": 314
+        },
+        "solid": 4379
+      },
+      {
+        "clip": "Attack3",
+        "t": 1.6000000834465027,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 241,
+          "maxX": 357,
+          "minY": 152,
+          "maxY": 309
+        },
+        "solid": 4204
+      },
+      {
+        "clip": "Attack3",
+        "t": 1.8666667640209198,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 233,
+          "maxX": 341,
+          "minY": 157,
+          "maxY": 312
+        },
+        "solid": 4034
+      },
+      {
+        "clip": "Attack3",
+        "t": 2.133333444595337,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 224,
+          "maxX": 292,
+          "minY": 159,
+          "maxY": 308
+        },
+        "solid": 3600
+      },
+      {
+        "clip": "Attack3",
+        "t": 0,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 223,
+          "maxX": 321,
+          "minY": 132,
+          "maxY": 323
+        },
+        "solid": 5959
+      },
+      {
+        "clip": "Attack3",
+        "t": 0.2666666805744171,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 223,
+          "maxX": 321,
+          "minY": 136,
+          "maxY": 324
+        },
+        "solid": 5884
+      },
+      {
+        "clip": "Attack3",
+        "t": 0.5333333611488342,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 224,
+          "maxX": 296,
+          "minY": 127,
+          "maxY": 311
+        },
+        "solid": 5119
+      },
+      {
+        "clip": "Attack3",
+        "t": 0.8000000417232513,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 225,
+          "maxX": 296,
+          "minY": 131,
+          "maxY": 299
+        },
+        "solid": 4869
+      },
+      {
+        "clip": "Attack3",
+        "t": 1.0666667222976685,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 223,
+          "maxX": 287,
+          "minY": 146,
+          "maxY": 315
+        },
+        "solid": 4456
+      },
+      {
+        "clip": "Attack3",
+        "t": 1.3333334028720856,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 223,
+          "maxX": 287,
+          "minY": 141,
+          "maxY": 320
+        },
+        "solid": 4528
+      },
+      {
+        "clip": "Attack3",
+        "t": 1.6000000834465027,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 223,
+          "maxX": 287,
+          "minY": 112,
+          "maxY": 315
+        },
+        "solid": 4952
+      },
+      {
+        "clip": "Attack3",
+        "t": 1.8666667640209198,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 223,
+          "maxX": 296,
+          "minY": 118,
+          "maxY": 316
+        },
+        "solid": 5551
+      },
+      {
+        "clip": "Attack3",
+        "t": 2.133333444595337,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 223,
+          "maxX": 321,
+          "minY": 132,
+          "maxY": 323
+        },
+        "solid": 5959
+      },
+      {
+        "clip": "Attack3",
+        "t": 0,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 219,
+          "maxX": 287,
+          "minY": 133,
+          "maxY": 311
+        },
+        "solid": 3778
+      },
+      {
+        "clip": "Attack3",
+        "t": 0.2666666805744171,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 206,
+          "maxX": 281,
+          "minY": 146,
+          "maxY": 315
+        },
+        "solid": 3714
+      },
+      {
+        "clip": "Attack3",
+        "t": 0.5333333611488342,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 216,
+          "maxX": 315,
+          "minY": 112,
+          "maxY": 306
+        },
+        "solid": 4836
+      },
+      {
+        "clip": "Attack3",
+        "t": 0.8000000417232513,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 220,
+          "maxX": 345,
+          "minY": 110,
+          "maxY": 300
+        },
+        "solid": 4964
+      },
+      {
+        "clip": "Attack3",
+        "t": 1.0666667222976685,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 116,
+          "maxX": 269,
+          "minY": 200,
+          "maxY": 319
+        },
+        "solid": 4424
+      },
+      {
+        "clip": "Attack3",
+        "t": 1.3333334028720856,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 118,
+          "maxX": 267,
+          "minY": 197,
+          "maxY": 314
+        },
+        "solid": 4379
+      },
+      {
+        "clip": "Attack3",
+        "t": 1.6000000834465027,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 154,
+          "maxX": 271,
+          "minY": 150,
+          "maxY": 309
+        },
+        "solid": 4188
+      },
+      {
+        "clip": "Attack3",
+        "t": 1.8666667640209198,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 170,
+          "maxX": 278,
+          "minY": 140,
+          "maxY": 314
+        },
+        "solid": 4038
+      },
+      {
+        "clip": "Attack3",
+        "t": 2.133333444595337,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 219,
+          "maxX": 287,
+          "minY": 133,
+          "maxY": 311
+        },
+        "solid": 3778
+      },
+      {
+        "clip": "Die",
+        "t": 0,
+        "yaw": 0,
+        "bounds": {
+          "minX": 190,
+          "maxX": 288,
+          "minY": 160,
+          "maxY": 296
+        },
+        "solid": 4843
+      },
+      {
+        "clip": "Die",
+        "t": 0.375,
+        "yaw": 0,
+        "bounds": {
+          "minX": 186,
+          "maxX": 291,
+          "minY": 128,
+          "maxY": 311
+        },
+        "solid": 6094
+      },
+      {
+        "clip": "Die",
+        "t": 0.75,
+        "yaw": 0,
+        "bounds": {
+          "minX": 165,
+          "maxX": 290,
+          "minY": 193,
+          "maxY": 299
+        },
+        "solid": 4752
+      },
+      {
+        "clip": "Die",
+        "t": 1.125,
+        "yaw": 0,
+        "bounds": {
+          "minX": 139,
+          "maxX": 293,
+          "minY": 241,
+          "maxY": 362
+        },
+        "solid": 3910
+      },
+      {
+        "clip": "Die",
+        "t": 1.5,
+        "yaw": 0,
+        "bounds": {
+          "minX": 138,
+          "maxX": 290,
+          "minY": 266,
+          "maxY": 371
+        },
+        "solid": 2953
+      },
+      {
+        "clip": "Die",
+        "t": 1.875,
+        "yaw": 0,
+        "bounds": {
+          "minX": 138,
+          "maxX": 293,
+          "minY": 285,
+          "maxY": 371
+        },
+        "solid": 3278
+      },
+      {
+        "clip": "Die",
+        "t": 2.25,
+        "yaw": 0,
+        "bounds": {
+          "minX": 138,
+          "maxX": 293,
+          "minY": 288,
+          "maxY": 371
+        },
+        "solid": 3406
+      },
+      {
+        "clip": "Die",
+        "t": 2.625,
+        "yaw": 0,
+        "bounds": {
+          "minX": 138,
+          "maxX": 293,
+          "minY": 288,
+          "maxY": 371
+        },
+        "solid": 3406
+      },
+      {
+        "clip": "Die",
+        "t": 3,
+        "yaw": 0,
+        "bounds": {
+          "minX": 138,
+          "maxX": 293,
+          "minY": 288,
+          "maxY": 371
+        },
+        "solid": 3406
+      },
+      {
+        "clip": "Die",
+        "t": 0,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 224,
+          "maxX": 292,
+          "minY": 159,
+          "maxY": 308
+        },
+        "solid": 3600
+      },
+      {
+        "clip": "Die",
+        "t": 0.375,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 218,
+          "maxX": 274,
+          "minY": 164,
+          "maxY": 309
+        },
+        "solid": 3256
+      },
+      {
+        "clip": "Die",
+        "t": 0.75,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 207,
+          "maxX": 281,
+          "minY": 205,
+          "maxY": 322
+        },
+        "solid": 3631
+      },
+      {
+        "clip": "Die",
+        "t": 1.125,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 189,
+          "maxX": 351,
+          "minY": 233,
+          "maxY": 380
+        },
+        "solid": 4096
+      },
+      {
+        "clip": "Die",
+        "t": 1.5,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 190,
+          "maxX": 352,
+          "minY": 252,
+          "maxY": 384
+        },
+        "solid": 4211
+      },
+      {
+        "clip": "Die",
+        "t": 1.875,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 213,
+          "maxX": 364,
+          "minY": 278,
+          "maxY": 384
+        },
+        "solid": 4483
+      },
+      {
+        "clip": "Die",
+        "t": 2.25,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 214,
+          "maxX": 365,
+          "minY": 281,
+          "maxY": 384
+        },
+        "solid": 4500
+      },
+      {
+        "clip": "Die",
+        "t": 2.625,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 214,
+          "maxX": 365,
+          "minY": 281,
+          "maxY": 384
+        },
+        "solid": 4500
+      },
+      {
+        "clip": "Die",
+        "t": 3,
+        "yaw": 1.5707963267948966,
+        "bounds": {
+          "minX": 214,
+          "maxX": 365,
+          "minY": 281,
+          "maxY": 384
+        },
+        "solid": 4500
+      },
+      {
+        "clip": "Die",
+        "t": 0,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 223,
+          "maxX": 321,
+          "minY": 132,
+          "maxY": 323
+        },
+        "solid": 5959
+      },
+      {
+        "clip": "Die",
+        "t": 0.375,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 220,
+          "maxX": 325,
+          "minY": 166,
+          "maxY": 310
+        },
+        "solid": 4714
+      },
+      {
+        "clip": "Die",
+        "t": 0.75,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 221,
+          "maxX": 346,
+          "minY": 183,
+          "maxY": 346
+        },
+        "solid": 5778
+      },
+      {
+        "clip": "Die",
+        "t": 1.125,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 219,
+          "maxX": 372,
+          "minY": 223,
+          "maxY": 345
+        },
+        "solid": 5520
+      },
+      {
+        "clip": "Die",
+        "t": 1.5,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 221,
+          "maxX": 373,
+          "minY": 228,
+          "maxY": 343
+        },
+        "solid": 5226
+      },
+      {
+        "clip": "Die",
+        "t": 1.875,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 218,
+          "maxX": 373,
+          "minY": 245,
+          "maxY": 342
+        },
+        "solid": 3848
+      },
+      {
+        "clip": "Die",
+        "t": 2.25,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 218,
+          "maxX": 373,
+          "minY": 249,
+          "maxY": 342
+        },
+        "solid": 3732
+      },
+      {
+        "clip": "Die",
+        "t": 2.625,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 218,
+          "maxX": 373,
+          "minY": 249,
+          "maxY": 342
+        },
+        "solid": 3732
+      },
+      {
+        "clip": "Die",
+        "t": 3,
+        "yaw": 3.141592653589793,
+        "bounds": {
+          "minX": 218,
+          "maxX": 373,
+          "minY": 249,
+          "maxY": 342
+        },
+        "solid": 3732
+      },
+      {
+        "clip": "Die",
+        "t": 0,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 219,
+          "maxX": 287,
+          "minY": 133,
+          "maxY": 311
+        },
+        "solid": 3778
+      },
+      {
+        "clip": "Die",
+        "t": 0.375,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 237,
+          "maxX": 293,
+          "minY": 129,
+          "maxY": 311
+        },
+        "solid": 4129
+      },
+      {
+        "clip": "Die",
+        "t": 0.75,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 230,
+          "maxX": 305,
+          "minY": 163,
+          "maxY": 321
+        },
+        "solid": 3487
+      },
+      {
+        "clip": "Die",
+        "t": 1.125,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 160,
+          "maxX": 322,
+          "minY": 235,
+          "maxY": 338
+        },
+        "solid": 4155
+      },
+      {
+        "clip": "Die",
+        "t": 1.5,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 159,
+          "maxX": 322,
+          "minY": 248,
+          "maxY": 341
+        },
+        "solid": 4297
+      },
+      {
+        "clip": "Die",
+        "t": 1.875,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 147,
+          "maxX": 297,
+          "minY": 265,
+          "maxY": 340
+        },
+        "solid": 4551
+      },
+      {
+        "clip": "Die",
+        "t": 2.25,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 146,
+          "maxX": 296,
+          "minY": 265,
+          "maxY": 343
+        },
+        "solid": 4665
+      },
+      {
+        "clip": "Die",
+        "t": 2.625,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 146,
+          "maxX": 296,
+          "minY": 265,
+          "maxY": 343
+        },
+        "solid": 4665
+      },
+      {
+        "clip": "Die",
+        "t": 3,
+        "yaw": 4.71238898038469,
+        "bounds": {
+          "minX": 146,
+          "maxX": 296,
+          "minY": 265,
+          "maxY": 343
+        },
+        "solid": 4665
+      }
+    ],
+    "count": 180,
+    "attacks": [
+      {
+        "clip": "Attack1",
+        "speed": 6.3529410081751205,
+        "seconds": 0.2833343333333333
+      },
+      {
+        "clip": "Attack2",
+        "speed": 7.0588235294117645,
+        "seconds": 0.2833343333333333
+      },
+      {
+        "clip": "Attack3",
+        "speed": 7.529412157395307,
+        "seconds": 0.2833343333333333
+      }
+    ],
+    "idle": {
+      "clip": "Walk",
+      "time": 0,
+      "paused": true
+    },
+    "death": {
+      "time": 3,
+      "paused": true,
+      "speed": 1
+    },
+    "locomotionMetersPerSecond": 0
+  },
+  "live": {
+    "commands": [
+      {
+        "line": "gold 100000000000",
+        "result": {
+          "ok": true,
+          "message": "增加 100B gold"
+        }
+      },
+      {
+        "line": "level 300",
+        "result": {
+          "ok": true,
+          "message": "玩家等級設定為 Lv.300"
+        }
+      },
+      {
+        "line": "god 1",
+        "result": {
+          "ok": true,
+          "message": "鎖血開啟：我方生命最低保留 1，不會死亡"
+        }
+      },
+      {
+        "line": "damage 0",
+        "result": {
+          "ok": true,
+          "message": "每次命中強制傷害為0（damage off解除）"
+        }
+      },
+      {
+        "line": "tower_jump 12",
+        "result": {
+          "ok": true,
+          "message": "已跳至封魔塔第 12 層，之前的樓層視為已挑戰成功"
+        }
+      },
+      {
+        "line": "maxstats",
+        "result": {
+          "ok": true,
+          "message": "測試基準組：攻速 5（上限）、冷卻縮減 60%（上限）、命中 999（statset clear 可清除）"
+        }
+      },
+      {
+        "line": "damage 100%",
+        "result": {
+          "ok": true,
+          "message": "每次命中強制扣除目標最大生命的100%（damage off解除）"
+        }
+      }
+    ],
+    "entered": true,
+    "seen": [
+      "Walk",
+      "Attack1",
+      "Attack2",
+      "Attack3"
+    ],
+    "states": [
+      {
+        "at": 1797053020237,
+        "id": "tb-float",
+        "x": 470,
+        "y": -226,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "idle",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1797053020371,
+        "id": "tb-float",
+        "x": 454,
+        "y": -226,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "walk",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1797053020506,
+        "id": "tb-float",
+        "x": 449,
+        "y": -226,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "walk",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1797053020624,
+        "id": "tb-float",
+        "x": 408,
+        "y": -226,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "walk",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1797053020755,
+        "id": "tb-float",
+        "x": 383,
+        "y": -226,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "walk",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1797053020896,
+        "id": "tb-float",
+        "x": 352,
+        "y": -226,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "walk",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1797053021035,
+        "id": "tb-float",
+        "x": 323,
+        "y": -226,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "walk",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1797053021188,
+        "id": "tb-float",
+        "x": 290,
+        "y": -226,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "walk",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1797053021323,
+        "id": "tb-float",
+        "x": 259,
+        "y": -226,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "walk",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1797053021445,
+        "id": "tb-float",
+        "x": 247,
+        "y": -226,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "walk",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1797053021566,
+        "id": "tb-float",
+        "x": 239,
+        "y": -226,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "idle",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1797053021703,
+        "id": "tb-float",
+        "x": 239,
+        "y": -226,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "idle",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1797053021826,
+        "id": "tb-float",
+        "x": 239,
+        "y": -226,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "attack",
+        "npc3d": true,
+        "clip": "Attack1"
+      },
+      {
+        "at": 1797053021955,
+        "id": "tb-float",
+        "x": 239,
+        "y": -226,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "attack",
+        "npc3d": true,
+        "clip": "Attack1"
+      },
+      {
+        "at": 1797053022080,
+        "id": "tb-float",
+        "x": 239,
+        "y": -226,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "attack",
+        "npc3d": true,
+        "clip": "Attack1"
+      },
+      {
+        "at": 1797053022213,
+        "id": "tb-float",
+        "x": 239,
+        "y": -226,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "attack",
+        "npc3d": true,
+        "clip": "Attack1"
+      },
+      {
+        "at": 1797053022372,
+        "id": "tb-float",
+        "x": 239,
+        "y": -226,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "attack",
+        "npc3d": true,
+        "clip": "Attack1"
+      },
+      {
+        "at": 1797053022508,
+        "id": "tb-float",
+        "x": 239,
+        "y": -226,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "attack",
+        "npc3d": true,
+        "clip": "Attack1"
+      },
+      {
+        "at": 1797053022625,
+        "id": "tb-float",
+        "x": 239,
+        "y": -226,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "attack",
+        "npc3d": true,
+        "clip": "Attack1"
+      },
+      {
+        "at": 1797053022769,
+        "id": "tb-float",
+        "x": 239,
+        "y": -226,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack2"
+      },
+      {
+        "at": 1797053022897,
+        "id": "tb-float",
+        "x": 239,
+        "y": -226,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack2"
+      },
+      {
+        "at": 1797053023014,
+        "id": "tb-float",
+        "x": 239,
+        "y": -226,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack2"
+      },
+      {
+        "at": 1797053023156,
+        "id": "tb-float",
+        "x": 239,
+        "y": -226,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack2"
+      },
+      {
+        "at": 1797053023281,
+        "id": "tb-float",
+        "x": 239,
+        "y": -226,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack2"
+      },
+      {
+        "at": 1797053023410,
+        "id": "tb-float",
+        "x": 239,
+        "y": -226,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack2"
+      },
+      {
+        "at": 1797053023551,
+        "id": "tb-float",
+        "x": 239,
+        "y": -226,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack2"
+      },
+      {
+        "at": 1797053023675,
+        "id": "tb-float",
+        "x": 239,
+        "y": -226,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack2"
+      },
+      {
+        "at": 1797053023797,
+        "id": "tb-float",
+        "x": 239,
+        "y": -226,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack2"
+      },
+      {
+        "at": 1797053023916,
+        "id": "tb-float",
+        "x": 239,
+        "y": -226,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack2"
+      },
+      {
+        "at": 1797053024053,
+        "id": "tb-float",
+        "x": 239,
+        "y": -226,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack2"
+      },
+      {
+        "at": 1797053024178,
+        "id": "tb-float",
+        "x": 239,
+        "y": -226,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "idle",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1797053024311,
+        "id": "tb-float",
+        "x": 239,
+        "y": -226,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack3"
+      },
+      {
+        "at": 1797053026638,
+        "id": "tb-float",
+        "x": 218,
+        "y": -253,
+        "state": "dying",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "die",
+        "npc3d": true,
+        "clip": "Die"
+      },
+      {
+        "at": 1797053026755,
+        "id": "tb-float",
+        "x": 218,
+        "y": -253,
+        "state": "dying",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "die",
+        "npc3d": true,
+        "clip": "Die"
+      },
+      {
+        "at": 1797053026883,
+        "id": "tb-float",
+        "x": 218,
+        "y": -253,
+        "state": "dying",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "die",
+        "npc3d": true,
+        "clip": "Die"
+      },
+      {
+        "at": 1797053027020,
+        "id": "tb-float",
+        "x": 218,
+        "y": -253,
+        "state": "dying",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "die",
+        "npc3d": true,
+        "clip": "Die"
+      },
+      {
+        "at": 1797053027158,
+        "id": "tb-float",
+        "x": 218,
+        "y": -253,
+        "state": "dying",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "die",
+        "npc3d": true,
+        "clip": "Die"
+      },
+      {
+        "at": 1797053027284,
+        "id": "tb-float",
+        "x": 218,
+        "y": -253,
+        "state": "dying",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "die",
+        "npc3d": true,
+        "clip": "Die"
+      },
+      {
+        "at": 1797053027410,
+        "id": "tb-float",
+        "x": 218,
+        "y": -253,
+        "state": "dying",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "die",
+        "npc3d": true,
+        "clip": "Die"
+      },
+      {
+        "at": 1797053027557,
+        "id": "tb-float",
+        "x": 218,
+        "y": -253,
+        "state": "dying",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "die",
+        "npc3d": true,
+        "clip": "Die"
+      },
+      {
+        "at": 1797053027680,
+        "id": "tb-float",
+        "x": 218,
+        "y": -253,
+        "state": "dying",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "die",
+        "npc3d": true,
+        "clip": "Die"
+      },
+      {
+        "at": 1797053027798,
+        "id": "tb-float",
+        "x": 218,
+        "y": -253,
+        "state": "dying",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "die",
+        "npc3d": true,
+        "clip": "Die"
+      },
+      {
+        "at": 1797053027922,
+        "id": "tb-float",
+        "x": 218,
+        "y": -253,
+        "state": "dying",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "die",
+        "npc3d": true,
+        "clip": "Die"
+      },
+      {
+        "at": 1797053028454,
+        "id": "tb-float",
+        "x": 218,
+        "y": -253,
+        "state": "dying",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "die",
+        "npc3d": true,
+        "clip": "Die"
+      },
+      {
+        "at": 1797053028588,
+        "id": "tb-float",
+        "x": 218,
+        "y": -253,
+        "state": "dying",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "die",
+        "npc3d": true,
+        "clip": "Die"
+      },
+      {
+        "at": 1797053028716,
+        "id": "tb-float",
+        "x": 218,
+        "y": -253,
+        "state": "dying",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "die",
+        "npc3d": true,
+        "clip": "Die"
+      },
+      {
+        "at": 1797053028845,
+        "id": "tb-float",
+        "x": 218,
+        "y": -253,
+        "state": "dying",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "die",
+        "npc3d": true,
+        "clip": "Die"
+      },
+      {
+        "at": 1797053028965,
+        "id": "tb-float",
+        "x": 218,
+        "y": -253,
+        "state": "dying",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "die",
+        "npc3d": true,
+        "clip": "Die"
+      },
+      {
+        "at": 1797053029092,
+        "id": "tb-float",
+        "x": 218,
+        "y": -253,
+        "state": "dying",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "die",
+        "npc3d": true,
+        "clip": "Die"
+      },
+      {
+        "at": 1797053029226,
+        "id": "tb-float",
+        "x": 218,
+        "y": -253,
+        "state": "dying",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "die",
+        "npc3d": true,
+        "clip": "Die"
+      },
+      {
+        "at": 1797053029355,
+        "id": "tb-float",
+        "x": 218,
+        "y": -253,
+        "state": "dying",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "die",
+        "npc3d": true,
+        "clip": "Die"
+      },
+      {
+        "at": 1797053029487,
+        "id": "tb-float",
+        "x": 218,
+        "y": -253,
+        "state": "dying",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "die",
+        "npc3d": true,
+        "clip": "Die"
+      },
+      {
+        "at": 1797053029603,
+        "id": "tb-float",
+        "x": 218,
+        "y": -253,
+        "state": "dying",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "die",
+        "npc3d": true,
+        "clip": "Die"
+      },
+      {
+        "at": 1797053029721,
+        "id": "tb-float",
+        "x": 218,
+        "y": -253,
+        "state": "dying",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "die",
+        "npc3d": true,
+        "clip": "Die"
+      },
+      {
+        "at": 1797053029845,
+        "id": "tb-float",
+        "x": 218,
+        "y": -253,
+        "state": "dying",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_12",
+        "sheet": "",
+        "anim": "die",
+        "npc3d": true,
+        "clip": "Die"
+      }
+    ],
+    "deathLastAliveSeconds": 3.228,
+    "deathGoneSeconds": 3.358,
+    "worker": {
+      "started": true,
+      "booted": true,
+      "alive": true,
+      "deadReason": null,
+      "safeMode": false,
+      "restarts": 0,
+      "maxRestarts": 3,
+      "slowLoop": null,
+      "hitRate": 0,
+      "persistAgeSec": null,
+      "silentMs": 21,
+      "upTimeSec": 17,
+      "ticks": 88,
+      "events": 120,
+      "errors": 0,
+      "persists": 0,
+      "catchupSec": 0,
+      "pendingCommands": 0,
+      "persistErrors": 0,
+      "lastDirty": [
+        "battle"
+      ],
+      "lastView": {
+        "gold": 99999173955,
+        "scrap": 500,
+        "essence": 115,
+        "dust": 0,
+        "ancientEssence": 0,
+        "soulOrigin": 0,
+        "demonSeed": 0,
+        "gems": 2,
+        "books": 0,
+        "level": 300,
+        "xp": 21687,
+        "xpMax": 27575023,
+        "hp": 1,
+        "hpMax": 12485,
+        "mp": 4095,
+        "mpMax": 4095,
+        "shield": 0,
+        "stage": 1,
+        "zone": "desert",
+        "gt": 15.59999999999996,
+        "simT": 15.59999999999996,
+        "paused": false,
+        "towerActive": true,
+        "forgeBusy": false,
+        "taskIdx": 0,
+        "taskProg": 0,
+        "taskReady": false
+      },
+      "shimDiag": {
+        "dom": {
+          "querySelectorAll": 3
+        },
+        "ui": {
+          "flog": 1,
+          "blog": 33,
+          "playCombatVfx": 50,
+          "floatText": 30,
+          "clearTowerFloatLayers": 1,
+          "showTowerResultModal": 1
+        },
+        "storage": {
+          "getItem": 1
+        }
+      },
+      "measure": null,
+      "lastError": null
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

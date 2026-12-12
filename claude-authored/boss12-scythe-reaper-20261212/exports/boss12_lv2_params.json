@@ -1,0 +1,29 @@
+{
+ "clips": {
+  "Walk": {
+   "frames": 40,
+   "loop": true,
+   "speed": 0.04
+  },
+  "Attack1": {
+   "frames": 54,
+   "loop": false,
+   "hit": 24
+  },
+  "Attack2": {
+   "frames": 60,
+   "loop": false,
+   "hit": 25
+  },
+  "Attack3": {
+   "frames": 64,
+   "loop": false,
+   "hit": 31
+  },
+  "Die": {
+   "frames": 90,
+   "loop": false,
+   "release": 11
+  }
+ }
+}
