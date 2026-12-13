@@ -1,0 +1,25 @@
+'use strict';
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+
+const model = process.argv[2] || path.join(__dirname, '..', 'sources', 'BOSS14_v3.glb');
+const dest = process.argv[3] || path.join(__dirname, '..', 'exports', 'boss14.glb');
+const data = fs.readFileSync(model);
+assert.equal(data.toString('ascii', 0, 4), 'glTF');
+assert.equal(data.readUInt32LE(4), 2);
+assert.equal(data.readUInt32LE(8), data.length);
+assert.equal(data.readUInt32LE(16), 0x4e4f534a);
+const jsonEnd = 20 + data.readUInt32LE(12);
+assert.equal(data.readUInt32LE(jsonEnd + 4), 0x004e4942);
+assert.equal(jsonEnd + 8 + data.readUInt32LE(jsonEnd), data.length);
+const doc = JSON.parse(data.toString('utf8', 20, jsonEnd));
+assert.deepEqual(doc.animations.map(clip => clip.name).sort(), ['Attack1', 'Attack2', 'Attack3', 'Die', 'Run_02']);
+doc.animations.find(clip => clip.name === 'Run_02').name = 'Walk';
+const json = Buffer.from(JSON.stringify(doc), 'utf8');
+const padding = Buffer.alloc((4 - json.length % 4) % 4, 32);
+const header = Buffer.from(data.subarray(0, 20));
+header.writeUInt32LE(json.length + padding.length, 12);
+const out = Buffer.concat([header, json, padding, data.subarray(jsonEnd)]);
+out.writeUInt32LE(out.length, 8);
+fs.writeFileSync(dest, out);
