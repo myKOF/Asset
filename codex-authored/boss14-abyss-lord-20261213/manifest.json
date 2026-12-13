@@ -3,7 +3,7 @@
   "files": [
     {
       "source": "SOURCE.md",
-      "sha256": "d39c766461b7ff00f0c51061e2acbf9178dcac94e41c4c99ecb832fdb3fa870b"
+      "sha256": "e7de73b15b08b9ae76168cd1c72f6893f68eb9d35d763a502a01669b2f26445b"
     },
     {
       "source": "sources/BOSS14.glb",
@@ -34,6 +34,28 @@
     {
       "source": "tools/render_portrait.py",
       "sha256": "8e84ae89be1b1e32806f0b6db13705b90094c2e1ce2a199a510d2be59acf0d01"
+    },
+    {
+      "source": "sources/BOSS14_2.glb",
+      "sha256": "687c4d1c549ac3adbd1c33a2fef6a54e38a84888ad6c6fd4ad70631287de2f35"
+    },
+    {
+      "source": "sources/BOSS14_lv2.blend",
+      "sha256": "805218483759f1fefb9c23a82668446223932177a06181feadff93947560a859"
+    },
+    {
+      "source": "tools/prepare_variant.py",
+      "sha256": "8bba3d7561eb1bf7fe01d213023a7ccb7e0a6c800ca8459894bdec09c18ce6a1"
+    },
+    {
+      "source": "exports/boss14_lv2.glb",
+      "project": "images/models/npc3d/boss14_lv2.glb",
+      "sha256": "901a103851bbd23dc4e4013d4220c7d9847cc8535f11ac6e58c408c8527bf88b"
+    },
+    {
+      "source": "exports/boss14_abyss_lord_lv2.png",
+      "project": "images/sprites/boss/boss14_abyss_lord_lv2.png",
+      "sha256": "6510bf5fcc93ad11549af59cc7809a1a7feebbafc5acd3aea15c9db948cd36c5"
     }
   ]
 }
