@@ -15,3 +15,7 @@
 使用者提供 sources/BOSS14_2.glb。三張 PBR 貼圖逐位元保留，沿用首套已驗收的幾何、半尺寸肩刃、權重、骨架及五段動畫。
 
 可編輯檔為 sources/BOSS14_lv2.blend。以 Blender 背景模式執行 tools/prepare_variant.py，依序傳入首套 Blender 來源、第二套 GLB 原檔及輸出目錄，即可重建 GLB 和可編輯檔。頭像使用同一份 render_portrait.py 算繪。
+
+## 第三套材質
+
+使用者提供 sources/BOSS14_3.glb。三張 PBR 貼圖保留原始編碼，套用首套的 50% 肩刃、剛性蒙皮、骨架與五段動作。以 tools/prepare_variant.py 傳入首套 Blender 來源、第三套 GLB 原檔、輸出目錄與材質編號 3，即可重建 GLB 和 sources/BOSS14_lv3.blend。專屬頭像沿用 render_portrait.py 算繪。

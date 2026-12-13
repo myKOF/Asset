@@ -1,10 +1,14 @@
-"""Apply the second BOSS14 material to the approved Blender mesh and rig."""
+"""Apply a new BOSS14 material to the approved Blender mesh and rig."""
 import sys
 from pathlib import Path
 
 import bpy
 
-blend, variant, destination = [Path(p) for p in sys.argv[sys.argv.index('--') + 1:]]
+args = sys.argv[sys.argv.index('--') + 1:]
+blend, variant, destination = map(Path, args[:3])
+tier = int(args[3]) if len(args) > 3 else 2
+if tier not in (2, 3):
+    raise ValueError('Material tier must be 2 or 3')
 bpy.ops.wm.open_mainfile(filepath=str(blend))
 scene = bpy.context.scene
 rig = bpy.data.objects['SmartRigArmature']
@@ -42,7 +46,7 @@ rig.select_set(True)
 mesh.select_set(True)
 bpy.context.view_layer.objects.active = rig
 bpy.ops.export_scene.gltf(
-    filepath=str(destination / 'boss14_lv2.glb'), export_format='GLB', use_selection=True,
+    filepath=str(destination / f'boss14_lv{tier}.glb'), export_format='GLB', use_selection=True,
     export_animations=True, export_animation_mode='ACTIONS', export_frame_range=False,
     export_force_sampling=False, export_optimize_animation_size=True, export_image_format='AUTO',
     export_anim_single_armature=True, export_influence_nb=4, export_rest_position_armature=True
@@ -51,4 +55,4 @@ rig.animation_data.action = bpy.data.actions['Attack3']
 scene.frame_set(0)
 bpy.ops.file.pack_all()
 bpy.context.preferences.filepaths.save_version = 0
-bpy.ops.wm.save_as_mainfile(filepath=str(destination / 'BOSS14_lv2.blend'))
+bpy.ops.wm.save_as_mainfile(filepath=str(destination / f'BOSS14_lv{tier}.blend'))
