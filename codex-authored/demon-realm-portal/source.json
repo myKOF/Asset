@@ -1,0 +1,23 @@
+{
+  "reference": {
+    "file": "reference-user.png",
+    "width": 296,
+    "height": 437,
+    "sha256": "2f07f7ae369f8f5a3ca16eea32c5e0e85afa113bfbc1d4dead2dff9e6a027039"
+  },
+  "original": {
+    "file": "portal-generated.png",
+    "width": 1024,
+    "height": 1536,
+    "sha256": "6261d66f5b76e758e6d76263aa8647ee09cc4cd7b728bd23f76adf1cea20216d"
+  },
+  "game": {
+    "file": "demon-realm-portal.webp",
+    "width": 384,
+    "height": 576,
+    "sha256": "ca5c559884ec6f96cc7927bf3016b9389f2b6b0665d23eb878acb90fa60b74d3"
+  },
+  "generator": "Built-in image generation with user reference and transparent background.",
+  "prompt": "Use the attached image strictly as a visual reference for an original game portal sprite. Create ONE upright occult spatial rift for a dark fantasy RPG illustrated world map. Portrait 2:3 composition. Show a mildly tilted vertical ragged elliptical aperture made of jagged, very bright silver-white lightning filaments and opalescent smoke, brighter at the upper-left and lower-right, flowing fine asymmetrical smoky tendrils outside. A deep opaque nearly black void fills the opening with subtle graphite spiral curvature inside, readable at 50 screen pixels. Photoreal high-contrast cinematic electric-white energy against the black core, cool neutral grayscale so game CSS can tint the outer glow with difficulty. Isolated sprite with true alpha all the way around, vapor feathers into transparent space. Use generous transparent margins, keep every tip fully in frame. The supplied reference’s stone courtyard, ground, circle markings, horizon and scene lighting are to be omitted. No backdrop, ground plane, plinth, symbols, typography, text, drop shadow, or second object. The central opening is nearly black solid negative-looking space, distinct from the alpha outside.",
+  "runtime": "The game applies the red, purple and black-purple colors from demon_realm_effect.xlsx to this shared sprite. The map CSS animates the rift, haze and eight outward-moving sparks."
+}
