@@ -1,0 +1,17 @@
+{
+  "original": {
+    "file": "demon-realm-alert.mote",
+    "width": 16,
+    "height": 16,
+    "sha256": "4abdb323722eb6544079681f93e68dab1971cd9ed28cf9aa2b0263c7accbcb3b"
+  },
+  "game": {
+    "file": "demon-realm-alert.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "3bfdbaea941ab337741369f3c6ee52fb6bb7d707af0818ccdfd595a947f55440"
+  },
+  "tool": "RPG Mote Studio",
+  "reference": "只參考專案自行製作之紅面惡鬼的紅色、尖角和亮眼輪廓。16 × 16 圖案在透明畫布由 Codex 手工繪製。",
+  "runtime": "世界地圖按鈕左側的魔軍入侵提示。"
+}
