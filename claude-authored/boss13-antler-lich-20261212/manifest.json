@@ -4,7 +4,7 @@
   "files": [
     {
       "source": "SOURCE.md",
-      "sha256": "8edfe55dad3639eb7e2b746c314e5d9581e1dba0f3361cf28a3bfd3adce6a8f7"
+      "sha256": "8b7ae39673abc5b5a032409605ed814f8fd2579cbb67b5ec032dd4d7e3c3e285"
     },
     {
       "source": "exports/boss13.blend",
@@ -23,8 +23,16 @@
       "sha256": "eb0a6a707e802e4b3b9d0b52f9fbf8db82e621488624eb2c0a039f8bdce39c5f"
     },
     {
+      "source": "exports/boss13_lich_lv3.png",
+      "sha256": "17e6ebebe28d0ef7bfab3b07db7f72b95399b8998332c6dc9532f25ae4640fa1"
+    },
+    {
       "source": "exports/boss13_lv2.glb",
       "sha256": "af45c6ad00f154471c81762895e3ae461ce9cfe6faad0c3b722d894afec7a07c"
+    },
+    {
+      "source": "exports/boss13_lv3.glb",
+      "sha256": "30d6a24884a453e53d2ba7c22427e00d89c6fb1f199adeb3fd1901631bffa0aa"
     },
     {
       "source": "exports/params.json",
@@ -53,6 +61,10 @@
     {
       "source": "qa/boss13_lv2_Attack3.gif",
       "sha256": "c74bcae570c83e9b609dbe29e8e34bd5f05be20d2404fc120d11c9873bc39a29"
+    },
+    {
+      "source": "qa/boss13_lv3_Attack3.gif",
+      "sha256": "85d5b789863a4829f6ea367bde35cc046d4050263cb9a1d56c40f9d71895ec0c"
     },
     {
       "source": "qa/keyposes/sheet_Attack1.png",
@@ -135,12 +147,48 @@
       "sha256": "d8a9cc3dfc5b15e643cebb554c2ba74451dfc0a4754013ef8743434a79ff4482"
     },
     {
+      "source": "qa/runtime_lv3/runtime-contact.png",
+      "sha256": "89927018aa489f7ec14594e73ed3a5e494c45f7fd037c559791b9746a4a4063d"
+    },
+    {
+      "source": "qa/runtime_lv3/runtime.json",
+      "sha256": "d1d1780073a53abd5da6e44b5a5e12def6faa54112e088c301ec41e3484047ea"
+    },
+    {
+      "source": "qa/runtime_lv3/tower-boss13-bolt-1.png",
+      "sha256": "d1028ba4c9c8c653cdb3971f59b0b615d45f93fda6751d5ee0bf348729c6690e"
+    },
+    {
+      "source": "qa/runtime_lv3/tower-boss13-bolt-2.png",
+      "sha256": "626f2b70bcd8d931766279c422b6be22ed4f04384a934d0d01cc93a0cf1df264"
+    },
+    {
+      "source": "qa/runtime_lv3/tower-boss13-bolt-3.png",
+      "sha256": "b18f1476cbf1b56b7053cd30a54494bf04e10d96d7ae61806865ff4fa8607c9b"
+    },
+    {
+      "source": "qa/runtime_lv3/tower-boss13-dying.png",
+      "sha256": "b5c3bb7ddba730717c0ef39e1bf275a959d57362c780da0ed557c803ac5e4704"
+    },
+    {
+      "source": "qa/runtime_lv3/tower-boss13.png",
+      "sha256": "eabfb81923879994ca3504bea70e6842922f5d51152281fbdcd1d276b74a519e"
+    },
+    {
+      "source": "qa/runtime_lv3/tower-portraits.png",
+      "sha256": "649a11b300347119d0b0181ad7e647ef7fcf3f0f75c0c294afbdf7408cf61a62"
+    },
+    {
       "source": "sources/BOSS13.glb",
       "sha256": "7fa18cb35210da83630e7b91dcf1c160805bf54e3b57c824eab1d8091fa0798f"
     },
     {
       "source": "sources/BOSS13_2.glb",
       "sha256": "9604b5c9e68a7c31f369f47ae3bd0c08db257a0f8cff4b393050f4d953ec64f1"
+    },
+    {
+      "source": "sources/BOSS13_3.glb",
+      "sha256": "8834d8be516294b63c3836df955b06ebe9f007173ec120248a61e07bd3e1a437"
     },
     {
       "source": "tools/audit_run.py",
@@ -188,7 +236,7 @@
     },
     {
       "source": "tools/skin_swap.cjs",
-      "sha256": "e0d1493871f4d0efbb233633da54980ede0045409d5b603fe120ac86c51f8313"
+      "sha256": "8e7e14b0442055218d6e2eec97265144344b4a19ae8bda1c02834528b84faa77"
     },
     {
       "source": "tools/sleeve_seg.py",

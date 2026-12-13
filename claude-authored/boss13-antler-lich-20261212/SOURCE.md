@@ -3,7 +3,8 @@
 - 來源：`sources/BOSS13.glb` 是使用者提供的角色模型（沒有骨架與動作，2026-12-12 由桌面交付）。一個網格、15,690 個頂點、三張 2048 貼圖；法杖、左手的法球與身體焊在同一個網格裡。
 - 自製：骨架綁定，以及 Walk、Attack1、Attack2、Attack3、Die 五段動作，都由 Claude 在 Blender 5.2 中以腳本製作，沒有使用第三方素材。動作依 keyframe-coach 規範製作：匯出目標為本專案 three.js（GLB），寫實風格。使用者指定這隻是法師：三段攻擊都是遠程施法，不拿法杖近戰打人。
 - 第 2 套：`sources/BOSS13_2.glb`（使用者 2026-12-12 交付，白袍青綠）與首套的三角面、頂點位置與 UV 相同（差異 1e-6 以內，只是匯出時頂點切分不同：9,281 對 15,690 個頂點），所以不重新綁定，而是用 `tools/skin_swap.cjs` 依材質用途（底色、金屬粗糙、法線）把它的三張貼圖套回首套成品，產生 `exports/boss13_lv2.glb`；除貼圖外的網格、權重、骨架、掛點與五段動畫和首套逐位元相同。首套動作若再修改，重跑這支工具即可同步。頭像 `exports/boss13_lich_lv2.png` 同樣用 `tools/portrait.py` 算繪。
-- 專屬法術子彈特效（Preset `boss-lich-*`；第 2 套用冰青色的 `boss-lich-*-frost`）在專案裡製作與播放：`tools/vfx/authoring/author/boss-lich.cjs`、`js/boss-lich-fx.js`。
+- 第 3 套：`sources/BOSS13_3.glb`（使用者 2026-12-13 交付，血紅長袍）頂點位置與首套相同，但 UV 排法不同，所以 `skin_swap.cjs` 加 `--uv sources/BOSS13.glb`：依成品每個三角面的首套 UV 找到原檔的同一面，換成第 3 套同位置那一面的 UV，新接縫兩側的頂點複製（15,750→15,954），位置、法線、權重照抄 → `exports/boss13_lv3.glb`、頭像 `exports/boss13_lich_lv3.png`；骨架、掛點與五段動畫逐位元相同。
+- 專屬法術子彈特效（Preset `boss-lich-*`；第 2 套用冰青色的 `boss-lich-*-frost`、第 3 套用血紅色的 `boss-lich-*-blood`）在專案裡製作與播放：`tools/vfx/authoring/author/boss-lich.cjs`、`js/boss-lich-fx.js`。
 - `tools/build.py`（接著執行 `build_rig.py`、`build_anim.py`）一次完成：法杖與法球分割、骨架、蒙皮、五段動作、可編輯的 `exports/boss13.blend`、成品 `exports/boss13.glb` 及動作參數 `exports/params.json`。
 - 頭像 `exports/boss13_lich.png` 由 `tools/portrait.py` 從成品的 Walk 第 0 格算繪，1080×1080 透明底，半身、略偏左前方（杖頭骷髏與法球都在畫面內）。
 
@@ -44,15 +45,18 @@ blender -b --factory-startup -P tools/render.py -- exports/boss13.glb <輸出資
 python tools/gif.py <輸出資料夾> qa/boss13_<動作名>.gif <動作名> <最後一格>
 node tools/skin_swap.cjs exports/boss13.glb sources/BOSS13_2.glb exports/boss13_lv2.glb
 blender -b --factory-startup --python-exit-code 1 -P tools/portrait.py -- exports/boss13_lv2.glb exports/boss13_lich_lv2.png
+node tools/skin_swap.cjs exports/boss13.glb sources/BOSS13_3.glb exports/boss13_lv3.glb --uv sources/BOSS13.glb
+blender -b --factory-startup --python-exit-code 1 -P tools/portrait.py -- exports/boss13_lv3.glb exports/boss13_lich_lv3.png
 ```
 
 `tools/sleeve_seg.py` 是袖子分割，`build_rig.py` 會載入。`BOSS13_ONLY=<動作名>` 只重烤該段（加上 Walk）；`BOSS13_STAGE=seg` 或 `weights` 只輸出分割或權重的上色檢查圖。`qa/` 的五個 GIF 都是半速（側面與 3/4 視角並排），`qa/keyposes/` 是各段關鍵格的三視角接觸表。
 
 ## 遊戲中的位置
 
-封魔塔第 13 隻 BOSS（18 隻 × 3 套材質排法）的第 1、2 套已接入；遊戲端的匯出與驗證用專案的 `tools/boss13/export.cjs`、`tools/boss13/verify-runtime.cjs`，說明見專案 `docs/assets/BOSS13_SOURCE.md`。`qa/runtime/`、`qa/runtime_lv2/` 是兩套的實機驗證結果，`qa/boss13_lv2_Attack3.gif` 是第 2 套的半速預覽。
+封魔塔第 13 隻 BOSS（18 隻 × 3 套材質排法）的三套都已接入；遊戲端的匯出與驗證用專案的 `tools/boss13/export.cjs`、`tools/boss13/verify-runtime.cjs`，說明見專案 `docs/assets/BOSS13_SOURCE.md`。`qa/runtime/`、`qa/runtime_lv2/`、`qa/runtime_lv3/` 是三套的實機驗證結果，`qa/boss13_lv2_Attack3.gif`、`qa/boss13_lv3_Attack3.gif` 是第 2、3 套的半速預覽。
 
 | 材質 | NPC 表識別碼 | 封魔塔樓層 | 模型 | 頭像 |
 | --- | --- | --- | --- | --- |
 | 第 1 套（紫袍） | `tower_boss_13` 骸骨巫妖 | 13／63／113 | `images/models/npc3d/boss13.glb` | `sprites/boss/boss13_lich.png` |
 | 第 2 套（白袍青綠） | `tower_boss_31` 霜骨巫妖 | 31／81／131 | `images/models/npc3d/boss13_lv2.glb` | `sprites/boss/boss13_lich_lv2.png` |
+| 第 3 套（血紅長袍） | `tower_boss_49` 血咒巫妖 | 49／99／149 | `images/models/npc3d/boss13_lv3.glb` | `sprites/boss/boss13_lich_lv3.png` |
