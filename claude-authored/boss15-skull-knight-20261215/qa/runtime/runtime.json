@@ -6,7 +6,7 @@
     "detail": 1080,
     "thumbnail": 1080
   },
-  "glbSHA256": "62ffb95f562caed384b1ac352e5e5e9c4a9fc5103810add3577638708a562683",
+  "glbSHA256": "a0f11720e579a093558f8c06a59a6d617a8f1573e795aab5d9a953a4eba0b63d",
   "testMode": {
     "seed": 15,
     "fixedSimulationSteps": true,
@@ -20,48 +20,48 @@
         "t": 0,
         "yaw": 0,
         "bounds": {
-          "minX": 180,
-          "maxX": 321,
+          "minX": 185,
+          "maxX": 320,
           "minY": 193,
           "maxY": 344
         },
-        "solid": 10543
+        "solid": 10442
       },
       {
         "clip": "Walk",
         "t": 0.0833333358168602,
         "yaw": 0,
         "bounds": {
-          "minX": 176,
-          "maxX": 317,
+          "minX": 177,
+          "maxX": 323,
           "minY": 199,
-          "maxY": 344
+          "maxY": 343
         },
-        "solid": 10110
+        "solid": 10156
       },
       {
         "clip": "Walk",
         "t": 0.1666666716337204,
         "yaw": 0,
         "bounds": {
-          "minX": 185,
+          "minX": 184,
           "maxX": 332,
           "minY": 199,
-          "maxY": 340
+          "maxY": 337
         },
-        "solid": 10171
+        "solid": 10219
       },
       {
         "clip": "Walk",
         "t": 0.2500000074505806,
         "yaw": 0,
         "bounds": {
-          "minX": 193,
-          "maxX": 329,
+          "minX": 197,
+          "maxX": 330,
           "minY": 188,
           "maxY": 348
         },
-        "solid": 10312
+        "solid": 10249
       },
       {
         "clip": "Walk",
@@ -69,59 +69,59 @@
         "yaw": 0,
         "bounds": {
           "minX": 194,
-          "maxX": 325,
+          "maxX": 331,
           "minY": 180,
-          "maxY": 347
+          "maxY": 344
         },
-        "solid": 10317
+        "solid": 10342
       },
       {
         "clip": "Walk",
         "t": 0.416666679084301,
         "yaw": 0,
         "bounds": {
-          "minX": 192,
-          "maxX": 333,
+          "minX": 182,
+          "maxX": 334,
           "minY": 182,
-          "maxY": 349
+          "maxY": 345
         },
-        "solid": 10243
+        "solid": 10584
       },
       {
         "clip": "Walk",
         "t": 0.5000000149011612,
         "yaw": 0,
         "bounds": {
-          "minX": 182,
-          "maxX": 322,
+          "minX": 181,
+          "maxX": 335,
           "minY": 187,
-          "maxY": 344
+          "maxY": 343
         },
-        "solid": 9907
+        "solid": 10421
       },
       {
         "clip": "Walk",
         "t": 0.5833333507180214,
         "yaw": 0,
         "bounds": {
-          "minX": 182,
-          "maxX": 322,
+          "minX": 183,
+          "maxX": 323,
           "minY": 190,
-          "maxY": 344
+          "maxY": 343
         },
-        "solid": 10402
+        "solid": 10413
       },
       {
         "clip": "Walk",
         "t": 0.6666666865348816,
         "yaw": 0,
         "bounds": {
-          "minX": 180,
-          "maxX": 321,
+          "minX": 185,
+          "maxX": 320,
           "minY": 193,
           "maxY": 344
         },
-        "solid": 10543
+        "solid": 10442
       },
       {
         "clip": "Walk",
@@ -131,33 +131,33 @@
           "minX": 205,
           "maxX": 320,
           "minY": 193,
-          "maxY": 348
+          "maxY": 347
         },
-        "solid": 9629
+        "solid": 9604
       },
       {
         "clip": "Walk",
         "t": 0.0833333358168602,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 202,
+          "minX": 201,
           "maxX": 318,
           "minY": 198,
-          "maxY": 348
+          "maxY": 346
         },
-        "solid": 9327
+        "solid": 9116
       },
       {
         "clip": "Walk",
         "t": 0.1666666716337204,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 198,
+          "minX": 197,
           "maxX": 316,
           "minY": 198,
-          "maxY": 346
+          "maxY": 340
         },
-        "solid": 9539
+        "solid": 9222
       },
       {
         "clip": "Walk",
@@ -165,47 +165,47 @@
         "yaw": 1.5707963267948966,
         "bounds": {
           "minX": 202,
-          "maxX": 313,
+          "maxX": 311,
           "minY": 192,
           "maxY": 351
         },
-        "solid": 9804
+        "solid": 9544
       },
       {
         "clip": "Walk",
         "t": 0.3333333432674408,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 204,
-          "maxX": 317,
+          "minX": 205,
+          "maxX": 312,
           "minY": 190,
           "maxY": 351
         },
-        "solid": 9432
+        "solid": 9439
       },
       {
         "clip": "Walk",
         "t": 0.416666679084301,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 200,
+          "minX": 201,
           "maxX": 306,
           "minY": 190,
           "maxY": 351
         },
-        "solid": 9529
+        "solid": 9650
       },
       {
         "clip": "Walk",
         "t": 0.5000000149011612,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 199,
+          "minX": 198,
           "maxX": 310,
           "minY": 191,
-          "maxY": 349
+          "maxY": 351
         },
-        "solid": 9571
+        "solid": 9433
       },
       {
         "clip": "Walk",
@@ -213,11 +213,11 @@
         "yaw": 1.5707963267948966,
         "bounds": {
           "minX": 200,
-          "maxX": 317,
+          "maxX": 318,
           "minY": 191,
-          "maxY": 348
+          "maxY": 350
         },
-        "solid": 9693
+        "solid": 9813
       },
       {
         "clip": "Walk",
@@ -227,33 +227,33 @@
           "minX": 205,
           "maxX": 320,
           "minY": 193,
-          "maxY": 348
+          "maxY": 347
         },
-        "solid": 9629
+        "solid": 9604
       },
       {
         "clip": "Walk",
         "t": 0,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 190,
-          "maxX": 331,
+          "minX": 191,
+          "maxX": 326,
           "minY": 148,
           "maxY": 344
         },
-        "solid": 13101
+        "solid": 12853
       },
       {
         "clip": "Walk",
         "t": 0.0833333358168602,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 194,
-          "maxX": 335,
+          "minX": 188,
+          "maxX": 334,
           "minY": 149,
-          "maxY": 345
+          "maxY": 346
         },
-        "solid": 13158
+        "solid": 13427
       },
       {
         "clip": "Walk",
@@ -261,83 +261,83 @@
         "yaw": 3.141592653589793,
         "bounds": {
           "minX": 179,
-          "maxX": 326,
+          "maxX": 327,
           "minY": 149,
           "maxY": 344
         },
-        "solid": 13902
+        "solid": 13845
       },
       {
         "clip": "Walk",
         "t": 0.2500000074505806,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 182,
-          "maxX": 318,
+          "minX": 181,
+          "maxX": 314,
           "minY": 152,
-          "maxY": 343
+          "maxY": 342
         },
-        "solid": 13237
+        "solid": 12978
       },
       {
         "clip": "Walk",
         "t": 0.3333333432674408,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 186,
+          "minX": 180,
           "maxX": 317,
           "minY": 158,
-          "maxY": 346
+          "maxY": 342
         },
-        "solid": 12956
+        "solid": 13003
       },
       {
         "clip": "Walk",
         "t": 0.416666679084301,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 178,
-          "maxX": 319,
+          "minX": 177,
+          "maxX": 329,
           "minY": 159,
-          "maxY": 344
+          "maxY": 345
         },
-        "solid": 13354
+        "solid": 13789
       },
       {
         "clip": "Walk",
         "t": 0.5000000149011612,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 189,
-          "maxX": 329,
+          "minX": 176,
+          "maxX": 330,
           "minY": 153,
           "maxY": 344
         },
-        "solid": 13090
+        "solid": 14060
       },
       {
         "clip": "Walk",
         "t": 0.5833333507180214,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 189,
-          "maxX": 329,
+          "minX": 188,
+          "maxX": 328,
           "minY": 148,
           "maxY": 342
         },
-        "solid": 13089
+        "solid": 13235
       },
       {
         "clip": "Walk",
         "t": 0.6666666865348816,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 190,
-          "maxX": 331,
+          "minX": 191,
+          "maxX": 326,
           "minY": 148,
           "maxY": 344
         },
-        "solid": 13101
+        "solid": 12853
       },
       {
         "clip": "Walk",
@@ -347,9 +347,9 @@
           "minX": 192,
           "maxX": 306,
           "minY": 148,
-          "maxY": 352
+          "maxY": 351
         },
-        "solid": 11317
+        "solid": 11239
       },
       {
         "clip": "Walk",
@@ -357,11 +357,11 @@
         "yaw": 4.71238898038469,
         "bounds": {
           "minX": 193,
-          "maxX": 309,
+          "maxX": 310,
           "minY": 151,
-          "maxY": 349
+          "maxY": 351
         },
-        "solid": 11166
+        "solid": 11273
       },
       {
         "clip": "Walk",
@@ -369,35 +369,35 @@
         "yaw": 4.71238898038469,
         "bounds": {
           "minX": 195,
-          "maxX": 313,
+          "maxX": 314,
           "minY": 151,
-          "maxY": 358
+          "maxY": 357
         },
-        "solid": 11207
+        "solid": 11286
       },
       {
         "clip": "Walk",
         "t": 0.2500000074505806,
         "yaw": 4.71238898038469,
         "bounds": {
-          "minX": 198,
+          "minX": 200,
           "maxX": 309,
           "minY": 148,
-          "maxY": 357
+          "maxY": 356
         },
-        "solid": 10665
+        "solid": 10565
       },
       {
         "clip": "Walk",
         "t": 0.3333333432674408,
         "yaw": 4.71238898038469,
         "bounds": {
-          "minX": 194,
-          "maxX": 307,
+          "minX": 199,
+          "maxX": 306,
           "minY": 148,
           "maxY": 354
         },
-        "solid": 10077
+        "solid": 9969
       },
       {
         "clip": "Walk",
@@ -405,11 +405,11 @@
         "yaw": 4.71238898038469,
         "bounds": {
           "minX": 205,
-          "maxX": 311,
+          "maxX": 310,
           "minY": 150,
-          "maxY": 355
+          "maxY": 353
         },
-        "solid": 9919
+        "solid": 9755
       },
       {
         "clip": "Walk",
@@ -419,21 +419,21 @@
           "minX": 201,
           "maxX": 312,
           "minY": 150,
-          "maxY": 347
+          "maxY": 353
         },
-        "solid": 10124
+        "solid": 10552
       },
       {
         "clip": "Walk",
         "t": 0.5833333507180214,
         "yaw": 4.71238898038469,
         "bounds": {
-          "minX": 195,
+          "minX": 193,
           "maxX": 311,
           "minY": 147,
           "maxY": 351
         },
-        "solid": 11093
+        "solid": 11222
       },
       {
         "clip": "Walk",
@@ -443,117 +443,117 @@
           "minX": 192,
           "maxX": 306,
           "minY": 148,
-          "maxY": 352
+          "maxY": 351
         },
-        "solid": 11317
+        "solid": 11239
       },
       {
         "clip": "Attack1",
         "t": 0,
         "yaw": 0,
         "bounds": {
-          "minX": 180,
-          "maxX": 321,
+          "minX": 185,
+          "maxX": 320,
           "minY": 193,
           "maxY": 344
         },
-        "solid": 10543
+        "solid": 10442
       },
       {
         "clip": "Attack1",
         "t": 0.15000000596046448,
         "yaw": 0,
         "bounds": {
-          "minX": 182,
-          "maxX": 315,
-          "minY": 168,
-          "maxY": 350
+          "minX": 185,
+          "maxX": 320,
+          "minY": 157,
+          "maxY": 349
         },
-        "solid": 10226
+        "solid": 10208
       },
       {
         "clip": "Attack1",
         "t": 0.30000001192092896,
         "yaw": 0,
         "bounds": {
-          "minX": 189,
-          "maxX": 320,
-          "minY": 138,
-          "maxY": 351
+          "minX": 190,
+          "maxX": 323,
+          "minY": 147,
+          "maxY": 350
         },
-        "solid": 10272
+        "solid": 10100
       },
       {
         "clip": "Attack1",
         "t": 0.45000001788139343,
         "yaw": 0,
         "bounds": {
-          "minX": 181,
-          "maxX": 325,
-          "minY": 193,
-          "maxY": 351
+          "minX": 180,
+          "maxX": 326,
+          "minY": 190,
+          "maxY": 352
         },
-        "solid": 10095
+        "solid": 10073
       },
       {
         "clip": "Attack1",
         "t": 0.6000000238418579,
         "yaw": 0,
         "bounds": {
-          "minX": 168,
-          "maxX": 334,
-          "minY": 226,
-          "maxY": 352
+          "minX": 163,
+          "maxX": 324,
+          "minY": 233,
+          "maxY": 357
         },
-        "solid": 10383
+        "solid": 10179
       },
       {
         "clip": "Attack1",
         "t": 0.7500000298023224,
         "yaw": 0,
         "bounds": {
-          "minX": 169,
-          "maxX": 334,
-          "minY": 223,
-          "maxY": 352
+          "minX": 164,
+          "maxX": 328,
+          "minY": 236,
+          "maxY": 357
         },
-        "solid": 10511
+        "solid": 10322
       },
       {
         "clip": "Attack1",
         "t": 0.9000000357627869,
         "yaw": 0,
         "bounds": {
-          "minX": 173,
-          "maxX": 327,
-          "minY": 215,
-          "maxY": 352
+          "minX": 169,
+          "maxX": 331,
+          "minY": 227,
+          "maxY": 357
         },
-        "solid": 10582
+        "solid": 10512
       },
       {
         "clip": "Attack1",
         "t": 1.0500000417232513,
         "yaw": 0,
         "bounds": {
-          "minX": 180,
-          "maxX": 317,
-          "minY": 206,
-          "maxY": 350
+          "minX": 178,
+          "maxX": 322,
+          "minY": 210,
+          "maxY": 351
         },
-        "solid": 10175
+        "solid": 10289
       },
       {
         "clip": "Attack1",
         "t": 1.2000000476837158,
         "yaw": 0,
         "bounds": {
-          "minX": 178,
-          "maxX": 316,
+          "minX": 179,
+          "maxX": 319,
           "minY": 193,
           "maxY": 345
         },
-        "solid": 10292
+        "solid": 10312
       },
       {
         "clip": "Attack1",
@@ -563,81 +563,81 @@
           "minX": 205,
           "maxX": 320,
           "minY": 193,
-          "maxY": 348
+          "maxY": 347
         },
-        "solid": 9629
+        "solid": 9604
       },
       {
         "clip": "Attack1",
         "t": 0.15000000596046448,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 204,
-          "maxX": 321,
-          "minY": 172,
-          "maxY": 346
+          "minX": 205,
+          "maxX": 327,
+          "minY": 165,
+          "maxY": 348
         },
-        "solid": 9558
+        "solid": 9355
       },
       {
         "clip": "Attack1",
         "t": 0.30000001192092896,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 205,
-          "maxX": 337,
-          "minY": 150,
+          "minX": 202,
+          "maxX": 339,
+          "minY": 159,
           "maxY": 343
         },
-        "solid": 9173
+        "solid": 9585
       },
       {
         "clip": "Attack1",
         "t": 0.45000001788139343,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 205,
-          "maxX": 324,
-          "minY": 180,
-          "maxY": 346
+          "minX": 204,
+          "maxX": 327,
+          "minY": 179,
+          "maxY": 347
         },
-        "solid": 9293
+        "solid": 9356
       },
       {
         "clip": "Attack1",
         "t": 0.6000000238418579,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 207,
-          "maxX": 333,
-          "minY": 203,
+          "minX": 209,
+          "maxX": 339,
+          "minY": 208,
           "maxY": 350
         },
-        "solid": 9815
+        "solid": 10665
       },
       {
         "clip": "Attack1",
         "t": 0.7500000298023224,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 208,
+          "minX": 209,
           "maxX": 340,
-          "minY": 203,
-          "maxY": 350
+          "minY": 208,
+          "maxY": 351
         },
-        "solid": 9491
+        "solid": 10300
       },
       {
         "clip": "Attack1",
         "t": 0.9000000357627869,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 206,
-          "maxX": 367,
-          "minY": 200,
-          "maxY": 349
+          "minX": 205,
+          "maxX": 358,
+          "minY": 204,
+          "maxY": 350
         },
-        "solid": 9046
+        "solid": 9526
       },
       {
         "clip": "Attack1",
@@ -645,131 +645,131 @@
         "yaw": 1.5707963267948966,
         "bounds": {
           "minX": 203,
-          "maxX": 342,
-          "minY": 197,
-          "maxY": 345
+          "maxX": 353,
+          "minY": 198,
+          "maxY": 347
         },
-        "solid": 9357
+        "solid": 9242
       },
       {
         "clip": "Attack1",
         "t": 1.2000000476837158,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 204,
+          "minX": 203,
           "maxX": 317,
           "minY": 193,
-          "maxY": 347
+          "maxY": 346
         },
-        "solid": 9236
+        "solid": 9312
       },
       {
         "clip": "Attack1",
         "t": 0,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 190,
-          "maxX": 331,
+          "minX": 191,
+          "maxX": 326,
           "minY": 148,
           "maxY": 344
         },
-        "solid": 13101
+        "solid": 12853
       },
       {
         "clip": "Attack1",
         "t": 0.15000000596046448,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 196,
-          "maxX": 329,
-          "minY": 149,
+          "minX": 191,
+          "maxX": 326,
+          "minY": 153,
           "maxY": 344
         },
-        "solid": 12335
+        "solid": 12559
       },
       {
         "clip": "Attack1",
         "t": 0.30000001192092896,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 191,
+          "minX": 188,
           "maxX": 321,
-          "minY": 162,
-          "maxY": 344
+          "minY": 178,
+          "maxY": 346
         },
-        "solid": 12225
+        "solid": 12090
       },
       {
         "clip": "Attack1",
         "t": 0.45000001788139343,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 186,
-          "maxX": 330,
-          "minY": 139,
+          "minX": 185,
+          "maxX": 331,
+          "minY": 140,
           "maxY": 344
         },
-        "solid": 13335
+        "solid": 13531
       },
       {
         "clip": "Attack1",
         "t": 0.6000000238418579,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 179,
-          "maxX": 342,
-          "minY": 183,
-          "maxY": 343
+          "minX": 188,
+          "maxX": 348,
+          "minY": 185,
+          "maxY": 338
         },
-        "solid": 14110
+        "solid": 14092
       },
       {
         "clip": "Attack1",
         "t": 0.7500000298023224,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 179,
-          "maxX": 342,
-          "minY": 182,
-          "maxY": 344
+          "minX": 187,
+          "maxX": 347,
+          "minY": 185,
+          "maxY": 339
         },
-        "solid": 14057
+        "solid": 14083
       },
       {
         "clip": "Attack1",
         "t": 0.9000000357627869,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 184,
-          "maxX": 338,
-          "minY": 183,
-          "maxY": 344
+          "minX": 183,
+          "maxX": 342,
+          "minY": 184,
+          "maxY": 342
         },
-        "solid": 13516
+        "solid": 13972
       },
       {
         "clip": "Attack1",
         "t": 1.0500000417232513,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 194,
-          "maxX": 330,
-          "minY": 147,
-          "maxY": 344
+          "minX": 189,
+          "maxX": 333,
+          "minY": 158,
+          "maxY": 345
         },
-        "solid": 12882
+        "solid": 13496
       },
       {
         "clip": "Attack1",
         "t": 1.2000000476837158,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 195,
-          "maxX": 333,
+          "minX": 192,
+          "maxX": 332,
           "minY": 148,
           "maxY": 344
         },
-        "solid": 12630
+        "solid": 13059
       },
       {
         "clip": "Attack1",
@@ -779,93 +779,93 @@
           "minX": 192,
           "maxX": 306,
           "minY": 148,
-          "maxY": 352
+          "maxY": 351
         },
-        "solid": 11317
+        "solid": 11239
       },
       {
         "clip": "Attack1",
         "t": 0.15000000596046448,
         "yaw": 4.71238898038469,
         "bounds": {
-          "minX": 188,
-          "maxX": 307,
-          "minY": 144,
-          "maxY": 347
+          "minX": 184,
+          "maxX": 306,
+          "minY": 145,
+          "maxY": 352
         },
-        "solid": 11347
+        "solid": 11632
       },
       {
         "clip": "Attack1",
         "t": 0.30000001192092896,
         "yaw": 4.71238898038469,
         "bounds": {
-          "minX": 174,
-          "maxX": 306,
-          "minY": 151,
-          "maxY": 350
+          "minX": 171,
+          "maxX": 309,
+          "minY": 168,
+          "maxY": 354
         },
-        "solid": 11016
+        "solid": 11611
       },
       {
         "clip": "Attack1",
         "t": 0.45000001788139343,
         "yaw": 4.71238898038469,
         "bounds": {
-          "minX": 187,
+          "minX": 184,
           "maxX": 307,
           "minY": 152,
-          "maxY": 352
+          "maxY": 350
         },
-        "solid": 11795
+        "solid": 11882
       },
       {
         "clip": "Attack1",
         "t": 0.6000000238418579,
         "yaw": 4.71238898038469,
         "bounds": {
-          "minX": 178,
-          "maxX": 304,
-          "minY": 204,
-          "maxY": 347
+          "minX": 172,
+          "maxX": 302,
+          "minY": 202,
+          "maxY": 348
         },
-        "solid": 9727
+        "solid": 9876
       },
       {
         "clip": "Attack1",
         "t": 0.7500000298023224,
         "yaw": 4.71238898038469,
         "bounds": {
-          "minX": 171,
-          "maxX": 303,
-          "minY": 202,
+          "minX": 172,
+          "maxX": 302,
+          "minY": 203,
           "maxY": 349
         },
-        "solid": 9812
+        "solid": 10014
       },
       {
         "clip": "Attack1",
         "t": 0.9000000357627869,
         "yaw": 4.71238898038469,
         "bounds": {
-          "minX": 144,
-          "maxX": 304,
-          "minY": 196,
-          "maxY": 350
+          "minX": 153,
+          "maxX": 306,
+          "minY": 203,
+          "maxY": 351
         },
-        "solid": 10287
+        "solid": 10709
       },
       {
         "clip": "Attack1",
         "t": 1.0500000417232513,
         "yaw": 4.71238898038469,
         "bounds": {
-          "minX": 169,
+          "minX": 158,
           "maxX": 308,
-          "minY": 176,
-          "maxY": 351
+          "minY": 193,
+          "maxY": 352
         },
-        "solid": 10902
+        "solid": 11213
       },
       {
         "clip": "Attack1",
@@ -873,95 +873,95 @@
         "yaw": 4.71238898038469,
         "bounds": {
           "minX": 194,
-          "maxX": 307,
+          "maxX": 308,
           "minY": 148,
-          "maxY": 347
+          "maxY": 350
         },
-        "solid": 10939
+        "solid": 11259
       },
       {
         "clip": "Attack2",
         "t": 0,
         "yaw": 0,
         "bounds": {
-          "minX": 180,
-          "maxX": 321,
+          "minX": 185,
+          "maxX": 320,
           "minY": 193,
           "maxY": 344
         },
-        "solid": 10543
+        "solid": 10442
       },
       {
         "clip": "Attack2",
         "t": 0.15833333134651184,
         "yaw": 0,
         "bounds": {
-          "minX": 139,
-          "maxX": 316,
-          "minY": 187,
+          "minX": 154,
+          "maxX": 324,
+          "minY": 175,
           "maxY": 350
         },
-        "solid": 11008
+        "solid": 11142
       },
       {
         "clip": "Attack2",
         "t": 0.3166666626930237,
         "yaw": 0,
         "bounds": {
-          "minX": 182,
-          "maxX": 322,
-          "minY": 139,
-          "maxY": 352
+          "minX": 181,
+          "maxX": 315,
+          "minY": 138,
+          "maxY": 350
         },
-        "solid": 10528
+        "solid": 9758
       },
       {
         "clip": "Attack2",
         "t": 0.4749999940395355,
         "yaw": 0,
         "bounds": {
-          "minX": 169,
-          "maxX": 340,
-          "minY": 215,
-          "maxY": 355
+          "minX": 170,
+          "maxX": 343,
+          "minY": 220,
+          "maxY": 356
         },
-        "solid": 11422
+        "solid": 11686
       },
       {
         "clip": "Attack2",
         "t": 0.6333333253860474,
         "yaw": 0,
         "bounds": {
-          "minX": 169,
-          "maxX": 324,
-          "minY": 214,
-          "maxY": 355
+          "minX": 170,
+          "maxX": 343,
+          "minY": 217,
+          "maxY": 356
         },
-        "solid": 9962
+        "solid": 9676
       },
       {
         "clip": "Attack2",
         "t": 0.7916666567325592,
         "yaw": 0,
         "bounds": {
-          "minX": 169,
-          "maxX": 322,
-          "minY": 213,
-          "maxY": 355
+          "minX": 168,
+          "maxX": 342,
+          "minY": 218,
+          "maxY": 356
         },
-        "solid": 9806
+        "solid": 9949
       },
       {
         "clip": "Attack2",
         "t": 0.949999988079071,
         "yaw": 0,
         "bounds": {
-          "minX": 172,
-          "maxX": 330,
-          "minY": 210,
-          "maxY": 355
+          "minX": 170,
+          "maxX": 327,
+          "minY": 213,
+          "maxY": 356
         },
-        "solid": 10296
+        "solid": 10294
       },
       {
         "clip": "Attack2",
@@ -969,23 +969,23 @@
         "yaw": 0,
         "bounds": {
           "minX": 178,
-          "maxX": 317,
-          "minY": 205,
-          "maxY": 351
+          "maxX": 325,
+          "minY": 206,
+          "maxY": 350
         },
-        "solid": 10459
+        "solid": 10448
       },
       {
         "clip": "Attack2",
         "t": 1.2666666507720947,
         "yaw": 0,
         "bounds": {
-          "minX": 178,
-          "maxX": 316,
+          "minX": 179,
+          "maxX": 319,
           "minY": 193,
           "maxY": 345
         },
-        "solid": 10328
+        "solid": 10344
       },
       {
         "clip": "Attack2",
@@ -995,69 +995,69 @@
           "minX": 205,
           "maxX": 320,
           "minY": 193,
-          "maxY": 348
+          "maxY": 347
         },
-        "solid": 9629
+        "solid": 9604
       },
       {
         "clip": "Attack2",
         "t": 0.15833333134651184,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 195,
+          "minX": 176,
           "maxX": 331,
           "minY": 199,
           "maxY": 346
         },
-        "solid": 9122
+        "solid": 9589
       },
       {
         "clip": "Attack2",
         "t": 0.3166666626930237,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 148,
+          "minX": 160,
           "maxX": 339,
-          "minY": 199,
+          "minY": 172,
           "maxY": 347
         },
-        "solid": 11197
+        "solid": 12226
       },
       {
         "clip": "Attack2",
         "t": 0.4749999940395355,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 206,
-          "maxX": 366,
-          "minY": 198,
-          "maxY": 348
+          "minX": 205,
+          "maxX": 367,
+          "minY": 199,
+          "maxY": 349
         },
-        "solid": 9612
+        "solid": 9836
       },
       {
         "clip": "Attack2",
         "t": 0.6333333253860474,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 204,
-          "maxX": 345,
-          "minY": 196,
-          "maxY": 349
+          "minX": 195,
+          "maxX": 322,
+          "minY": 197,
+          "maxY": 347
         },
-        "solid": 10365
+        "solid": 10541
       },
       {
         "clip": "Attack2",
         "t": 0.7916666567325592,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 209,
-          "maxX": 362,
-          "minY": 196,
+          "minX": 200,
+          "maxX": 327,
+          "minY": 197,
           "maxY": 349
         },
-        "solid": 10326
+        "solid": 10685
       },
       {
         "clip": "Attack2",
@@ -1069,139 +1069,139 @@
           "minY": 197,
           "maxY": 349
         },
-        "solid": 9946
+        "solid": 10241
       },
       {
         "clip": "Attack2",
         "t": 1.1083333194255829,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 204,
-          "maxX": 335,
+          "minX": 203,
+          "maxX": 337,
           "minY": 196,
-          "maxY": 346
+          "maxY": 347
         },
-        "solid": 9536
+        "solid": 9482
       },
       {
         "clip": "Attack2",
         "t": 1.2666666507720947,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 204,
+          "minX": 203,
           "maxX": 317,
           "minY": 193,
-          "maxY": 347
+          "maxY": 346
         },
-        "solid": 9266
+        "solid": 9328
       },
       {
         "clip": "Attack2",
         "t": 0,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 190,
-          "maxX": 331,
+          "minX": 191,
+          "maxX": 326,
           "minY": 148,
           "maxY": 344
         },
-        "solid": 13101
+        "solid": 12853
       },
       {
         "clip": "Attack2",
         "t": 0.15833333134651184,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 195,
-          "maxX": 372,
+          "minX": 186,
+          "maxX": 357,
           "minY": 189,
           "maxY": 345
         },
-        "solid": 12505
+        "solid": 12872
       },
       {
         "clip": "Attack2",
         "t": 0.3166666626930237,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 189,
-          "maxX": 329,
-          "minY": 190,
+          "minX": 196,
+          "maxX": 330,
+          "minY": 192,
           "maxY": 347
         },
-        "solid": 12316
+        "solid": 12065
       },
       {
         "clip": "Attack2",
         "t": 0.4749999940395355,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 173,
-          "maxX": 342,
-          "minY": 185,
-          "maxY": 345
+          "minX": 169,
+          "maxX": 341,
+          "minY": 187,
+          "maxY": 344
         },
-        "solid": 14483
+        "solid": 14928
       },
       {
         "clip": "Attack2",
         "t": 0.6333333253860474,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 187,
-          "maxX": 342,
-          "minY": 186,
-          "maxY": 342
+          "minX": 168,
+          "maxX": 341,
+          "minY": 190,
+          "maxY": 341
         },
-        "solid": 12445
+        "solid": 12181
       },
       {
         "clip": "Attack2",
         "t": 0.7916666567325592,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 189,
-          "maxX": 342,
-          "minY": 186,
-          "maxY": 343
+          "minX": 169,
+          "maxX": 343,
+          "minY": 189,
+          "maxY": 342
         },
-        "solid": 12895
+        "solid": 12700
       },
       {
         "clip": "Attack2",
         "t": 0.949999988079071,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 182,
-          "maxX": 339,
-          "minY": 154,
+          "minX": 185,
+          "maxX": 342,
+          "minY": 163,
           "maxY": 344
         },
-        "solid": 13246
+        "solid": 13378
       },
       {
         "clip": "Attack2",
         "t": 1.1083333194255829,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 192,
+          "minX": 186,
           "maxX": 333,
-          "minY": 144,
+          "minY": 145,
           "maxY": 344
         },
-        "solid": 12725
+        "solid": 13572
       },
       {
         "clip": "Attack2",
         "t": 1.2666666507720947,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 195,
-          "maxX": 333,
+          "minX": 192,
+          "maxX": 332,
           "minY": 148,
           "maxY": 344
         },
-        "solid": 12674
+        "solid": 13082
       },
       {
         "clip": "Attack2",
@@ -1211,69 +1211,69 @@
           "minX": 192,
           "maxX": 306,
           "minY": 148,
-          "maxY": 352
+          "maxY": 351
         },
-        "solid": 11317
+        "solid": 11239
       },
       {
         "clip": "Attack2",
         "t": 0.15833333134651184,
         "yaw": 4.71238898038469,
         "bounds": {
-          "minX": 180,
-          "maxX": 316,
-          "minY": 160,
-          "maxY": 352
+          "minX": 178,
+          "maxX": 335,
+          "minY": 165,
+          "maxY": 353
         },
-        "solid": 11354
+        "solid": 12220
       },
       {
         "clip": "Attack2",
         "t": 0.3166666626930237,
         "yaw": 4.71238898038469,
         "bounds": {
-          "minX": 171,
-          "maxX": 363,
-          "minY": 185,
-          "maxY": 353
+          "minX": 172,
+          "maxX": 351,
+          "minY": 189,
+          "maxY": 350
         },
-        "solid": 12547
+        "solid": 13362
       },
       {
         "clip": "Attack2",
         "t": 0.4749999940395355,
         "yaw": 4.71238898038469,
         "bounds": {
-          "minX": 145,
-          "maxX": 304,
-          "minY": 200,
-          "maxY": 350
+          "minX": 144,
+          "maxX": 306,
+          "minY": 205,
+          "maxY": 351
         },
-        "solid": 10164
+        "solid": 10464
       },
       {
         "clip": "Attack2",
         "t": 0.6333333253860474,
         "yaw": 4.71238898038469,
         "bounds": {
-          "minX": 166,
-          "maxX": 306,
-          "minY": 205,
+          "minX": 190,
+          "maxX": 320,
+          "minY": 210,
           "maxY": 346
         },
-        "solid": 9800
+        "solid": 9827
       },
       {
         "clip": "Attack2",
         "t": 0.7916666567325592,
         "yaw": 4.71238898038469,
         "bounds": {
-          "minX": 149,
-          "maxX": 303,
-          "minY": 204,
+          "minX": 184,
+          "maxX": 310,
+          "minY": 209,
           "maxY": 347
         },
-        "solid": 10074
+        "solid": 9584
       },
       {
         "clip": "Attack2",
@@ -1281,23 +1281,23 @@
         "yaw": 4.71238898038469,
         "bounds": {
           "minX": 141,
-          "maxX": 302,
-          "minY": 198,
-          "maxY": 349
+          "maxX": 303,
+          "minY": 201,
+          "maxY": 350
         },
-        "solid": 10305
+        "solid": 10341
       },
       {
         "clip": "Attack2",
         "t": 1.1083333194255829,
         "yaw": 4.71238898038469,
         "bounds": {
-          "minX": 176,
-          "maxX": 307,
-          "minY": 169,
-          "maxY": 348
+          "minX": 174,
+          "maxX": 308,
+          "minY": 173,
+          "maxY": 352
         },
-        "solid": 10287
+        "solid": 11029
       },
       {
         "clip": "Attack2",
@@ -1305,23 +1305,23 @@
         "yaw": 4.71238898038469,
         "bounds": {
           "minX": 194,
-          "maxX": 307,
+          "maxX": 308,
           "minY": 148,
-          "maxY": 347
+          "maxY": 349
         },
-        "solid": 10957
+        "solid": 11168
       },
       {
         "clip": "Attack3",
         "t": 0,
         "yaw": 0,
         "bounds": {
-          "minX": 180,
-          "maxX": 321,
+          "minX": 185,
+          "maxX": 320,
           "minY": 193,
           "maxY": 344
         },
-        "solid": 10543
+        "solid": 10442
       },
       {
         "clip": "Attack3",
@@ -1330,90 +1330,90 @@
         "bounds": {
           "minX": 169,
           "maxX": 324,
-          "minY": 200,
+          "minY": 212,
           "maxY": 350
         },
-        "solid": 10222
+        "solid": 9837
       },
       {
         "clip": "Attack3",
         "t": 0.38333332538604736,
         "yaw": 0,
         "bounds": {
-          "minX": 175,
-          "maxX": 322,
-          "minY": 164,
+          "minX": 178,
+          "maxX": 324,
+          "minY": 178,
           "maxY": 352
         },
-        "solid": 10959
+        "solid": 10394
       },
       {
         "clip": "Attack3",
         "t": 0.574999988079071,
         "yaw": 0,
         "bounds": {
-          "minX": 193,
-          "maxX": 322,
-          "minY": 145,
-          "maxY": 338
+          "minX": 195,
+          "maxX": 323,
+          "minY": 149,
+          "maxY": 339
         },
-        "solid": 11550
+        "solid": 11637
       },
       {
         "clip": "Attack3",
         "t": 0.7666666507720947,
         "yaw": 0,
         "bounds": {
-          "minX": 174,
-          "maxX": 323,
-          "minY": 256,
-          "maxY": 392
+          "minX": 179,
+          "maxX": 334,
+          "minY": 274,
+          "maxY": 404
         },
-        "solid": 8291
+        "solid": 7814
       },
       {
         "clip": "Attack3",
         "t": 0.9583333134651184,
         "yaw": 0,
         "bounds": {
-          "minX": 170,
-          "maxX": 324,
-          "minY": 255,
-          "maxY": 390
+          "minX": 166,
+          "maxX": 329,
+          "minY": 273,
+          "maxY": 402
         },
-        "solid": 9151
+        "solid": 9247
       },
       {
         "clip": "Attack3",
         "t": 1.149999976158142,
         "yaw": 0,
         "bounds": {
-          "minX": 171,
-          "maxX": 323,
-          "minY": 237,
-          "maxY": 357
+          "minX": 170,
+          "maxX": 326,
+          "minY": 253,
+          "maxY": 360
         },
-        "solid": 9520
+        "solid": 8998
       },
       {
         "clip": "Attack3",
         "t": 1.3416666388511658,
         "yaw": 0,
         "bounds": {
-          "minX": 179,
-          "maxX": 319,
-          "minY": 209,
-          "maxY": 351
+          "minX": 175,
+          "maxX": 323,
+          "minY": 213,
+          "maxY": 350
         },
-        "solid": 9917
+        "solid": 10088
       },
       {
         "clip": "Attack3",
         "t": 1.5333333015441895,
         "yaw": 0,
         "bounds": {
-          "minX": 178,
-          "maxX": 316,
+          "minX": 179,
+          "maxX": 320,
           "minY": 193,
           "maxY": 345
         },
@@ -1427,117 +1427,117 @@
           "minX": 205,
           "maxX": 320,
           "minY": 193,
-          "maxY": 348
+          "maxY": 347
         },
-        "solid": 9629
+        "solid": 9604
       },
       {
         "clip": "Attack3",
         "t": 0.19166666269302368,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 195,
-          "maxX": 322,
-          "minY": 197,
+          "minX": 194,
+          "maxX": 321,
+          "minY": 204,
           "maxY": 350
         },
-        "solid": 10106
+        "solid": 9934
       },
       {
         "clip": "Attack3",
         "t": 0.38333332538604736,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 207,
-          "maxX": 331,
-          "minY": 181,
-          "maxY": 349
+          "minX": 200,
+          "maxX": 338,
+          "minY": 187,
+          "maxY": 353
         },
-        "solid": 9795
+        "solid": 10383
       },
       {
         "clip": "Attack3",
         "t": 0.574999988079071,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 197,
-          "maxX": 336,
-          "minY": 177,
+          "minX": 196,
+          "maxX": 341,
+          "minY": 178,
           "maxY": 336
         },
-        "solid": 8971
+        "solid": 9061
       },
       {
         "clip": "Attack3",
         "t": 0.7666666507720947,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 218,
-          "maxX": 383,
-          "minY": 220,
-          "maxY": 347
+          "minX": 211,
+          "maxX": 410,
+          "minY": 236,
+          "maxY": 342
         },
-        "solid": 9712
+        "solid": 9753
       },
       {
         "clip": "Attack3",
         "t": 0.9583333134651184,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 218,
-          "maxX": 388,
-          "minY": 219,
-          "maxY": 350
+          "minX": 211,
+          "maxX": 413,
+          "minY": 236,
+          "maxY": 351
         },
-        "solid": 10288
+        "solid": 10164
       },
       {
         "clip": "Attack3",
         "t": 1.149999976158142,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 216,
-          "maxX": 395,
-          "minY": 210,
+          "minX": 211,
+          "maxX": 412,
+          "minY": 219,
           "maxY": 351
         },
-        "solid": 10095
+        "solid": 10557
       },
       {
         "clip": "Attack3",
         "t": 1.3416666388511658,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 204,
-          "maxX": 364,
-          "minY": 199,
-          "maxY": 346
+          "minX": 205,
+          "maxX": 362,
+          "minY": 200,
+          "maxY": 349
         },
-        "solid": 9657
+        "solid": 9845
       },
       {
         "clip": "Attack3",
         "t": 1.5333333015441895,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 204,
+          "minX": 203,
           "maxX": 317,
           "minY": 193,
-          "maxY": 347
+          "maxY": 346
         },
-        "solid": 9278
+        "solid": 9329
       },
       {
         "clip": "Attack3",
         "t": 0,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 190,
-          "maxX": 331,
+          "minX": 191,
+          "maxX": 326,
           "minY": 148,
           "maxY": 344
         },
-        "solid": 13101
+        "solid": 12853
       },
       {
         "clip": "Attack3",
@@ -1546,94 +1546,94 @@
         "bounds": {
           "minX": 187,
           "maxX": 342,
-          "minY": 149,
-          "maxY": 349
+          "minY": 150,
+          "maxY": 350
         },
-        "solid": 14171
+        "solid": 14280
       },
       {
         "clip": "Attack3",
         "t": 0.38333332538604736,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 189,
-          "maxX": 336,
-          "minY": 156,
-          "maxY": 346
+          "minX": 187,
+          "maxX": 333,
+          "minY": 154,
+          "maxY": 349
         },
-        "solid": 13660
+        "solid": 14045
       },
       {
         "clip": "Attack3",
         "t": 0.574999988079071,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 183,
-          "maxX": 318,
-          "minY": 147,
+          "minX": 184,
+          "maxX": 316,
+          "minY": 149,
           "maxY": 319
         },
-        "solid": 11828
+        "solid": 11672
       },
       {
         "clip": "Attack3",
         "t": 0.7666666507720947,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 188,
-          "maxX": 337,
-          "minY": 181,
-          "maxY": 338
+          "minX": 177,
+          "maxX": 332,
+          "minY": 193,
+          "maxY": 336
         },
-        "solid": 13480
+        "solid": 12536
       },
       {
         "clip": "Attack3",
         "t": 0.9583333134651184,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 187,
-          "maxX": 341,
-          "minY": 181,
-          "maxY": 338
+          "minX": 182,
+          "maxX": 346,
+          "minY": 192,
+          "maxY": 337
         },
-        "solid": 13764
+        "solid": 12562
       },
       {
         "clip": "Attack3",
         "t": 1.149999976158142,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 188,
-          "maxX": 340,
-          "minY": 180,
+          "minX": 185,
+          "maxX": 341,
+          "minY": 186,
           "maxY": 340
         },
-        "solid": 13877
+        "solid": 13461
       },
       {
         "clip": "Attack3",
         "t": 1.3416666388511658,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 192,
-          "maxX": 332,
-          "minY": 156,
-          "maxY": 343
+          "minX": 188,
+          "maxX": 336,
+          "minY": 151,
+          "maxY": 344
         },
-        "solid": 13059
+        "solid": 13570
       },
       {
         "clip": "Attack3",
         "t": 1.5333333015441895,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 195,
-          "maxX": 333,
+          "minX": 191,
+          "maxX": 332,
           "minY": 148,
           "maxY": 344
         },
-        "solid": 12675
+        "solid": 13092
       },
       {
         "clip": "Attack3",
@@ -1643,93 +1643,93 @@
           "minX": 192,
           "maxX": 306,
           "minY": 148,
-          "maxY": 352
+          "maxY": 351
         },
-        "solid": 11317
+        "solid": 11239
       },
       {
         "clip": "Attack3",
         "t": 0.19166666269302368,
         "yaw": 4.71238898038469,
         "bounds": {
-          "minX": 189,
-          "maxX": 315,
-          "minY": 152,
-          "maxY": 351
+          "minX": 190,
+          "maxX": 317,
+          "minY": 158,
+          "maxY": 352
         },
-        "solid": 11889
+        "solid": 11941
       },
       {
         "clip": "Attack3",
         "t": 0.38333332538604736,
         "yaw": 4.71238898038469,
         "bounds": {
-          "minX": 180,
-          "maxX": 304,
-          "minY": 140,
+          "minX": 173,
+          "maxX": 311,
+          "minY": 145,
           "maxY": 352
         },
-        "solid": 11861
+        "solid": 11874
       },
       {
         "clip": "Attack3",
         "t": 0.574999988079071,
         "yaw": 4.71238898038469,
         "bounds": {
-          "minX": 174,
-          "maxX": 314,
-          "minY": 144,
-          "maxY": 333
+          "minX": 170,
+          "maxX": 315,
+          "minY": 145,
+          "maxY": 334
         },
-        "solid": 10850
+        "solid": 10929
       },
       {
         "clip": "Attack3",
         "t": 0.7666666507720947,
         "yaw": 4.71238898038469,
         "bounds": {
-          "minX": 128,
-          "maxX": 293,
-          "minY": 215,
-          "maxY": 346
+          "minX": 101,
+          "maxX": 299,
+          "minY": 231,
+          "maxY": 350
         },
-        "solid": 10992
+        "solid": 11544
       },
       {
         "clip": "Attack3",
         "t": 0.9583333134651184,
         "yaw": 4.71238898038469,
         "bounds": {
-          "minX": 123,
-          "maxX": 293,
-          "minY": 214,
-          "maxY": 352
+          "minX": 98,
+          "maxX": 300,
+          "minY": 231,
+          "maxY": 351
         },
-        "solid": 11595
+        "solid": 11952
       },
       {
         "clip": "Attack3",
         "t": 1.149999976158142,
         "yaw": 4.71238898038469,
         "bounds": {
-          "minX": 116,
-          "maxX": 295,
-          "minY": 204,
+          "minX": 99,
+          "maxX": 300,
+          "minY": 214,
           "maxY": 352
         },
-        "solid": 11336
+        "solid": 11909
       },
       {
         "clip": "Attack3",
         "t": 1.3416666388511658,
         "yaw": 4.71238898038469,
         "bounds": {
-          "minX": 147,
-          "maxX": 307,
-          "minY": 192,
-          "maxY": 352
+          "minX": 148,
+          "maxX": 306,
+          "minY": 187,
+          "maxY": 353
         },
-        "solid": 11503
+        "solid": 11855
       },
       {
         "clip": "Attack3",
@@ -1737,47 +1737,47 @@
         "yaw": 4.71238898038469,
         "bounds": {
           "minX": 194,
-          "maxX": 307,
+          "maxX": 308,
           "minY": 148,
-          "maxY": 348
+          "maxY": 350
         },
-        "solid": 10956
+        "solid": 11183
       },
       {
         "clip": "Die",
         "t": 0,
         "yaw": 0,
         "bounds": {
-          "minX": 180,
-          "maxX": 321,
+          "minX": 185,
+          "maxX": 320,
           "minY": 193,
           "maxY": 344
         },
-        "solid": 10543
+        "solid": 10442
       },
       {
         "clip": "Die",
         "t": 0.3333333432674408,
         "yaw": 0,
         "bounds": {
-          "minX": 173,
+          "minX": 178,
           "maxX": 331,
-          "minY": 209,
+          "minY": 208,
           "maxY": 348
         },
-        "solid": 10741
+        "solid": 10240
       },
       {
         "clip": "Die",
         "t": 0.6666666865348816,
         "yaw": 0,
         "bounds": {
-          "minX": 165,
-          "maxX": 350,
-          "minY": 255,
+          "minX": 172,
+          "maxX": 341,
+          "minY": 253,
           "maxY": 348
         },
-        "solid": 10089
+        "solid": 9655
       },
       {
         "clip": "Die",
@@ -1786,10 +1786,10 @@
         "bounds": {
           "minX": 158,
           "maxX": 336,
-          "minY": 260,
+          "minY": 256,
           "maxY": 381
         },
-        "solid": 8555
+        "solid": 8849
       },
       {
         "clip": "Die",
@@ -1801,7 +1801,7 @@
           "minY": 274,
           "maxY": 381
         },
-        "solid": 7614
+        "solid": 8211
       },
       {
         "clip": "Die",
@@ -1813,7 +1813,7 @@
           "minY": 282,
           "maxY": 381
         },
-        "solid": 8723
+        "solid": 9034
       },
       {
         "clip": "Die",
@@ -1822,10 +1822,10 @@
         "bounds": {
           "minX": 158,
           "maxX": 351,
-          "minY": 282,
+          "minY": 283,
           "maxY": 382
         },
-        "solid": 8894
+        "solid": 9373
       },
       {
         "clip": "Die",
@@ -1837,7 +1837,7 @@
           "minY": 282,
           "maxY": 382
         },
-        "solid": 8903
+        "solid": 9384
       },
       {
         "clip": "Die",
@@ -1846,10 +1846,10 @@
         "bounds": {
           "minX": 158,
           "maxX": 354,
-          "minY": 282,
+          "minY": 284,
           "maxY": 382
         },
-        "solid": 8924
+        "solid": 9267
       },
       {
         "clip": "Die",
@@ -1859,81 +1859,81 @@
           "minX": 205,
           "maxX": 320,
           "minY": 193,
-          "maxY": 348
+          "maxY": 347
         },
-        "solid": 9629
+        "solid": 9604
       },
       {
         "clip": "Die",
         "t": 0.3333333432674408,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 193,
+          "minX": 191,
           "maxX": 326,
           "minY": 200,
-          "maxY": 348
+          "maxY": 346
         },
-        "solid": 9427
+        "solid": 9182
       },
       {
         "clip": "Die",
         "t": 0.6666666865348816,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 180,
+          "minX": 178,
           "maxX": 377,
           "minY": 225,
-          "maxY": 348
+          "maxY": 347
         },
-        "solid": 10862
+        "solid": 10601
       },
       {
         "clip": "Die",
         "t": 1.0000000298023224,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 184,
+          "minX": 183,
           "maxX": 373,
           "minY": 230,
           "maxY": 371
         },
-        "solid": 9769
+        "solid": 9756
       },
       {
         "clip": "Die",
         "t": 1.3333333730697632,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 204,
+          "minX": 202,
           "maxX": 373,
           "minY": 254,
           "maxY": 371
         },
-        "solid": 9377
+        "solid": 9456
       },
       {
         "clip": "Die",
         "t": 1.666666716337204,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 214,
+          "minX": 215,
           "maxX": 377,
-          "minY": 258,
+          "minY": 257,
           "maxY": 371
         },
-        "solid": 9271
+        "solid": 9549
       },
       {
         "clip": "Die",
         "t": 2.0000000596046448,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 215,
+          "minX": 216,
           "maxX": 377,
-          "minY": 258,
+          "minY": 259,
           "maxY": 371
         },
-        "solid": 9250
+        "solid": 9546
       },
       {
         "clip": "Die",
@@ -1942,34 +1942,34 @@
         "bounds": {
           "minX": 215,
           "maxX": 377,
-          "minY": 257,
+          "minY": 259,
           "maxY": 371
         },
-        "solid": 9273
+        "solid": 9586
       },
       {
         "clip": "Die",
         "t": 2.6666667461395264,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 215,
+          "minX": 217,
           "maxX": 377,
-          "minY": 257,
+          "minY": 258,
           "maxY": 371
         },
-        "solid": 9283
+        "solid": 9526
       },
       {
         "clip": "Die",
         "t": 0,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 190,
-          "maxX": 331,
+          "minX": 191,
+          "maxX": 326,
           "minY": 148,
           "maxY": 344
         },
-        "solid": 13101
+        "solid": 12853
       },
       {
         "clip": "Die",
@@ -1977,23 +1977,23 @@
         "yaw": 3.141592653589793,
         "bounds": {
           "minX": 182,
-          "maxX": 338,
+          "maxX": 333,
           "minY": 148,
-          "maxY": 348
+          "maxY": 350
         },
-        "solid": 13643
+        "solid": 13491
       },
       {
         "clip": "Die",
         "t": 0.6666666865348816,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 161,
-          "maxX": 346,
-          "minY": 209,
-          "maxY": 344
+          "minX": 170,
+          "maxX": 338,
+          "minY": 208,
+          "maxY": 345
         },
-        "solid": 14091
+        "solid": 13401
       },
       {
         "clip": "Die",
@@ -2002,10 +2002,10 @@
         "bounds": {
           "minX": 175,
           "maxX": 353,
-          "minY": 210,
+          "minY": 209,
           "maxY": 347
         },
-        "solid": 13434
+        "solid": 13145
       },
       {
         "clip": "Die",
@@ -2015,9 +2015,9 @@
           "minX": 157,
           "maxX": 353,
           "minY": 222,
-          "maxY": 347
+          "maxY": 348
         },
-        "solid": 11476
+        "solid": 11637
       },
       {
         "clip": "Die",
@@ -2029,7 +2029,7 @@
           "minY": 238,
           "maxY": 342
         },
-        "solid": 9908
+        "solid": 10103
       },
       {
         "clip": "Die",
@@ -2041,7 +2041,7 @@
           "minY": 239,
           "maxY": 342
         },
-        "solid": 9831
+        "solid": 9949
       },
       {
         "clip": "Die",
@@ -2053,7 +2053,7 @@
           "minY": 239,
           "maxY": 342
         },
-        "solid": 9839
+        "solid": 9994
       },
       {
         "clip": "Die",
@@ -2065,7 +2065,7 @@
           "minY": 239,
           "maxY": 342
         },
-        "solid": 9859
+        "solid": 9968
       },
       {
         "clip": "Die",
@@ -2075,9 +2075,9 @@
           "minX": 192,
           "maxX": 306,
           "minY": 148,
-          "maxY": 352
+          "maxY": 351
         },
-        "solid": 11317
+        "solid": 11239
       },
       {
         "clip": "Die",
@@ -2085,11 +2085,11 @@
         "yaw": 4.71238898038469,
         "bounds": {
           "minX": 185,
-          "maxX": 318,
+          "maxX": 320,
           "minY": 165,
-          "maxY": 352
+          "maxY": 349
         },
-        "solid": 11392
+        "solid": 11290
       },
       {
         "clip": "Die",
@@ -2097,11 +2097,11 @@
         "yaw": 4.71238898038469,
         "bounds": {
           "minX": 134,
-          "maxX": 331,
+          "maxX": 334,
           "minY": 229,
           "maxY": 354
         },
-        "solid": 10269
+        "solid": 10087
       },
       {
         "clip": "Die",
@@ -2109,11 +2109,11 @@
         "yaw": 4.71238898038469,
         "bounds": {
           "minX": 138,
-          "maxX": 327,
+          "maxX": 328,
           "minY": 234,
           "maxY": 360
         },
-        "solid": 10417
+        "solid": 10449
       },
       {
         "clip": "Die",
@@ -2121,11 +2121,11 @@
         "yaw": 4.71238898038469,
         "bounds": {
           "minX": 138,
-          "maxX": 307,
-          "minY": 256,
+          "maxX": 309,
+          "minY": 254,
           "maxY": 354
         },
-        "solid": 9829
+        "solid": 9980
       },
       {
         "clip": "Die",
@@ -2133,11 +2133,11 @@
         "yaw": 4.71238898038469,
         "bounds": {
           "minX": 134,
-          "maxX": 297,
-          "minY": 263,
+          "maxX": 296,
+          "minY": 255,
           "maxY": 362
         },
-        "solid": 9468
+        "solid": 9733
       },
       {
         "clip": "Die",
@@ -2146,10 +2146,10 @@
         "bounds": {
           "minX": 134,
           "maxX": 295,
-          "minY": 262,
+          "minY": 255,
           "maxY": 363
         },
-        "solid": 9488
+        "solid": 9817
       },
       {
         "clip": "Die",
@@ -2157,11 +2157,11 @@
         "yaw": 4.71238898038469,
         "bounds": {
           "minX": 134,
-          "maxX": 295,
-          "minY": 262,
+          "maxX": 296,
+          "minY": 255,
           "maxY": 363
         },
-        "solid": 9492
+        "solid": 9849
       },
       {
         "clip": "Die",
@@ -2169,11 +2169,11 @@
         "yaw": 4.71238898038469,
         "bounds": {
           "minX": 134,
-          "maxX": 296,
-          "minY": 262,
+          "maxX": 295,
+          "minY": 256,
           "maxY": 363
         },
-        "solid": 9498
+        "solid": 9762
       }
     ],
     "count": 180,
@@ -2267,7 +2267,7 @@
     ],
     "states": [
       {
-        "at": 1797345145151,
+        "at": 1797346594961,
         "id": "tb-float",
         "x": 745,
         "y": -78,
@@ -2281,7 +2281,7 @@
         "clip": "Walk"
       },
       {
-        "at": 1797345145257,
+        "at": 1797346595075,
         "id": "tb-float",
         "x": 745,
         "y": -78,
@@ -2295,7 +2295,7 @@
         "clip": "Walk"
       },
       {
-        "at": 1797345145365,
+        "at": 1797346595178,
         "id": "tb-float",
         "x": 745,
         "y": -78,
@@ -2309,7 +2309,7 @@
         "clip": "Walk"
       },
       {
-        "at": 1797345145474,
+        "at": 1797346595287,
         "id": "tb-float",
         "x": 745,
         "y": -78,
@@ -2323,7 +2323,7 @@
         "clip": "Walk"
       },
       {
-        "at": 1797345145587,
+        "at": 1797346595400,
         "id": "tb-float",
         "x": 745,
         "y": -78,
@@ -2337,7 +2337,7 @@
         "clip": "Walk"
       },
       {
-        "at": 1797345145694,
+        "at": 1797346595506,
         "id": "tb-float",
         "x": 745,
         "y": -78,
@@ -2351,7 +2351,7 @@
         "clip": "Walk"
       },
       {
-        "at": 1797345145803,
+        "at": 1797346595615,
         "id": "tb-float",
         "x": 745,
         "y": -78,
@@ -2365,7 +2365,7 @@
         "clip": "Walk"
       },
       {
-        "at": 1797345145912,
+        "at": 1797346595724,
         "id": "tb-float",
         "x": 745,
         "y": -78,
@@ -2379,23 +2379,9 @@
         "clip": "Walk"
       },
       {
-        "at": 1797345146023,
+        "at": 1797346595835,
         "id": "tb-float",
-        "x": 745,
-        "y": -78,
-        "state": "idle",
-        "lunge": 0,
-        "magic": false,
-        "npc": "tower_boss_15",
-        "sheet": "",
-        "anim": "idle",
-        "npc3d": true,
-        "clip": "Walk"
-      },
-      {
-        "at": 1797345146126,
-        "id": "tb-float",
-        "x": 737,
+        "x": 743,
         "y": -78,
         "state": "idle",
         "lunge": 0,
@@ -2407,7 +2393,21 @@
         "clip": "Walk"
       },
       {
-        "at": 1797345146237,
+        "at": 1797346595942,
+        "id": "tb-float",
+        "x": 732,
+        "y": -78,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "walk",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1797346596051,
         "id": "tb-float",
         "x": 717,
         "y": -78,
@@ -2421,9 +2421,9 @@
         "clip": "Walk"
       },
       {
-        "at": 1797345146345,
+        "at": 1797346596157,
         "id": "tb-float",
-        "x": 693,
+        "x": 696,
         "y": -78,
         "state": "idle",
         "lunge": 0,
@@ -2435,7 +2435,7 @@
         "clip": "Walk"
       },
       {
-        "at": 1797345146453,
+        "at": 1797346596267,
         "id": "tb-float",
         "x": 671,
         "y": -78,
@@ -2449,9 +2449,9 @@
         "clip": "Walk"
       },
       {
-        "at": 1797345146565,
+        "at": 1797346596374,
         "id": "tb-float",
-        "x": 646,
+        "x": 650,
         "y": -78,
         "state": "idle",
         "lunge": 0,
@@ -2463,9 +2463,9 @@
         "clip": "Walk"
       },
       {
-        "at": 1797345146676,
+        "at": 1797346596484,
         "id": "tb-float",
-        "x": 626,
+        "x": 627,
         "y": -78,
         "state": "idle",
         "lunge": 0,
@@ -2477,9 +2477,9 @@
         "clip": "Walk"
       },
       {
-        "at": 1797345146781,
+        "at": 1797346596596,
         "id": "tb-float",
-        "x": 602,
+        "x": 600,
         "y": -78,
         "state": "idle",
         "lunge": 0,
@@ -2491,7 +2491,7 @@
         "clip": "Walk"
       },
       {
-        "at": 1797345146892,
+        "at": 1797346596700,
         "id": "tb-float",
         "x": 580,
         "y": -78,
@@ -2505,9 +2505,9 @@
         "clip": "Walk"
       },
       {
-        "at": 1797345147002,
+        "at": 1797346596810,
         "id": "tb-float",
-        "x": 555,
+        "x": 556,
         "y": -78,
         "state": "idle",
         "lunge": 0,
@@ -2519,7 +2519,7 @@
         "clip": "Walk"
       },
       {
-        "at": 1797345147108,
+        "at": 1797346596918,
         "id": "tb-float",
         "x": 534,
         "y": -78,
@@ -2533,21 +2533,7 @@
         "clip": "Walk"
       },
       {
-        "at": 1797345147219,
-        "id": "tb-float",
-        "x": 522,
-        "y": -78,
-        "state": "idle",
-        "lunge": 0,
-        "magic": false,
-        "npc": "tower_boss_15",
-        "sheet": "",
-        "anim": "walk",
-        "npc3d": true,
-        "clip": "Walk"
-      },
-      {
-        "at": 1797345147327,
+        "at": 1797346597034,
         "id": "tb-float",
         "x": 514,
         "y": -78,
@@ -2561,7 +2547,7 @@
         "clip": "Walk"
       },
       {
-        "at": 1797345147439,
+        "at": 1797346597137,
         "id": "tb-float",
         "x": 514,
         "y": -78,
@@ -2575,7 +2561,7 @@
         "clip": "Walk"
       },
       {
-        "at": 1797345147555,
+        "at": 1797346597251,
         "id": "tb-float",
         "x": 514,
         "y": -78,
@@ -2589,7 +2575,7 @@
         "clip": "Attack1"
       },
       {
-        "at": 1797345147670,
+        "at": 1797346597357,
         "id": "tb-float",
         "x": 514,
         "y": -78,
@@ -2603,7 +2589,7 @@
         "clip": "Attack1"
       },
       {
-        "at": 1797345147780,
+        "at": 1797346597464,
         "id": "tb-float",
         "x": 514,
         "y": -78,
@@ -2617,7 +2603,7 @@
         "clip": "Attack1"
       },
       {
-        "at": 1797345147891,
+        "at": 1797346597574,
         "id": "tb-float",
         "x": 514,
         "y": -78,
@@ -2631,7 +2617,7 @@
         "clip": "Attack1"
       },
       {
-        "at": 1797345147995,
+        "at": 1797346597684,
         "id": "tb-float",
         "x": 514,
         "y": -78,
@@ -2645,7 +2631,7 @@
         "clip": "Attack1"
       },
       {
-        "at": 1797345148106,
+        "at": 1797346597791,
         "id": "tb-float",
         "x": 514,
         "y": -78,
@@ -2659,7 +2645,7 @@
         "clip": "Attack1"
       },
       {
-        "at": 1797345148212,
+        "at": 1797346597899,
         "id": "tb-float",
         "x": 514,
         "y": -78,
@@ -2673,7 +2659,7 @@
         "clip": "Attack1"
       },
       {
-        "at": 1797345148322,
+        "at": 1797346598012,
         "id": "tb-float",
         "x": 514,
         "y": -78,
@@ -2687,77 +2673,7 @@
         "clip": "Attack1"
       },
       {
-        "at": 1797345148433,
-        "id": "tb-float",
-        "x": 514,
-        "y": -78,
-        "state": "idle",
-        "lunge": 0,
-        "magic": false,
-        "npc": "tower_boss_15",
-        "sheet": "",
-        "anim": "cast",
-        "npc3d": true,
-        "clip": "Attack1"
-      },
-      {
-        "at": 1797345148540,
-        "id": "tb-float",
-        "x": 514,
-        "y": -78,
-        "state": "idle",
-        "lunge": 0,
-        "magic": false,
-        "npc": "tower_boss_15",
-        "sheet": "",
-        "anim": "cast",
-        "npc3d": true,
-        "clip": "Attack1"
-      },
-      {
-        "at": 1797345148648,
-        "id": "tb-float",
-        "x": 514,
-        "y": -78,
-        "state": "idle",
-        "lunge": 0,
-        "magic": false,
-        "npc": "tower_boss_15",
-        "sheet": "",
-        "anim": "cast",
-        "npc3d": true,
-        "clip": "Attack1"
-      },
-      {
-        "at": 1797345148758,
-        "id": "tb-float",
-        "x": 514,
-        "y": -78,
-        "state": "idle",
-        "lunge": 0,
-        "magic": false,
-        "npc": "tower_boss_15",
-        "sheet": "",
-        "anim": "cast",
-        "npc3d": true,
-        "clip": "Attack1"
-      },
-      {
-        "at": 1797345148874,
-        "id": "tb-float",
-        "x": 514,
-        "y": -78,
-        "state": "idle",
-        "lunge": 0,
-        "magic": false,
-        "npc": "tower_boss_15",
-        "sheet": "",
-        "anim": "cast",
-        "npc3d": true,
-        "clip": "Attack1"
-      },
-      {
-        "at": 1797345148975,
+        "at": 1797346598115,
         "id": "tb-float",
         "x": 514,
         "y": -78,
@@ -2771,7 +2687,7 @@
         "clip": "Walk"
       },
       {
-        "at": 1797345149079,
+        "at": 1797346598224,
         "id": "tb-float",
         "x": 514,
         "y": -78,
@@ -2785,7 +2701,7 @@
         "clip": "Attack2"
       },
       {
-        "at": 1797345149199,
+        "at": 1797346598331,
         "id": "tb-float",
         "x": 514,
         "y": -78,
@@ -2799,7 +2715,7 @@
         "clip": "Attack2"
       },
       {
-        "at": 1797345149303,
+        "at": 1797346598440,
         "id": "tb-float",
         "x": 514,
         "y": -78,
@@ -2813,7 +2729,7 @@
         "clip": "Attack2"
       },
       {
-        "at": 1797345149413,
+        "at": 1797346598551,
         "id": "tb-float",
         "x": 514,
         "y": -78,
@@ -2827,7 +2743,7 @@
         "clip": "Attack2"
       },
       {
-        "at": 1797345149521,
+        "at": 1797346598658,
         "id": "tb-float",
         "x": 514,
         "y": -78,
@@ -2841,7 +2757,7 @@
         "clip": "Attack2"
       },
       {
-        "at": 1797345149628,
+        "at": 1797346598769,
         "id": "tb-float",
         "x": 514,
         "y": -78,
@@ -2855,52 +2771,108 @@
         "clip": "Attack2"
       },
       {
-        "at": 1797345149738,
+        "at": 1797346598876,
         "id": "tb-float",
-        "x": 508,
-        "y": -76,
+        "x": 514,
+        "y": -78,
         "state": "idle",
         "lunge": 0,
         "magic": false,
         "npc": "tower_boss_15",
         "sheet": "",
-        "anim": "walk",
+        "anim": "cast",
         "npc3d": true,
-        "clip": "Walk"
+        "clip": "Attack2"
       },
       {
-        "at": 1797345149845,
+        "at": 1797346598983,
         "id": "tb-float",
-        "x": 491,
-        "y": -71,
+        "x": 514,
+        "y": -78,
         "state": "idle",
         "lunge": 0,
         "magic": false,
         "npc": "tower_boss_15",
         "sheet": "",
-        "anim": "walk",
+        "anim": "cast",
         "npc3d": true,
-        "clip": "Walk"
+        "clip": "Attack2"
       },
       {
-        "at": 1797345149954,
+        "at": 1797346599113,
         "id": "tb-float",
-        "x": 481,
-        "y": -68,
+        "x": 514,
+        "y": -78,
         "state": "idle",
         "lunge": 0,
         "magic": false,
         "npc": "tower_boss_15",
         "sheet": "",
-        "anim": "idle",
+        "anim": "cast",
         "npc3d": true,
-        "clip": "Walk"
+        "clip": "Attack2"
       },
       {
-        "at": 1797345150060,
+        "at": 1797346599218,
         "id": "tb-float",
-        "x": 481,
-        "y": -68,
+        "x": 514,
+        "y": -78,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack2"
+      },
+      {
+        "at": 1797346599327,
+        "id": "tb-float",
+        "x": 514,
+        "y": -78,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack2"
+      },
+      {
+        "at": 1797346599437,
+        "id": "tb-float",
+        "x": 514,
+        "y": -78,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack2"
+      },
+      {
+        "at": 1797346599546,
+        "id": "tb-float",
+        "x": 514,
+        "y": -78,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack2"
+      },
+      {
+        "at": 1797346599656,
+        "id": "tb-float",
+        "x": 514,
+        "y": -78,
         "state": "idle",
         "lunge": 0,
         "magic": false,
@@ -2911,10 +2883,10 @@
         "clip": "Attack3"
       },
       {
-        "at": 1797345152414,
+        "at": 1797346601383,
         "id": "tb-float",
         "x": 447,
-        "y": -73,
+        "y": -78,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -2925,10 +2897,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797345152526,
+        "at": 1797346601490,
         "id": "tb-float",
         "x": 447,
-        "y": -73,
+        "y": -78,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -2939,10 +2911,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797345152629,
+        "at": 1797346601602,
         "id": "tb-float",
         "x": 447,
-        "y": -73,
+        "y": -78,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -2953,10 +2925,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797345152740,
+        "at": 1797346601712,
         "id": "tb-float",
         "x": 447,
-        "y": -73,
+        "y": -78,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -2967,10 +2939,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797345152846,
+        "at": 1797346601821,
         "id": "tb-float",
         "x": 447,
-        "y": -73,
+        "y": -78,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -2981,10 +2953,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797345152959,
+        "at": 1797346601926,
         "id": "tb-float",
         "x": 447,
-        "y": -73,
+        "y": -78,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -2995,10 +2967,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797345153064,
+        "at": 1797346602039,
         "id": "tb-float",
         "x": 447,
-        "y": -73,
+        "y": -78,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -3009,10 +2981,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797345153175,
+        "at": 1797346602147,
         "id": "tb-float",
         "x": 447,
-        "y": -73,
+        "y": -78,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -3023,10 +2995,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797345153280,
+        "at": 1797346602251,
         "id": "tb-float",
         "x": 447,
-        "y": -73,
+        "y": -78,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -3037,10 +3009,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797345153390,
+        "at": 1797346602359,
         "id": "tb-float",
         "x": 447,
-        "y": -73,
+        "y": -78,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -3051,10 +3023,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797345153500,
+        "at": 1797346602468,
         "id": "tb-float",
         "x": 447,
-        "y": -73,
+        "y": -78,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -3065,10 +3037,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797345153792,
+        "at": 1797346602782,
         "id": "tb-float",
         "x": 447,
-        "y": -73,
+        "y": -78,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -3079,10 +3051,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797345153903,
+        "at": 1797346602887,
         "id": "tb-float",
         "x": 447,
-        "y": -73,
+        "y": -78,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -3093,10 +3065,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797345154010,
+        "at": 1797346602997,
         "id": "tb-float",
         "x": 447,
-        "y": -73,
+        "y": -78,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -3107,10 +3079,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797345154121,
+        "at": 1797346603106,
         "id": "tb-float",
         "x": 447,
-        "y": -73,
+        "y": -78,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -3121,10 +3093,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797345154228,
+        "at": 1797346603212,
         "id": "tb-float",
         "x": 447,
-        "y": -73,
+        "y": -78,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -3135,10 +3107,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797345154341,
+        "at": 1797346603322,
         "id": "tb-float",
         "x": 447,
-        "y": -73,
+        "y": -78,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -3149,10 +3121,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797345154445,
+        "at": 1797346603433,
         "id": "tb-float",
         "x": 447,
-        "y": -73,
+        "y": -78,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -3163,10 +3135,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797345154557,
+        "at": 1797346603547,
         "id": "tb-float",
         "x": 447,
-        "y": -73,
+        "y": -78,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -3177,10 +3149,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797345154663,
+        "at": 1797346603663,
         "id": "tb-float",
         "x": 447,
-        "y": -73,
+        "y": -78,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -3191,10 +3163,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797345154773,
+        "at": 1797346603772,
         "id": "tb-float",
         "x": 447,
-        "y": -73,
+        "y": -78,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -3205,10 +3177,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797345154885,
+        "at": 1797346603882,
         "id": "tb-float",
         "x": 447,
-        "y": -73,
+        "y": -78,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -3219,10 +3191,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797345154987,
+        "at": 1797346603992,
         "id": "tb-float",
         "x": 447,
-        "y": -73,
+        "y": -78,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -3233,10 +3205,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797345155097,
+        "at": 1797346604095,
         "id": "tb-float",
         "x": 447,
-        "y": -73,
+        "y": -78,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -3247,24 +3219,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797345155203,
+        "at": 1797346604206,
         "id": "tb-float",
         "x": 447,
-        "y": -73,
-        "state": "dying",
-        "lunge": 0,
-        "magic": false,
-        "npc": "tower_boss_15",
-        "sheet": "",
-        "anim": "die",
-        "npc3d": true,
-        "clip": "Die"
-      },
-      {
-        "at": 1797345155313,
-        "id": "tb-float",
-        "x": 447,
-        "y": -73,
+        "y": -78,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -3275,8 +3233,8 @@
         "clip": "Die"
       }
     ],
-    "deathLastAliveSeconds": 2.901,
-    "deathGoneSeconds": 3.011,
+    "deathLastAliveSeconds": 2.823,
+    "deathGoneSeconds": 2.931,
     "worker": {
       "started": true,
       "booted": true,
@@ -3288,10 +3246,10 @@
       "slowLoop": null,
       "hitRate": 0,
       "persistAgeSec": null,
-      "silentMs": 194,
-      "upTimeSec": 15,
-      "ticks": 82,
-      "events": 107,
+      "silentMs": 175,
+      "upTimeSec": 14,
+      "ticks": 71,
+      "events": 118,
       "errors": 0,
       "persists": 0,
       "catchupSec": 0,
@@ -3301,32 +3259,32 @@
         "battle"
       ],
       "lastView": {
-        "gold": 99998741808,
+        "gold": 99998740926,
         "scrap": 500,
         "essence": 118,
-        "dust": 0,
+        "dust": 1,
         "ancientEssence": 0,
         "soulOrigin": 0,
         "demonSeed": 0,
         "gems": 2,
         "books": 0,
         "level": 300,
-        "xp": 56262,
+        "xp": 56212,
         "xpMax": 27575023,
-        "hp": 6.427,
+        "hp": 17.281,
         "hpMax": 12485,
         "mp": 4095,
         "mpMax": 4095,
         "shield": 0,
         "stage": 1,
         "zone": "desert",
-        "gt": 14.399999999999965,
-        "simT": 14.399999999999965,
+        "gt": 12.199999999999973,
+        "simT": 12.199999999999973,
         "paused": false,
         "towerActive": true,
         "forgeBusy": false,
         "taskIdx": 0,
-        "taskProg": 1,
+        "taskProg": 0,
         "taskReady": false
       },
       "shimDiag": {
@@ -3335,9 +3293,9 @@
         },
         "ui": {
           "flog": 1,
-          "blog": 32,
-          "playCombatVfx": 38,
-          "floatText": 29,
+          "blog": 22,
+          "playCombatVfx": 65,
+          "floatText": 24,
           "clearTowerFloatLayers": 1,
           "showTowerResultModal": 1
         },

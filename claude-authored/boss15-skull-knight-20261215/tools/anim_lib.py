@@ -6,6 +6,7 @@ Rotations given to set_local / place are about armature axes:
   ry(+) moves +X downward, rz(+) turns +X toward +Y (the left side goes back).
 """
 import bpy, math, json
+import numpy as np
 from mathutils import Vector, Quaternion, Matrix, kdtree
 import rigdef as R
 
@@ -281,26 +282,68 @@ def _coat_mesh_pts():
         if n.startswith('Skirt'):
             tot = sum(x.weight for x in v.groups)
             out.setdefault(n, []).append((body.matrix_world @ v.co, [(names[x.group], x.weight / tot) for x in v.groups]))
-    return {n: pts[::max(1, len(pts) // 300)] for n, pts in out.items()}
+    return out
 
 
 COAT_PTS = _coat_mesh_pts()
 
 
-def _mesh_low(name, later=()):
-    """Lowest skinned point of the cloth this bone drives; bones in `later` (the chain's next segments, not yet
-    placed) are taken to follow this one."""
-    mats = {}
-    low = 9.0
-    for co, ws in [q for n in (name,) + tuple(later) for q in COAT_PTS.get(n, [])]:
-        p = Vector()
+def _np_pts(entries):
+    bones = sorted({b for _, ws in entries for b, _ in ws})
+    co = np.array([[*c, 1.0] for c, _ in entries])
+    W = np.zeros((len(entries), len(bones)))
+    for i, (_, ws) in enumerate(entries):
         for b, w in ws:
-            k = name if b in later else b
-            if k not in mats:
-                mats[k] = pbs[k].matrix @ REST[k].inverted()
-            p += w * (mats[k] @ co)
-        low = min(low, p.z)
-    return low
+            W[i, bones.index(b)] += w
+    return co, bones, W
+
+
+COAT_NP = {n: _np_pts(e) for n, e in COAT_PTS.items()}
+WL_MAX = 0.8                                 # see _skinned
+LEG_CAP_R = (0.095, 0.08, 0.095, 0.08)       # thigh / shin capsule radii (order of capture()['caps'])
+
+
+def _skinned(name, later=()):
+    """Skinned positions (N x 3) of the cloth this bone drives; bones in `later` (the chain's next segments, not
+    yet placed) are taken to follow this one."""
+    out = []
+    for n in (name,) + tuple(later):
+        if n not in COAT_NP:
+            continue
+        co, bones, W = COAT_NP[n]
+        P = np.zeros((len(co), 3))
+        wl = np.zeros(len(co))
+        for k, b in enumerate(bones):
+            m = pbs[name if b in later else b].matrix @ REST[name if b in later else b].inverted()
+            P += W[:, k:k + 1] * (co @ np.array(m).T)[:, :3]
+            if b in later:
+                wl += W[:, k]
+        # points mostly driven by the later segments are theirs to fix: leave them out here, or a straight
+        # continuation of the chain would lift this segment far more than the cloth needs
+        out.append(P[wl <= WL_MAX])
+    return np.vstack(out) if out else np.zeros((0, 3))
+
+
+def _mesh_low(name, later=()):
+    P = _skinned(name, later)
+    return float(P[:, 2].min()) if len(P) else 9.0
+
+
+def _leg_push(P, caps):
+    """Mean outward direction and depth of cloth points that sink into the leg capsules (None if clear)."""
+    push = np.zeros(3); depth = 0.0
+    for (ca, cb), r in zip(caps, LEG_CAP_R):
+        A = np.array(ca); d = np.array(cb) - A
+        t = np.clip(((P - A) @ d) / max(float(d @ d), 1e-9), 0, 1)
+        v = P - (A + t[:, None] * d)
+        dist = np.linalg.norm(v, axis=1)
+        pen = r - dist
+        m = pen > 0.006
+        if m.any():
+            push += (v[m] / np.maximum(dist[m], 1e-6)[:, None] * pen[m][:, None]).sum(0)
+            depth = max(depth, float(pen[m].max()))
+    n = np.linalg.norm(push)
+    return (Vector(push / n), depth) if depth > 0 and n > 1e-9 else (None, 0.0)
 
 
 def adiff(a, b):
@@ -332,11 +375,15 @@ def solve_coat(now, lagged, drag=0.0, flare=0.0, floor=0.025):
             # keep clear of the legs (rest clearance at this joint) and above the floor
             for _ in range(2):
                 for ca, cb in now['caps']:
+                    axis = (cb - ca).normalized() if (cb - ca).length > 1e-6 else Vector((0, 0, 1))
+                    if abs(axis.z) < 0.5:       # a leg lying down (kneeling shin): the mesh test below keeps the cloth off it
+                        continue
                     c = _seg_closest(Jn, ca, cb)
                     v = Jn - c
                     need = CLEAR[a][j + 1] * 0.95
                     if v.length < need:
-                        v.z *= 0.3
+                        if abs(axis.z) > 0.8:   # upright leg: push sideways only (no riding up)
+                            v.z *= 0.3
                         if v.length < 1e-6:
                             v = radial.copy()
                         Jn = c + v.normalized() * need
@@ -349,15 +396,23 @@ def solve_coat(now, lagged, drag=0.0, flare=0.0, floor=0.025):
                 Jn = J + (Jn - J).normalized() * SEG_LEN[a][j]
             name = R.chain_name(a, j)
             place(name, J, aim(name, Jn - J))
-            for _ in range(10):                     # the cloth surface, not only the joint, stays above the floor
-                low = _mesh_low(name, tuple(R.chain_name(a, k) for k in range(j + 1, 3)))
-                if low >= floor - 0.003:
+            later = tuple(R.chain_name(a, k) for k in range(j + 1, 3))
+            for _ in range(12):                     # the cloth surface itself stays above the floor and off the legs
+                P = _skinned(name, later)
+                if not len(P):
                     break
-                dz = (floor - low) * 1.2
-                h = Vector((Jn.x - J.x, Jn.y - J.y, 0))
-                if h.length < 0.3 * SEG_LEN[a][j]:      # hanging straight down: lifting alone would not turn it
-                    h = hq @ radial; h.z = 0
-                Jn = Jn + Vector((0, 0, dz)) + h.normalized() * dz
+                low = float(P[:, 2].min())
+                n_leg, depth = _leg_push(P, now['caps'])
+                if low >= floor - 0.003 and n_leg is None:
+                    break
+                if n_leg is not None:
+                    Jn = Jn + n_leg * depth * 1.4
+                if low < floor - 0.003:
+                    dz = (floor - low) * 1.2
+                    h = Vector((Jn.x - J.x, Jn.y - J.y, 0))
+                    if h.length < 0.3 * SEG_LEN[a][j]:      # hanging straight down: lifting alone would not turn it
+                        h = hq @ radial; h.z = 0
+                    Jn = Jn + Vector((0, 0, dz)) + h.normalized() * dz
                 Jn = J + (Jn - J).normalized() * SEG_LEN[a][j]
                 place(name, J, aim(name, Jn - J))
             J = Jn

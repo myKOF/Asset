@@ -4,15 +4,15 @@
   "files": [
     {
       "source": "SOURCE.md",
-      "sha256": "c55d84a321d737b152598dd93a8660a37acc310a376913c40f6669aabd40d992"
+      "sha256": "f1a2c0a89a8e7e256ca642b6c8bffe10b0b89c36315e54a3129f5c8e70b71fb7"
     },
     {
       "source": "exports/boss15.blend",
-      "sha256": "2ec5273ba29736f9423eb80b3e5d4d5642b6f6ac4fce12b798b4b55d2f662ecb"
+      "sha256": "d3eb71ed3f83adf34a044ba4bf1267f582989fb516c8356490ba886d8fdf2c3e"
     },
     {
       "source": "exports/boss15.glb",
-      "sha256": "62ffb95f562caed384b1ac352e5e5e9c4a9fc5103810add3577638708a562683",
+      "sha256": "a0f11720e579a093558f8c06a59a6d617a8f1573e795aab5d9a953a4eba0b63d",
       "project": "images/models/npc3d/boss15.glb"
     },
     {
@@ -21,7 +21,7 @@
     },
     {
       "source": "exports/boss15_skull_knight.png",
-      "sha256": "42c50defd92734206ae5f684ca8035211cc0bfab465d1265f572c146ce165d7d",
+      "sha256": "bb82bf5941e1aa96f7be44ebc17237c0e72cb09c3f052665804b87bc3fef9e7e",
       "project": "images/sprites/boss/boss15_skull_knight.png"
     },
     {
@@ -54,43 +54,43 @@
     },
     {
       "source": "qa/attack1.gif",
-      "sha256": "c2401a29a2bffe138abe586ad8a066bc95b61ad7d6094222889587cedeafc934"
+      "sha256": "a88225a884fff1d6dcc37a03a301949ed85c5d1b680bd59549aa0b37eca65aba"
     },
     {
       "source": "qa/attack1_sheet_q34.png",
-      "sha256": "a76530c3c39465a73e1d1cd0044da3a670fbfa440a2df1ab9c25388879d05286"
+      "sha256": "5f67ed4fe8425a603dd39d6a79b59d0f1d4b079de37437a90de178f598286fa0"
     },
     {
       "source": "qa/attack1_sheet_side.png",
-      "sha256": "58b9dc42c62f11716d61b3117100e4d5d1d353393137c1143b16c00040e8022a"
+      "sha256": "a17b30ab14b254609d3eb36d009abdd1453a3757adfb0c11133657788984f05a"
     },
     {
       "source": "qa/attack2.gif",
-      "sha256": "553a17278878780d863b9c35c0ceb649b7a92b468ca9937e3db3d8ff48d515d7"
+      "sha256": "39b25c206c3c4b1a24efde84b3bde44c45b6d2b6ecf39bd393f51444d63a8d03"
     },
     {
       "source": "qa/attack2_sheet_q34.png",
-      "sha256": "f674161e2c1bbd18a6b367104a9472356d153196cc61d541b35a5cf117f0785f"
+      "sha256": "f1a2506a96d66256f820b10d2225f40a932864168d10f07c338ddce0ab655566"
     },
     {
       "source": "qa/attack2_sheet_side.png",
-      "sha256": "6ee62653f989b593090727067684e844de76d3bf4968a5511b7e563b5ab232fd"
+      "sha256": "0119151599b73f8bed267dc5882d2679c7b120f4bb07e95e5f5f67d859ce7640"
     },
     {
       "source": "qa/attack3.gif",
-      "sha256": "0b7147d37f89c28f7fd078d9cdc0e005893ee8168cc63c7dd6b2a239fd9547cf"
+      "sha256": "4863d3320e819242d134f1cfd40adbdd7c8987ad218957cb324b610030e81c6c"
     },
     {
       "source": "qa/attack3_sheet_q34.png",
-      "sha256": "2320b59665751ec69b61bf5374ae68ee9624ad0dabefce065f3289f43566ca58"
+      "sha256": "93214669d7aa1f6b35046dc2b3e2de5553412e3f649a740a4c4a12896f7a3176"
     },
     {
       "source": "qa/attack3_sheet_side.png",
-      "sha256": "ec6c1ec53e90ddecac761841486c53e9b19a25a7c1c33cc81ec8f3ff91bc0897"
+      "sha256": "bd5b38d9cb1c421abe86aa54c24ef3c0a04b78776cf8a90669419a88b52a3e7a"
     },
     {
       "source": "qa/die.gif",
-      "sha256": "d47994700b9a147f865630c062fb37ad4bcd2dda542b2798ca2240a1ede5c6c3"
+      "sha256": "74d9f25d9c432901ecc58ffd26e4facd1e40874f62855e6e4310d3589c504872"
     },
     {
       "source": "qa/die_big.png",
@@ -98,11 +98,11 @@
     },
     {
       "source": "qa/die_sheet_q34.png",
-      "sha256": "3663e13137a01ea8d27330d9b6e77c4e14a22e578315fe38621211f8b0e8f785"
+      "sha256": "6a385fe90ecf3e51be63469941cd05a9162a83e6cd244fe8d3ed36b5892ddf5d"
     },
     {
       "source": "qa/die_sheet_side.png",
-      "sha256": "91f5ffdf1041b9d5801e8634a8f957091d0953afc1c0283b1d064d50225b759c"
+      "sha256": "d33892b4089c14ccbad7ab361ea70deaf682a38e92cf21490e566846b01f83fb"
     },
     {
       "source": "qa/inspect/a1_Attack1-17_dom_back.png",
@@ -358,27 +358,27 @@
     },
     {
       "source": "qa/runtime/runtime-contact.png",
-      "sha256": "7d6e2b0f7e3b02b6dc58d7778788ea896a7f542de51e2ce5f8da1a583b9ee32c"
+      "sha256": "30313d7eea1160465ffdf2ac7537385c85e0f777c8f464c5a751f312c57ac34a"
     },
     {
       "source": "qa/runtime/runtime.json",
-      "sha256": "d5fe290712faba2e6624b834c1483cdbc14723ea7e0401e19ff26b73b5792404"
+      "sha256": "861a4b7d38b84ac6be9785b10f8500d9624bb9523a527f157ad9aa9762cc5cb6"
     },
     {
       "source": "qa/runtime/tower-boss15-dying.png",
-      "sha256": "e6e7e77dcf0f06caf1458db90038837aca47e21479fefeee6b8d8c55c8437bd7"
+      "sha256": "1a9b3b88bd58f09dd1839baebcb5971d5bf1c6979366b28d403de8e8779d8fb2"
     },
     {
       "source": "qa/runtime/tower-boss15.png",
-      "sha256": "d7c8f3d31013722f987bb4a6841198ace83552d3ec1b3294035d643aef3a5d23"
+      "sha256": "2e907d21733a4884c3210eab0b64f559be60a5dadb69df52bf596a8e7ac1b7ce"
     },
     {
       "source": "qa/runtime/tower-portraits.png",
-      "sha256": "48a40391f602026499e3c583fb0622782f54f7191de8cacc909efd096b183094"
+      "sha256": "620893f9ab5d99191e83bb490a1eced38931e051d77a9fe88f9bb58bb7c1e8b5"
     },
     {
       "source": "qa/walk.gif",
-      "sha256": "9643110e4cd5bfb44cfe72cb48c1eebb87eb202a740e3fed3ca9e8bc40c742c6"
+      "sha256": "dbd37143ea5a7dc39ee38cbcc27e8988af4a83df7bdee7080dfe408483d91aca"
     },
     {
       "source": "qa/walk_big.png",
@@ -386,11 +386,11 @@
     },
     {
       "source": "qa/walk_sheet_q34.png",
-      "sha256": "2fcb70ddd152bc0f2b4b9caaeae1b39c1dcc446605470ecc50352d361ef98c90"
+      "sha256": "a00204a4b88f01565b2cf6ae2fdff4a9c2b99cef5167d9207fd472155b7cb297"
     },
     {
       "source": "qa/walk_sheet_side.png",
-      "sha256": "8414cc5038774a26e98cef0d1e4e58031cb68591c5213285e673b2fec2210255"
+      "sha256": "99cc8d192c689b073acfad808239d1b5e565123f6b68cfba479e9ea23fdcc1a4"
     },
     {
       "source": "sources/BOSS15.glb",
@@ -398,11 +398,11 @@
     },
     {
       "source": "tools/anim_lib.py",
-      "sha256": "6a499a20364cd5f2cb2bc97b857bb174f2589ae8268a2702912773951cf61844"
+      "sha256": "8df8494126783ef779c961628bae3caaa5bea6cf5b246a45ffc7f69b1d2c92d7"
     },
     {
       "source": "tools/build_anim.py",
-      "sha256": "a9b5c7ad878a11178c3216e79e29dc8baa02d29398370bc9d0a7a7f6286f509b"
+      "sha256": "9279fea761858f53dba55bb4a657db5d451b06c255ae7c14d1a9705fcf9bfc0f"
     },
     {
       "source": "tools/build_rig.py",

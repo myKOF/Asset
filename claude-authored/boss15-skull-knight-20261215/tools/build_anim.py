@@ -103,8 +103,10 @@ def run_channels(p):
         'Spine': rz(3 * cyc(p, 0.03)) @ rx(2),
         'Spine1': rz(3.5 * cyc(p, 0.05)) @ rx(2 + 1.0 * cyc(p, 0.3, 2)),
         'Spine2': rz(3.5 * cyc(p, 0.07)) @ rx(1),
-        'Neck': rz(-2 * cyc(p, 0.08)) @ rx(-4),
-        'Head': rz(-2 * cyc(p, 0.1)) @ rx(-5 - 1.5 * cyc(p, 0.35, 2)),
+        # the source model's head is turned 21 deg to its own left (mirror-symmetry fit of the helmet): turn it
+        # back so the knight looks straight ahead (split over neck and head), and lift it against the run's lean
+        'Neck': rz(-6 - 2 * cyc(p, 0.08)) @ rx(-5),
+        'Head': rz(-15 - 2 * cyc(p, 0.1)) @ rx(-8 - 1.5 * cyc(p, 0.35, 2)),
         'RightShoulder': rz(3 * cyc(p, 0.1)),
         # shield held up at the front-left, swinging a little against the right leg
         'LeftShoulder': rz(-3 * cyc(p, 0.1)),
@@ -270,61 +272,66 @@ def lever(alpha, reach, ax=(1, 0, 0), out=0.15, dev=0.0):
     return sword_frame(d, -ax, SH_R + Vector((-out, 0, 0)) + arm * reach)
 
 
+def lifted(side, x, y, lift, pitch=0.0, yaw=0.0):
+    return (x, y, A.FZ + lift, pitch, pitch * 0.5, yaw)
+
+
 # ---- Attack1: overhead cleave. Plant both feet, raise the sword back over the right shoulder while the trunk
 # turns right, then bring blade and arm down together in front as the hips drop into a lunge.
 AX1 = (1.0, 0.0, -0.18)            # swing plane leaning a little: the cut travels slightly to the left
 ATTACK1 = dict(frames=36, hit=16, keys=dict(
-    hyaw=keys((0, 0), (11, -12), (17, 10), (22, 9), (36, 0)),
-    tw=keys((0, 0), (11, -24), (17, 20), (22, 18), (36, 0)),
-    bend=keys((0, 0), (11, -6), (17, 24), (22, 22), (36, 0)),
-    hz=keys((0, 0), (11, 0.03), (17, -0.10), (22, -0.09), (36, 0)),
-    hy=keys((0, 0), (11, 0.04), (17, -0.12), (22, -0.11), (36, 0)),
-    rsh=keys((0, 0), (11, 12), (17, -4), (36, 0)),
-    la_p=keys((0, 0), (11, -12), (17, 18), (22, 16), (36, 0)),
-    la_a=keys((0, 0), (11, 0), (17, -28), (22, -25), (36, 0)),
-    lf_p=keys((0, 0), (11, -15), (17, 10), (36, 0)),
-    drag=keys((0, 0), (11, -6), (17, 6), (22, 4), (36, 0)),
-    L=[(6, planted('Left', 0.12, -0.38)), (30, planted('Left', 0.12, -0.38))],
-    R=[(6, planted('Right', -0.24, 0.16)), (13, planted('Right', -0.24, 0.16)), (17, on_ball('Right', -0.24, 0.16, 24)),
-       (22, on_ball('Right', -0.24, 0.16, 22)), (30, planted('Right', -0.24, 0.16))],
-), sword=[(6, lever(62, 0.46, AX1)), (11, lever(18, 0.48, AX1)), (12.5, lever(40, 0.50, AX1)),
-          (13.5, lever(75, 0.52, AX1)), (14.5, lever(115, 0.54, AX1)), (15.5, lever(152, 0.55, AX1)),
-          (16.3, lever(170, 0.55, AX1)), (17, lever(182, 0.55, AX1)), (22, lever(179, 0.55, AX1)),
-          (29, lever(120, 0.50, AX1))],
+    hyaw=keys((0, 0), (11, -18), (16, 12), (19, 14), (24, 11), (36, 0)),
+    tw=keys((0, 0), (11, -32), (16, 24), (19, 28), (24, 22), (36, 0)),
+    bend=keys((0, 0), (11, -10), (16, 30), (19, 36), (24, 31), (36, 0)),
+    hz=keys((0, 0), (11, 0.04), (16, -0.14), (19, -0.18), (24, -0.15), (36, 0)),
+    hy=keys((0, 0), (11, 0.05), (16, -0.16), (19, -0.20), (24, -0.17), (36, 0)),
+    rsh=keys((0, 0), (11, 16), (16, -6), (36, 0)),
+    la_p=keys((0, 0), (11, -16), (16, 20), (19, 22), (24, 18), (36, 0)),
+    la_a=keys((0, 0), (11, 0), (16, -30), (19, -32), (24, -28), (36, 0)),
+    lf_p=keys((0, 0), (11, -18), (16, 12), (36, 0)),
+    drag=keys((0, 0), (11, -8), (16, 8), (20, 6), (36, 0)),
+    L=[(7, planted('Left', 0.12, -0.36)), (11, planted('Left', 0.12, -0.36)), (13, lifted('Left', 0.12, -0.44, 0.06)),
+       (15, planted('Left', 0.13, -0.52)), (28, planted('Left', 0.13, -0.52)), (32, lifted('Left', 0.12, -0.44, 0.05))],
+    R=[(6, planted('Right', -0.24, 0.16)), (13, planted('Right', -0.24, 0.16)), (17, on_ball('Right', -0.24, 0.16, 28)),
+       (24, on_ball('Right', -0.24, 0.16, 24)), (31, planted('Right', -0.24, 0.16))],
+), sword=[(5, lever(55, 0.47, AX1)), (8, lever(28, 0.48, AX1)), (11, lever(4, 0.48, AX1)), (12.5, lever(30, 0.50, AX1)),
+          (13.5, lever(70, 0.52, AX1)), (14.5, lever(115, 0.54, AX1)), (15.5, lever(158, 0.55, AX1)),
+          (16.3, lever(184, 0.55, AX1)), (17, lever(197, 0.55, AX1)), (19, lever(205, 0.55, AX1)),
+          (23, lever(201, 0.55, AX1)), (29, lever(140, 0.51, AX1))],
    pole=[(11, Vector((-0.8, 0.2, -0.3))), (15, Vector((-0.6, 0.3, -0.6))), (17, Vector((-0.5, 0.5, -0.6))),
-         (22, Vector((-0.5, 0.5, -0.6)))])
+         (23, Vector((-0.5, 0.5, -0.6)))])
 
 # ---- Attack2: horizontal sweep. Turn right and draw the sword back along the right side, step the left foot out
 # toward the left-front, then unwind hips and trunk to carry the blade across the front from right to left at
 # waist height. The swing plane dips forward so the blade cuts low.
 AX2 = (0.0, -0.30, 1.0)
 ATTACK2 = dict(frames=38, hit=15, keys=dict(
-    hyaw=keys((0, 0), (9, -22), (12, -18), (16, 22), (22, 24), (38, 0)),
-    tw=keys((0, 0), (9, -30), (12, -26), (16, 30), (22, 33), (38, 0)),
-    bend=keys((0, 0), (9, 6), (16, 12), (22, 12), (38, 0)),
-    lat=keys((0, 0), (9, -4), (16, 6), (38, 0)),
-    hz=keys((0, 0), (9, -0.02), (12, -0.04), (16, -0.08), (22, -0.08), (38, 0)),
-    hx=keys((0, 0), (9, -0.03), (16, 0.05), (22, 0.05), (38, 0)),
-    hy=keys((0, 0), (9, 0.03), (16, -0.08), (22, -0.08), (38, 0)),
-    rshf=keys((0, 0), (9, -6), (16, 10), (22, 10), (38, 0)),
-    la_p=keys((0, 0), (9, -14), (16, 16), (22, 14), (38, 0)),
-    la_a=keys((0, 0), (9, -6), (16, -30), (22, -28), (38, 0)),
-    lf_p=keys((0, 0), (9, -12), (16, 6), (38, 0)),
-    drag=keys((0, 0), (9, -4), (16, 6), (22, 5), (38, 0)),
-    flare=keys((0, 0), (14, 0), (17, 6), (24, 3), (38, 0)),
+    hyaw=keys((0, 0), (9, -28), (12, -22), (16, 26), (20, 29), (24, 27), (38, 0)),
+    tw=keys((0, 0), (9, -38), (12, -32), (16, 34), (20, 39), (24, 36), (38, 0)),
+    bend=keys((0, 0), (9, 8), (16, 16), (22, 16), (38, 0)),
+    lat=keys((0, 0), (9, -6), (16, 8), (38, 0)),
+    hz=keys((0, 0), (9, -0.04), (12, -0.07), (16, -0.12), (22, -0.12), (38, 0)),
+    hx=keys((0, 0), (9, -0.04), (16, 0.07), (22, 0.07), (38, 0)),
+    hy=keys((0, 0), (9, 0.04), (16, -0.11), (22, -0.11), (38, 0)),
+    rshf=keys((0, 0), (9, -8), (16, 12), (22, 12), (38, 0)),
+    la_p=keys((0, 0), (9, -16), (16, 18), (22, 16), (38, 0)),
+    la_a=keys((0, 0), (9, -8), (16, -34), (22, -30), (38, 0)),
+    lf_p=keys((0, 0), (9, -14), (16, 8), (38, 0)),
+    drag=keys((0, 0), (9, -5), (16, 8), (22, 6), (38, 0)),
+    flare=keys((0, 0), (14, 0), (17, 8), (24, 4), (38, 0)),
     L=[(5, planted('Left', 0.12, -0.36)), (9, planted('Left', 0.12, -0.36)),
-       (11, (0.16, -0.43, A.FZ + 0.08, -4.0, -4.0, 10.0)), (13, planted('Left', 0.20, -0.50, 14)),
-       (30, planted('Left', 0.20, -0.50, 14))],
+       (11, (0.18, -0.45, A.FZ + 0.09, -4.0, -4.0, 12.0)), (13, planted('Left', 0.24, -0.54, 18)),
+       (30, planted('Left', 0.24, -0.54, 18)), (33, (0.18, -0.45, A.FZ + 0.05, 0.0, 0.0, 8.0))],
     R=[(5, planted('Right', -0.24, 0.12)), (12, planted('Right', -0.24, 0.12)),
-       (16, on_ball('Right', -0.24, 0.12, 22, 20)), (24, on_ball('Right', -0.24, 0.12, 20, 20)),
+       (16, on_ball('Right', -0.24, 0.12, 26, 24)), (24, on_ball('Right', -0.24, 0.12, 22, 24)),
        (31, planted('Right', -0.24, 0.12))],
-), sword=[(5, lever(55, 0.50, AX2, out=0.08, dev=35)), (9, lever(15, 0.50, AX2, out=0.08, dev=35)),
-          (12, lever(32, 0.52, AX2, out=0.08, dev=35)), (13, lever(62, 0.55, AX2, out=0.08, dev=35)),
-          (14, lever(98, 0.57, AX2, out=0.08, dev=35)), (15, lever(128, 0.58, AX2, out=0.06, dev=35)),
-          (16, lever(148, 0.58, AX2, out=0.05, dev=35)), (22, lever(152, 0.57, AX2, out=0.05, dev=35)),
-          (30, lever(110, 0.52, (1, 0, 0), out=0.12))],
+), sword=[(5, lever(50, 0.50, AX2, out=0.08, dev=35)), (9, lever(4, 0.50, AX2, out=0.08, dev=35)),
+          (12, lever(24, 0.52, AX2, out=0.08, dev=35)), (13, lever(56, 0.55, AX2, out=0.08, dev=35)),
+          (14, lever(96, 0.57, AX2, out=0.08, dev=35)), (15, lever(132, 0.58, AX2, out=0.06, dev=35)),
+          (16, lever(156, 0.58, AX2, out=0.05, dev=35)), (18, lever(166, 0.58, AX2, out=0.05, dev=35)),
+          (23, lever(164, 0.57, AX2, out=0.05, dev=35)), (30, lever(112, 0.52, (1, 0, 0), out=0.12))],
    pole=[(9, Vector((-0.6, 0.6, -0.5))), (13, Vector((-0.5, 0.4, -0.75))), (16, Vector((0.0, 0.3, -1.0))),
-         (22, Vector((0.0, 0.3, -1.0)))])
+         (23, Vector((0.0, 0.3, -1.0)))])
 
 # ---- Attack3: leaping slam. Crouch, spring up and forward with the sword drawn back over the head, then land
 # in a deep lunge and drive the blade down so its point strikes the ground in front; step back to the idle.
@@ -332,34 +339,31 @@ ATTACK2 = dict(frames=38, hit=15, keys=dict(
 AX3 = (1.0, 0.0, 0.08)
 
 
-def lifted(side, x, y, lift, pitch=0.0, yaw=0.0):
-    return (x, y, A.FZ + lift, pitch, pitch * 0.5, yaw)
-
-
 ATTACK3 = dict(frames=46, hit=22, keys=dict(
-    hz=keys((0, 0), (8, -0.14), (13, 0.0), (17, 0.26), (20, 0.10), (22, -0.16), (24, -0.19), (31, -0.18), (39, -0.04), (46, 0)),
-    hy=keys((0, 0), (8, 0.03), (17, -0.16), (22, -0.30), (31, -0.30), (39, -0.06), (46, 0)),
-    hpitch=keys((0, 0), (8, 6), (17, -4), (22, 10), (31, 9), (46, 0)),
-    bend=keys((0, 0), (8, 10), (13, 2), (17, -12), (20, 8), (22, 34), (31, 31), (39, 6), (46, 0)),
-    tw=keys((0, 0), (8, -6), (17, -8), (22, 6), (31, 5), (46, 0)),
+    hz=keys((0, 0), (5, -0.10), (9, -0.24), (12, -0.10), (14, 0.06), (17, 0.24), (20, 0.06), (22, -0.30), (24, -0.35),
+            (31, -0.33), (38, -0.10), (46, 0)),
+    hy=keys((0, 0), (9, 0.04), (17, -0.16), (22, -0.34), (31, -0.34), (39, -0.08), (46, 0)),
+    hpitch=keys((0, 0), (9, 12), (14, 2), (17, -4), (22, 14), (31, 13), (46, 0)),
+    bend=keys((0, 0), (9, 16), (13, 4), (17, -12), (20, 10), (22, 42), (25, 44), (31, 40), (39, 8), (46, 0)),
+    tw=keys((0, 0), (9, -8), (17, -8), (22, 6), (31, 5), (46, 0)),
     rsh=keys((0, 0), (17, 14), (22, -6), (31, -5), (46, 0)),
-    la_p=keys((0, 0), (8, -6), (17, -6), (22, -22), (31, -20), (46, 0)),
-    la_a=keys((0, 0), (8, -4), (17, -24), (21, -10), (31, -10), (46, 0)),
+    la_p=keys((0, 0), (9, -10), (17, -6), (22, -24), (31, -22), (46, 0)),
+    la_a=keys((0, 0), (9, -6), (17, -24), (21, -12), (31, -12), (46, 0)),
     lf_p=keys((0, 0), (17, 10), (22, -10), (46, 0)),
-    drag=keys((0, 0), (8, -3), (17, -8), (21, 10), (24, 6), (31, 3), (46, 0)),
+    drag=keys((0, 0), (9, -4), (17, -8), (21, 10), (24, 6), (31, 3), (46, 0)),
     flare=keys((0, 0), (13, 0), (17, 4), (21, 12), (24, 6), (31, 3), (46, 0)),
     L=[(6, planted('Left', 0.13, -0.36)), (11, planted('Left', 0.13, -0.36)), (13, on_ball('Left', 0.13, -0.36, 30)),
-       (16, lifted('Left', 0.14, -0.46, 0.34, 20)), (19, lifted('Left', 0.14, -0.58, 0.16, 4)),
-       (21, planted('Left', 0.14, -0.64)), (33, planted('Left', 0.14, -0.64)),
-       (36, lifted('Left', 0.13, -0.52, 0.09)), (39, planted('Left', 0.12, -0.40))],
+       (16, lifted('Left', 0.14, -0.48, 0.34, 20)), (19, lifted('Left', 0.14, -0.62, 0.16, 4)),
+       (21, planted('Left', 0.15, -0.72)), (33, planted('Left', 0.15, -0.72)),
+       (36, lifted('Left', 0.13, -0.56, 0.09)), (39, planted('Left', 0.12, -0.40))],
     R=[(6, planted('Right', -0.24, 0.10)), (11, planted('Right', -0.24, 0.10)), (13, on_ball('Right', -0.24, 0.10, 36)),
-       (16, lifted('Right', -0.24, 0.02, 0.40, 30)), (19, lifted('Right', -0.24, -0.08, 0.18, 12)),
-       (21, on_ball('Right', -0.24, -0.06, 24)), (32, on_ball('Right', -0.24, -0.06, 22)),
-       (35, lifted('Right', -0.24, 0.04, 0.09, 6)), (38, planted('Right', -0.24, 0.12))],
-), sword=[(8, lever(62, 0.47, AX3)), (13, lever(32, 0.49, AX3)), (17, lever(4, 0.50, AX3)), (19, lever(40, 0.52, AX3)),
-          (20, lever(100, 0.54, AX3, dev=10)), (21, lever(150, 0.56, AX3, dev=28)), (22, lever(157, 0.56, AX3, dev=40)),
-          (31, lever(154, 0.55, AX3, dev=40)), (37, lever(138, 0.52, AX3, dev=20)), (42, lever(110, 0.50, AX3))],
-   pole=[(8, Vector((-0.8, 0.3, -0.4))), (17, Vector((-0.8, 0.2, -0.2))), (22, Vector((-0.5, 0.5, -0.6))),
+       (16, lifted('Right', -0.24, 0.02, 0.40, 30)), (19, lifted('Right', -0.24, -0.06, 0.18, 12)),
+       (21, on_ball('Right', -0.24, -0.02, 30)), (32, on_ball('Right', -0.24, -0.02, 28)),
+       (35, lifted('Right', -0.24, 0.06, 0.09, 6)), (38, planted('Right', -0.24, 0.12))],
+), sword=[(9, lever(58, 0.47, AX3)), (13, lever(30, 0.49, AX3)), (17, lever(2, 0.50, AX3)), (19, lever(40, 0.52, AX3)),
+          (20, lever(94, 0.54, AX3, dev=10)), (21, lever(126, 0.56, AX3, dev=26)), (22, lever(130, 0.56, AX3, dev=40)),
+          (31, lever(127, 0.55, AX3, dev=40)), (37, lever(118, 0.52, AX3, dev=20)), (42, lever(108, 0.50, AX3))],
+   pole=[(9, Vector((-0.8, 0.3, -0.4))), (17, Vector((-0.8, 0.2, -0.2))), (22, Vector((-0.5, 0.5, -0.6))),
          (31, Vector((-0.5, 0.5, -0.6)))])
 
 ATTACKS = {'Attack1': ATTACK1, 'Attack2': ATTACK2, 'Attack3': ATTACK3}
@@ -383,8 +387,9 @@ DIE = dict(frames=80, end_ready=False, release=9, keys=dict(
     la_p=keys((0, 0), (4, 6), (20, 14), (30, 10), (45, -40), (80, -40)),
     la_a=keys((0, 0), (4, -20), (20, -8), (30, -10), (45, -45), (80, -45)),
     lf_p=keys((0, 0), (4, 10), (20, 20), (45, 0), (80, 0)),
-    drag=keys((0, 0), (4, -6), (20, 2), (40, 10), (46, 4), (80, 2)),
-    flare=keys((0, 0), (20, 4), (45, 8), (80, 6)),
+    # the coat swings back with the drop to the knee (not after it), then settles
+    drag=keys((0, 0), (4, -4), (10, 6), (16, 12), (22, 9), (30, 7), (40, 10), (46, 4), (80, 2)),
+    flare=keys((0, 0), (12, 5), (20, 6), (45, 8), (80, 6)),
     # shield arm: planted shield beside the knee while kneeling, then flat on the ground (DieSearch 26 L kneel /
     # 80 L lie); right arm hangs limp after letting go of the sword, then rests on the ground (DieSearch 80 R lie)
     la2_y=keys((0, 0), (12, 0), (20, 20), (30, 20), (45, 28), (80, 28)),
