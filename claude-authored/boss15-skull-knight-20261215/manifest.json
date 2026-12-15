@@ -4,15 +4,15 @@
   "files": [
     {
       "source": "SOURCE.md",
-      "sha256": "f1a2c0a89a8e7e256ca642b6c8bffe10b0b89c36315e54a3129f5c8e70b71fb7"
+      "sha256": "3dcc40c224b0d3aed908857f5d01f31ce14f377e560223e16cea52bb34ab9bcd"
     },
     {
       "source": "exports/boss15.blend",
-      "sha256": "d3eb71ed3f83adf34a044ba4bf1267f582989fb516c8356490ba886d8fdf2c3e"
+      "sha256": "2fb074dcd061e0bd72d97b80b0c2f59b0753c65303a30c82503a5ad8e1463d1b"
     },
     {
       "source": "exports/boss15.glb",
-      "sha256": "a0f11720e579a093558f8c06a59a6d617a8f1573e795aab5d9a953a4eba0b63d",
+      "sha256": "e8488c58ed86a3d19068d4630080de30a0aa86a7941f02941995afaef907bc54",
       "project": "images/models/npc3d/boss15.glb"
     },
     {
@@ -54,15 +54,15 @@
     },
     {
       "source": "qa/attack1.gif",
-      "sha256": "a88225a884fff1d6dcc37a03a301949ed85c5d1b680bd59549aa0b37eca65aba"
+      "sha256": "85bf4d76354c54551c61799199c2372d832b688f4e07e8a80535f4169be6c69b"
     },
     {
       "source": "qa/attack1_sheet_q34.png",
-      "sha256": "5f67ed4fe8425a603dd39d6a79b59d0f1d4b079de37437a90de178f598286fa0"
+      "sha256": "ce187e266b8f54307451230cdeac43d2608b88e3945da04df9dd994caaa1f797"
     },
     {
       "source": "qa/attack1_sheet_side.png",
-      "sha256": "a17b30ab14b254609d3eb36d009abdd1453a3757adfb0c11133657788984f05a"
+      "sha256": "20d1efa84331229de4557a86cce1e9e96bf34f084859d267346fc078105019aa"
     },
     {
       "source": "qa/attack2.gif",
@@ -358,23 +358,23 @@
     },
     {
       "source": "qa/runtime/runtime-contact.png",
-      "sha256": "30313d7eea1160465ffdf2ac7537385c85e0f777c8f464c5a751f312c57ac34a"
+      "sha256": "416ee6d216d611ac5b96c66779ddf70e45eb18a4a9dd93c675e7625ca7c6e6f1"
     },
     {
       "source": "qa/runtime/runtime.json",
-      "sha256": "861a4b7d38b84ac6be9785b10f8500d9624bb9523a527f157ad9aa9762cc5cb6"
+      "sha256": "28b16efd0055ecd97d70ad6f387e69ab96a071f8fd152e98b40d31ce1660b94d"
     },
     {
       "source": "qa/runtime/tower-boss15-dying.png",
-      "sha256": "1a9b3b88bd58f09dd1839baebcb5971d5bf1c6979366b28d403de8e8779d8fb2"
+      "sha256": "299dcbdbd36947d1451b42532b43d1a90e023b9aff6fa42d7a1e57535b5b1c9c"
     },
     {
       "source": "qa/runtime/tower-boss15.png",
-      "sha256": "2e907d21733a4884c3210eab0b64f559be60a5dadb69df52bf596a8e7ac1b7ce"
+      "sha256": "b2b823a570d2bd3b1f403bbe937fa709187f3ff54b4d20dd1781d9b41fe943d4"
     },
     {
       "source": "qa/runtime/tower-portraits.png",
-      "sha256": "620893f9ab5d99191e83bb490a1eced38931e051d77a9fe88f9bb58bb7c1e8b5"
+      "sha256": "5905c7d1c414904bf9df2f9c01d88af92aeb14657b1d7e733509c37e1595dc90"
     },
     {
       "source": "qa/walk.gif",
@@ -402,7 +402,7 @@
     },
     {
       "source": "tools/build_anim.py",
-      "sha256": "9279fea761858f53dba55bb4a657db5d451b06c255ae7c14d1a9705fcf9bfc0f"
+      "sha256": "8d0a0d20a5eef4251796b2600d904a1ad6517cc6ef76fe89c062fb1986f5b1f9"
     },
     {
       "source": "tools/build_rig.py",

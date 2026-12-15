@@ -6,7 +6,7 @@
     "detail": 1080,
     "thumbnail": 1080
   },
-  "glbSHA256": "a0f11720e579a093558f8c06a59a6d617a8f1573e795aab5d9a953a4eba0b63d",
+  "glbSHA256": "e8488c58ed86a3d19068d4630080de30a0aa86a7941f02941995afaef907bc54",
   "testMode": {
     "seed": 15,
     "fixedSimulationSteps": true,
@@ -488,60 +488,60 @@
         "t": 0.45000001788139343,
         "yaw": 0,
         "bounds": {
-          "minX": 180,
-          "maxX": 326,
-          "minY": 190,
-          "maxY": 352
+          "minX": 179,
+          "maxX": 328,
+          "minY": 174,
+          "maxY": 353
         },
-        "solid": 10073
+        "solid": 9822
       },
       {
         "clip": "Attack1",
         "t": 0.6000000238418579,
         "yaw": 0,
         "bounds": {
-          "minX": 163,
-          "maxX": 324,
-          "minY": 233,
-          "maxY": 357
+          "minX": 170,
+          "maxX": 329,
+          "minY": 241,
+          "maxY": 375
         },
-        "solid": 10179
+        "solid": 9611
       },
       {
         "clip": "Attack1",
         "t": 0.7500000298023224,
         "yaw": 0,
         "bounds": {
-          "minX": 164,
-          "maxX": 328,
-          "minY": 236,
-          "maxY": 357
+          "minX": 167,
+          "maxX": 327,
+          "minY": 244,
+          "maxY": 379
         },
-        "solid": 10322
+        "solid": 9929
       },
       {
         "clip": "Attack1",
         "t": 0.9000000357627869,
         "yaw": 0,
         "bounds": {
-          "minX": 169,
-          "maxX": 331,
-          "minY": 227,
-          "maxY": 357
+          "minX": 194,
+          "maxX": 330,
+          "minY": 236,
+          "maxY": 360
         },
-        "solid": 10512
+        "solid": 8772
       },
       {
         "clip": "Attack1",
         "t": 1.0500000417232513,
         "yaw": 0,
         "bounds": {
-          "minX": 178,
+          "minX": 177,
           "maxX": 322,
-          "minY": 210,
-          "maxY": 351
+          "minY": 213,
+          "maxY": 352
         },
-        "solid": 10289
+        "solid": 10196
       },
       {
         "clip": "Attack1",
@@ -553,7 +553,7 @@
           "minY": 193,
           "maxY": 345
         },
-        "solid": 10312
+        "solid": 10316
       },
       {
         "clip": "Attack1",
@@ -596,60 +596,60 @@
         "t": 0.45000001788139343,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 204,
-          "maxX": 327,
-          "minY": 179,
+          "minX": 205,
+          "maxX": 336,
+          "minY": 167,
           "maxY": 347
         },
-        "solid": 9356
+        "solid": 9513
       },
       {
         "clip": "Attack1",
         "t": 0.6000000238418579,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 209,
-          "maxX": 339,
-          "minY": 208,
-          "maxY": 350
+          "minX": 208,
+          "maxX": 370,
+          "minY": 213,
+          "maxY": 345
         },
-        "solid": 10665
+        "solid": 11494
       },
       {
         "clip": "Attack1",
         "t": 0.7500000298023224,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 209,
-          "maxX": 340,
-          "minY": 208,
-          "maxY": 351
+          "minX": 207,
+          "maxX": 374,
+          "minY": 212,
+          "maxY": 349
         },
-        "solid": 10300
+        "solid": 11126
       },
       {
         "clip": "Attack1",
         "t": 0.9000000357627869,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 205,
-          "maxX": 358,
-          "minY": 204,
-          "maxY": 350
+          "minX": 207,
+          "maxX": 382,
+          "minY": 207,
+          "maxY": 342
         },
-        "solid": 9526
+        "solid": 9250
       },
       {
         "clip": "Attack1",
         "t": 1.0500000417232513,
         "yaw": 1.5707963267948966,
         "bounds": {
-          "minX": 203,
-          "maxX": 353,
-          "minY": 198,
+          "minX": 204,
+          "maxX": 357,
+          "minY": 199,
           "maxY": 347
         },
-        "solid": 9242
+        "solid": 9250
       },
       {
         "clip": "Attack1",
@@ -661,7 +661,7 @@
           "minY": 193,
           "maxY": 346
         },
-        "solid": 9312
+        "solid": 9316
       },
       {
         "clip": "Attack1",
@@ -704,36 +704,36 @@
         "t": 0.45000001788139343,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 185,
-          "maxX": 331,
-          "minY": 140,
+          "minX": 183,
+          "maxX": 332,
+          "minY": 137,
           "maxY": 344
         },
-        "solid": 13531
+        "solid": 13888
       },
       {
         "clip": "Attack1",
         "t": 0.6000000238418579,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 188,
-          "maxX": 348,
-          "minY": 185,
+          "minX": 182,
+          "maxX": 341,
+          "minY": 186,
           "maxY": 338
         },
-        "solid": 14092
+        "solid": 13041
       },
       {
         "clip": "Attack1",
         "t": 0.7500000298023224,
         "yaw": 3.141592653589793,
         "bounds": {
-          "minX": 187,
-          "maxX": 347,
+          "minX": 184,
+          "maxX": 344,
           "minY": 185,
           "maxY": 339
         },
-        "solid": 14083
+        "solid": 13001
       },
       {
         "clip": "Attack1",
@@ -741,11 +741,11 @@
         "yaw": 3.141592653589793,
         "bounds": {
           "minX": 183,
-          "maxX": 342,
+          "maxX": 318,
           "minY": 184,
-          "maxY": 342
+          "maxY": 340
         },
-        "solid": 13972
+        "solid": 12177
       },
       {
         "clip": "Attack1",
@@ -753,11 +753,11 @@
         "yaw": 3.141592653589793,
         "bounds": {
           "minX": 189,
-          "maxX": 333,
-          "minY": 158,
+          "maxX": 334,
+          "minY": 157,
           "maxY": 345
         },
-        "solid": 13496
+        "solid": 13559
       },
       {
         "clip": "Attack1",
@@ -769,7 +769,7 @@
           "minY": 148,
           "maxY": 344
         },
-        "solid": 13059
+        "solid": 13073
       },
       {
         "clip": "Attack1",
@@ -812,60 +812,60 @@
         "t": 0.45000001788139343,
         "yaw": 4.71238898038469,
         "bounds": {
-          "minX": 184,
-          "maxX": 307,
-          "minY": 152,
+          "minX": 175,
+          "maxX": 306,
+          "minY": 144,
           "maxY": 350
         },
-        "solid": 11882
+        "solid": 12003
       },
       {
         "clip": "Attack1",
         "t": 0.6000000238418579,
         "yaw": 4.71238898038469,
         "bounds": {
-          "minX": 172,
-          "maxX": 302,
-          "minY": 202,
+          "minX": 141,
+          "maxX": 303,
+          "minY": 223,
           "maxY": 348
         },
-        "solid": 9876
+        "solid": 10901
       },
       {
         "clip": "Attack1",
         "t": 0.7500000298023224,
         "yaw": 4.71238898038469,
         "bounds": {
-          "minX": 172,
-          "maxX": 302,
-          "minY": 203,
+          "minX": 137,
+          "maxX": 303,
+          "minY": 220,
           "maxY": 349
         },
-        "solid": 10014
+        "solid": 11040
       },
       {
         "clip": "Attack1",
         "t": 0.9000000357627869,
         "yaw": 4.71238898038469,
         "bounds": {
-          "minX": 153,
-          "maxX": 306,
-          "minY": 203,
+          "minX": 129,
+          "maxX": 304,
+          "minY": 208,
           "maxY": 351
         },
-        "solid": 10709
+        "solid": 10965
       },
       {
         "clip": "Attack1",
         "t": 1.0500000417232513,
         "yaw": 4.71238898038469,
         "bounds": {
-          "minX": 158,
-          "maxX": 308,
-          "minY": 193,
+          "minX": 154,
+          "maxX": 307,
+          "minY": 195,
           "maxY": 352
         },
-        "solid": 11213
+        "solid": 11424
       },
       {
         "clip": "Attack1",
@@ -877,7 +877,7 @@
           "minY": 148,
           "maxY": 350
         },
-        "solid": 11259
+        "solid": 11274
       },
       {
         "clip": "Attack2",
@@ -2267,10 +2267,10 @@
     ],
     "states": [
       {
-        "at": 1797346594961,
+        "at": 1797348000340,
         "id": "tb-float",
-        "x": 745,
-        "y": -78,
+        "x": 717,
+        "y": -67,
         "state": "entering",
         "lunge": 0,
         "magic": false,
@@ -2281,137 +2281,11 @@
         "clip": "Walk"
       },
       {
-        "at": 1797346595075,
-        "id": "tb-float",
-        "x": 745,
-        "y": -78,
-        "state": "idle",
-        "lunge": 0,
-        "magic": false,
-        "npc": "tower_boss_15",
-        "sheet": "",
-        "anim": "idle",
-        "npc3d": true,
-        "clip": "Walk"
-      },
-      {
-        "at": 1797346595178,
-        "id": "tb-float",
-        "x": 745,
-        "y": -78,
-        "state": "idle",
-        "lunge": 0,
-        "magic": false,
-        "npc": "tower_boss_15",
-        "sheet": "",
-        "anim": "idle",
-        "npc3d": true,
-        "clip": "Walk"
-      },
-      {
-        "at": 1797346595287,
-        "id": "tb-float",
-        "x": 745,
-        "y": -78,
-        "state": "idle",
-        "lunge": 0,
-        "magic": false,
-        "npc": "tower_boss_15",
-        "sheet": "",
-        "anim": "idle",
-        "npc3d": true,
-        "clip": "Walk"
-      },
-      {
-        "at": 1797346595400,
-        "id": "tb-float",
-        "x": 745,
-        "y": -78,
-        "state": "idle",
-        "lunge": 0,
-        "magic": false,
-        "npc": "tower_boss_15",
-        "sheet": "",
-        "anim": "idle",
-        "npc3d": true,
-        "clip": "Walk"
-      },
-      {
-        "at": 1797346595506,
-        "id": "tb-float",
-        "x": 745,
-        "y": -78,
-        "state": "idle",
-        "lunge": 0,
-        "magic": false,
-        "npc": "tower_boss_15",
-        "sheet": "",
-        "anim": "idle",
-        "npc3d": true,
-        "clip": "Walk"
-      },
-      {
-        "at": 1797346595615,
-        "id": "tb-float",
-        "x": 745,
-        "y": -78,
-        "state": "idle",
-        "lunge": 0,
-        "magic": false,
-        "npc": "tower_boss_15",
-        "sheet": "",
-        "anim": "idle",
-        "npc3d": true,
-        "clip": "Walk"
-      },
-      {
-        "at": 1797346595724,
-        "id": "tb-float",
-        "x": 745,
-        "y": -78,
-        "state": "idle",
-        "lunge": 0,
-        "magic": false,
-        "npc": "tower_boss_15",
-        "sheet": "",
-        "anim": "idle",
-        "npc3d": true,
-        "clip": "Walk"
-      },
-      {
-        "at": 1797346595835,
-        "id": "tb-float",
-        "x": 743,
-        "y": -78,
-        "state": "idle",
-        "lunge": 0,
-        "magic": false,
-        "npc": "tower_boss_15",
-        "sheet": "",
-        "anim": "walk",
-        "npc3d": true,
-        "clip": "Walk"
-      },
-      {
-        "at": 1797346595942,
-        "id": "tb-float",
-        "x": 732,
-        "y": -78,
-        "state": "idle",
-        "lunge": 0,
-        "magic": false,
-        "npc": "tower_boss_15",
-        "sheet": "",
-        "anim": "walk",
-        "npc3d": true,
-        "clip": "Walk"
-      },
-      {
-        "at": 1797346596051,
+        "at": 1797348000451,
         "id": "tb-float",
         "x": 717,
-        "y": -78,
-        "state": "idle",
+        "y": -67,
+        "state": "entering",
         "lunge": 0,
         "magic": false,
         "npc": "tower_boss_15",
@@ -2421,122 +2295,10 @@
         "clip": "Walk"
       },
       {
-        "at": 1797346596157,
+        "at": 1797348000558,
         "id": "tb-float",
-        "x": 696,
-        "y": -78,
-        "state": "idle",
-        "lunge": 0,
-        "magic": false,
-        "npc": "tower_boss_15",
-        "sheet": "",
-        "anim": "walk",
-        "npc3d": true,
-        "clip": "Walk"
-      },
-      {
-        "at": 1797346596267,
-        "id": "tb-float",
-        "x": 671,
-        "y": -78,
-        "state": "idle",
-        "lunge": 0,
-        "magic": false,
-        "npc": "tower_boss_15",
-        "sheet": "",
-        "anim": "walk",
-        "npc3d": true,
-        "clip": "Walk"
-      },
-      {
-        "at": 1797346596374,
-        "id": "tb-float",
-        "x": 650,
-        "y": -78,
-        "state": "idle",
-        "lunge": 0,
-        "magic": false,
-        "npc": "tower_boss_15",
-        "sheet": "",
-        "anim": "walk",
-        "npc3d": true,
-        "clip": "Walk"
-      },
-      {
-        "at": 1797346596484,
-        "id": "tb-float",
-        "x": 627,
-        "y": -78,
-        "state": "idle",
-        "lunge": 0,
-        "magic": false,
-        "npc": "tower_boss_15",
-        "sheet": "",
-        "anim": "walk",
-        "npc3d": true,
-        "clip": "Walk"
-      },
-      {
-        "at": 1797346596596,
-        "id": "tb-float",
-        "x": 600,
-        "y": -78,
-        "state": "idle",
-        "lunge": 0,
-        "magic": false,
-        "npc": "tower_boss_15",
-        "sheet": "",
-        "anim": "walk",
-        "npc3d": true,
-        "clip": "Walk"
-      },
-      {
-        "at": 1797346596700,
-        "id": "tb-float",
-        "x": 580,
-        "y": -78,
-        "state": "idle",
-        "lunge": 0,
-        "magic": false,
-        "npc": "tower_boss_15",
-        "sheet": "",
-        "anim": "walk",
-        "npc3d": true,
-        "clip": "Walk"
-      },
-      {
-        "at": 1797346596810,
-        "id": "tb-float",
-        "x": 556,
-        "y": -78,
-        "state": "idle",
-        "lunge": 0,
-        "magic": false,
-        "npc": "tower_boss_15",
-        "sheet": "",
-        "anim": "walk",
-        "npc3d": true,
-        "clip": "Walk"
-      },
-      {
-        "at": 1797346596918,
-        "id": "tb-float",
-        "x": 534,
-        "y": -78,
-        "state": "idle",
-        "lunge": 0,
-        "magic": false,
-        "npc": "tower_boss_15",
-        "sheet": "",
-        "anim": "walk",
-        "npc3d": true,
-        "clip": "Walk"
-      },
-      {
-        "at": 1797346597034,
-        "id": "tb-float",
-        "x": 514,
-        "y": -78,
+        "x": 717,
+        "y": -67,
         "state": "idle",
         "lunge": 0,
         "magic": false,
@@ -2547,10 +2309,10 @@
         "clip": "Walk"
       },
       {
-        "at": 1797346597137,
+        "at": 1797348000660,
         "id": "tb-float",
-        "x": 514,
-        "y": -78,
+        "x": 717,
+        "y": -67,
         "state": "idle",
         "lunge": 0,
         "magic": false,
@@ -2561,122 +2323,10 @@
         "clip": "Walk"
       },
       {
-        "at": 1797346597251,
+        "at": 1797348000768,
         "id": "tb-float",
-        "x": 514,
-        "y": -78,
-        "state": "idle",
-        "lunge": 0,
-        "magic": false,
-        "npc": "tower_boss_15",
-        "sheet": "",
-        "anim": "cast",
-        "npc3d": true,
-        "clip": "Attack1"
-      },
-      {
-        "at": 1797346597357,
-        "id": "tb-float",
-        "x": 514,
-        "y": -78,
-        "state": "idle",
-        "lunge": 0,
-        "magic": false,
-        "npc": "tower_boss_15",
-        "sheet": "",
-        "anim": "cast",
-        "npc3d": true,
-        "clip": "Attack1"
-      },
-      {
-        "at": 1797346597464,
-        "id": "tb-float",
-        "x": 514,
-        "y": -78,
-        "state": "idle",
-        "lunge": 0,
-        "magic": false,
-        "npc": "tower_boss_15",
-        "sheet": "",
-        "anim": "cast",
-        "npc3d": true,
-        "clip": "Attack1"
-      },
-      {
-        "at": 1797346597574,
-        "id": "tb-float",
-        "x": 514,
-        "y": -78,
-        "state": "idle",
-        "lunge": 0,
-        "magic": false,
-        "npc": "tower_boss_15",
-        "sheet": "",
-        "anim": "cast",
-        "npc3d": true,
-        "clip": "Attack1"
-      },
-      {
-        "at": 1797346597684,
-        "id": "tb-float",
-        "x": 514,
-        "y": -78,
-        "state": "idle",
-        "lunge": 0,
-        "magic": false,
-        "npc": "tower_boss_15",
-        "sheet": "",
-        "anim": "cast",
-        "npc3d": true,
-        "clip": "Attack1"
-      },
-      {
-        "at": 1797346597791,
-        "id": "tb-float",
-        "x": 514,
-        "y": -78,
-        "state": "idle",
-        "lunge": 0,
-        "magic": false,
-        "npc": "tower_boss_15",
-        "sheet": "",
-        "anim": "cast",
-        "npc3d": true,
-        "clip": "Attack1"
-      },
-      {
-        "at": 1797346597899,
-        "id": "tb-float",
-        "x": 514,
-        "y": -78,
-        "state": "idle",
-        "lunge": 0,
-        "magic": false,
-        "npc": "tower_boss_15",
-        "sheet": "",
-        "anim": "cast",
-        "npc3d": true,
-        "clip": "Attack1"
-      },
-      {
-        "at": 1797346598012,
-        "id": "tb-float",
-        "x": 514,
-        "y": -78,
-        "state": "idle",
-        "lunge": 0,
-        "magic": false,
-        "npc": "tower_boss_15",
-        "sheet": "",
-        "anim": "cast",
-        "npc3d": true,
-        "clip": "Attack1"
-      },
-      {
-        "at": 1797346598115,
-        "id": "tb-float",
-        "x": 514,
-        "y": -78,
+        "x": 717,
+        "y": -67,
         "state": "idle",
         "lunge": 0,
         "magic": false,
@@ -2687,10 +2337,612 @@
         "clip": "Walk"
       },
       {
-        "at": 1797346598224,
+        "at": 1797348000882,
         "id": "tb-float",
-        "x": 514,
-        "y": -78,
+        "x": 717,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "idle",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1797348000991,
+        "id": "tb-float",
+        "x": 717,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "idle",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1797348001109,
+        "id": "tb-float",
+        "x": 717,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "idle",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1797348001215,
+        "id": "tb-float",
+        "x": 717,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "idle",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1797348001329,
+        "id": "tb-float",
+        "x": 706,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "walk",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1797348001446,
+        "id": "tb-float",
+        "x": 691,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "walk",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1797348001568,
+        "id": "tb-float",
+        "x": 667,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "walk",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1797348001677,
+        "id": "tb-float",
+        "x": 647,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "walk",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1797348001786,
+        "id": "tb-float",
+        "x": 621,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "walk",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1797348001899,
+        "id": "tb-float",
+        "x": 596,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "walk",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1797348002002,
+        "id": "tb-float",
+        "x": 573,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "walk",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1797348002119,
+        "id": "tb-float",
+        "x": 548,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "walk",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1797348002224,
+        "id": "tb-float",
+        "x": 528,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "walk",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1797348002332,
+        "id": "tb-float",
+        "x": 505,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "walk",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1797348002441,
+        "id": "tb-float",
+        "x": 486,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "walk",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1797348002604,
+        "id": "tb-float",
+        "x": 486,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "idle",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1797348002713,
+        "id": "tb-float",
+        "x": 486,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "idle",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1797348002814,
+        "id": "tb-float",
+        "x": 486,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack1"
+      },
+      {
+        "at": 1797348002920,
+        "id": "tb-float",
+        "x": 486,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack1"
+      },
+      {
+        "at": 1797348003029,
+        "id": "tb-float",
+        "x": 486,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack1"
+      },
+      {
+        "at": 1797348003148,
+        "id": "tb-float",
+        "x": 486,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack1"
+      },
+      {
+        "at": 1797348003253,
+        "id": "tb-float",
+        "x": 486,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack1"
+      },
+      {
+        "at": 1797348003365,
+        "id": "tb-float",
+        "x": 486,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack1"
+      },
+      {
+        "at": 1797348003469,
+        "id": "tb-float",
+        "x": 486,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack1"
+      },
+      {
+        "at": 1797348003573,
+        "id": "tb-float",
+        "x": 486,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack1"
+      },
+      {
+        "at": 1797348003683,
+        "id": "tb-float",
+        "x": 486,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack1"
+      },
+      {
+        "at": 1797348003793,
+        "id": "tb-float",
+        "x": 486,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack1"
+      },
+      {
+        "at": 1797348003911,
+        "id": "tb-float",
+        "x": 486,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack1"
+      },
+      {
+        "at": 1797348004023,
+        "id": "tb-float",
+        "x": 486,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack1"
+      },
+      {
+        "at": 1797348004129,
+        "id": "tb-float",
+        "x": 486,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack1"
+      },
+      {
+        "at": 1797348004248,
+        "id": "tb-float",
+        "x": 486,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack1"
+      },
+      {
+        "at": 1797348004350,
+        "id": "tb-float",
+        "x": 486,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack1"
+      },
+      {
+        "at": 1797348004454,
+        "id": "tb-float",
+        "x": 486,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack1"
+      },
+      {
+        "at": 1797348004566,
+        "id": "tb-float",
+        "x": 486,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack1"
+      },
+      {
+        "at": 1797348004675,
+        "id": "tb-float",
+        "x": 486,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack1"
+      },
+      {
+        "at": 1797348004791,
+        "id": "tb-float",
+        "x": 486,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack1"
+      },
+      {
+        "at": 1797348004895,
+        "id": "tb-float",
+        "x": 486,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack1"
+      },
+      {
+        "at": 1797348005003,
+        "id": "tb-float",
+        "x": 486,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack1"
+      },
+      {
+        "at": 1797348005120,
+        "id": "tb-float",
+        "x": 486,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack1"
+      },
+      {
+        "at": 1797348005231,
+        "id": "tb-float",
+        "x": 486,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack1"
+      },
+      {
+        "at": 1797348005342,
+        "id": "tb-float",
+        "x": 486,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack1"
+      },
+      {
+        "at": 1797348005453,
+        "id": "tb-float",
+        "x": 486,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack1"
+      },
+      {
+        "at": 1797348005564,
+        "id": "tb-float",
+        "x": 486,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "cast",
+        "npc3d": true,
+        "clip": "Attack1"
+      },
+      {
+        "at": 1797348005675,
+        "id": "tb-float",
+        "x": 486,
+        "y": -67,
         "state": "idle",
         "lunge": 0,
         "magic": false,
@@ -2701,10 +2953,10 @@
         "clip": "Attack2"
       },
       {
-        "at": 1797346598331,
+        "at": 1797348005792,
         "id": "tb-float",
-        "x": 514,
-        "y": -78,
+        "x": 486,
+        "y": -67,
         "state": "idle",
         "lunge": 0,
         "magic": false,
@@ -2715,10 +2967,10 @@
         "clip": "Attack2"
       },
       {
-        "at": 1797346598440,
+        "at": 1797348005899,
         "id": "tb-float",
-        "x": 514,
-        "y": -78,
+        "x": 486,
+        "y": -67,
         "state": "idle",
         "lunge": 0,
         "magic": false,
@@ -2729,10 +2981,10 @@
         "clip": "Attack2"
       },
       {
-        "at": 1797346598551,
+        "at": 1797348006001,
         "id": "tb-float",
-        "x": 514,
-        "y": -78,
+        "x": 486,
+        "y": -67,
         "state": "idle",
         "lunge": 0,
         "magic": false,
@@ -2743,10 +2995,10 @@
         "clip": "Attack2"
       },
       {
-        "at": 1797346598658,
+        "at": 1797348006122,
         "id": "tb-float",
-        "x": 514,
-        "y": -78,
+        "x": 486,
+        "y": -67,
         "state": "idle",
         "lunge": 0,
         "magic": false,
@@ -2757,10 +3009,10 @@
         "clip": "Attack2"
       },
       {
-        "at": 1797346598769,
+        "at": 1797348006242,
         "id": "tb-float",
-        "x": 514,
-        "y": -78,
+        "x": 486,
+        "y": -67,
         "state": "idle",
         "lunge": 0,
         "magic": false,
@@ -2771,10 +3023,10 @@
         "clip": "Attack2"
       },
       {
-        "at": 1797346598876,
+        "at": 1797348006349,
         "id": "tb-float",
-        "x": 514,
-        "y": -78,
+        "x": 486,
+        "y": -67,
         "state": "idle",
         "lunge": 0,
         "magic": false,
@@ -2785,94 +3037,192 @@
         "clip": "Attack2"
       },
       {
-        "at": 1797346598983,
+        "at": 1797348006461,
         "id": "tb-float",
-        "x": 514,
-        "y": -78,
+        "x": 475,
+        "y": -67,
         "state": "idle",
         "lunge": 0,
         "magic": false,
         "npc": "tower_boss_15",
         "sheet": "",
-        "anim": "cast",
+        "anim": "walk",
         "npc3d": true,
-        "clip": "Attack2"
+        "clip": "Walk"
       },
       {
-        "at": 1797346599113,
+        "at": 1797348006573,
         "id": "tb-float",
-        "x": 514,
-        "y": -78,
+        "x": 448,
+        "y": -67,
         "state": "idle",
         "lunge": 0,
         "magic": false,
         "npc": "tower_boss_15",
         "sheet": "",
-        "anim": "cast",
+        "anim": "walk",
         "npc3d": true,
-        "clip": "Attack2"
+        "clip": "Walk"
       },
       {
-        "at": 1797346599218,
+        "at": 1797348006681,
         "id": "tb-float",
-        "x": 514,
-        "y": -78,
+        "x": 428,
+        "y": -67,
         "state": "idle",
         "lunge": 0,
         "magic": false,
         "npc": "tower_boss_15",
         "sheet": "",
-        "anim": "cast",
+        "anim": "walk",
         "npc3d": true,
-        "clip": "Attack2"
+        "clip": "Walk"
       },
       {
-        "at": 1797346599327,
+        "at": 1797348006789,
         "id": "tb-float",
-        "x": 514,
-        "y": -78,
+        "x": 422,
+        "y": -67,
         "state": "idle",
         "lunge": 0,
         "magic": false,
         "npc": "tower_boss_15",
         "sheet": "",
-        "anim": "cast",
+        "anim": "walk",
         "npc3d": true,
-        "clip": "Attack2"
+        "clip": "Walk"
       },
       {
-        "at": 1797346599437,
+        "at": 1797348006902,
         "id": "tb-float",
-        "x": 514,
-        "y": -78,
+        "x": 419,
+        "y": -67,
         "state": "idle",
         "lunge": 0,
         "magic": false,
         "npc": "tower_boss_15",
         "sheet": "",
-        "anim": "cast",
+        "anim": "idle",
         "npc3d": true,
-        "clip": "Attack2"
+        "clip": "Walk"
       },
       {
-        "at": 1797346599546,
+        "at": 1797348007021,
         "id": "tb-float",
-        "x": 514,
-        "y": -78,
+        "x": 419,
+        "y": -67,
         "state": "idle",
         "lunge": 0,
         "magic": false,
         "npc": "tower_boss_15",
         "sheet": "",
-        "anim": "cast",
+        "anim": "idle",
         "npc3d": true,
-        "clip": "Attack2"
+        "clip": "Walk"
       },
       {
-        "at": 1797346599656,
+        "at": 1797348007123,
         "id": "tb-float",
-        "x": 514,
-        "y": -78,
+        "x": 419,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "idle",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1797348007232,
+        "id": "tb-float",
+        "x": 419,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "idle",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1797348007337,
+        "id": "tb-float",
+        "x": 419,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "idle",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1797348007446,
+        "id": "tb-float",
+        "x": 419,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "idle",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1797348007549,
+        "id": "tb-float",
+        "x": 419,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "idle",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1797348007653,
+        "id": "tb-float",
+        "x": 419,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "idle",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1797348007759,
+        "id": "tb-float",
+        "x": 419,
+        "y": -67,
+        "state": "idle",
+        "lunge": 0,
+        "magic": false,
+        "npc": "tower_boss_15",
+        "sheet": "",
+        "anim": "idle",
+        "npc3d": true,
+        "clip": "Walk"
+      },
+      {
+        "at": 1797348007865,
+        "id": "tb-float",
+        "x": 419,
+        "y": -67,
         "state": "idle",
         "lunge": 0,
         "magic": false,
@@ -2883,10 +3233,10 @@
         "clip": "Attack3"
       },
       {
-        "at": 1797346601383,
+        "at": 1797348008980,
         "id": "tb-float",
-        "x": 447,
-        "y": -78,
+        "x": 419,
+        "y": -67,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -2897,10 +3247,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797346601490,
+        "at": 1797348009096,
         "id": "tb-float",
-        "x": 447,
-        "y": -78,
+        "x": 419,
+        "y": -67,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -2911,10 +3261,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797346601602,
+        "at": 1797348009211,
         "id": "tb-float",
-        "x": 447,
-        "y": -78,
+        "x": 419,
+        "y": -67,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -2925,10 +3275,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797346601712,
+        "at": 1797348009316,
         "id": "tb-float",
-        "x": 447,
-        "y": -78,
+        "x": 419,
+        "y": -67,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -2939,10 +3289,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797346601821,
+        "at": 1797348009423,
         "id": "tb-float",
-        "x": 447,
-        "y": -78,
+        "x": 419,
+        "y": -67,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -2953,10 +3303,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797346601926,
+        "at": 1797348009538,
         "id": "tb-float",
-        "x": 447,
-        "y": -78,
+        "x": 419,
+        "y": -67,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -2967,10 +3317,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797346602039,
+        "at": 1797348009655,
         "id": "tb-float",
-        "x": 447,
-        "y": -78,
+        "x": 419,
+        "y": -67,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -2981,10 +3331,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797346602147,
+        "at": 1797348009761,
         "id": "tb-float",
-        "x": 447,
-        "y": -78,
+        "x": 419,
+        "y": -67,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -2995,10 +3345,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797346602251,
+        "at": 1797348009864,
         "id": "tb-float",
-        "x": 447,
-        "y": -78,
+        "x": 419,
+        "y": -67,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -3009,10 +3359,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797346602359,
+        "at": 1797348009974,
         "id": "tb-float",
-        "x": 447,
-        "y": -78,
+        "x": 419,
+        "y": -67,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -3023,10 +3373,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797346602468,
+        "at": 1797348010086,
         "id": "tb-float",
-        "x": 447,
-        "y": -78,
+        "x": 419,
+        "y": -67,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -3037,10 +3387,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797346602782,
+        "at": 1797348010383,
         "id": "tb-float",
-        "x": 447,
-        "y": -78,
+        "x": 419,
+        "y": -67,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -3051,10 +3401,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797346602887,
+        "at": 1797348010500,
         "id": "tb-float",
-        "x": 447,
-        "y": -78,
+        "x": 419,
+        "y": -67,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -3065,10 +3415,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797346602997,
+        "at": 1797348010603,
         "id": "tb-float",
-        "x": 447,
-        "y": -78,
+        "x": 419,
+        "y": -67,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -3079,10 +3429,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797346603106,
+        "at": 1797348010707,
         "id": "tb-float",
-        "x": 447,
-        "y": -78,
+        "x": 419,
+        "y": -67,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -3093,10 +3443,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797346603212,
+        "at": 1797348010808,
         "id": "tb-float",
-        "x": 447,
-        "y": -78,
+        "x": 419,
+        "y": -67,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -3107,10 +3457,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797346603322,
+        "at": 1797348010914,
         "id": "tb-float",
-        "x": 447,
-        "y": -78,
+        "x": 419,
+        "y": -67,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -3121,10 +3471,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797346603433,
+        "at": 1797348011023,
         "id": "tb-float",
-        "x": 447,
-        "y": -78,
+        "x": 419,
+        "y": -67,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -3135,10 +3485,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797346603547,
+        "at": 1797348011130,
         "id": "tb-float",
-        "x": 447,
-        "y": -78,
+        "x": 419,
+        "y": -67,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -3149,10 +3499,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797346603663,
+        "at": 1797348011246,
         "id": "tb-float",
-        "x": 447,
-        "y": -78,
+        "x": 419,
+        "y": -67,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -3163,10 +3513,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797346603772,
+        "at": 1797348011354,
         "id": "tb-float",
-        "x": 447,
-        "y": -78,
+        "x": 419,
+        "y": -67,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -3177,10 +3527,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797346603882,
+        "at": 1797348011460,
         "id": "tb-float",
-        "x": 447,
-        "y": -78,
+        "x": 419,
+        "y": -67,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -3191,10 +3541,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797346603992,
+        "at": 1797348011568,
         "id": "tb-float",
-        "x": 447,
-        "y": -78,
+        "x": 419,
+        "y": -67,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -3205,10 +3555,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797346604095,
+        "at": 1797348011672,
         "id": "tb-float",
-        "x": 447,
-        "y": -78,
+        "x": 419,
+        "y": -67,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -3219,10 +3569,10 @@
         "clip": "Die"
       },
       {
-        "at": 1797346604206,
+        "at": 1797348011781,
         "id": "tb-float",
-        "x": 447,
-        "y": -78,
+        "x": 419,
+        "y": -67,
         "state": "dying",
         "lunge": 0,
         "magic": false,
@@ -3233,8 +3583,8 @@
         "clip": "Die"
       }
     ],
-    "deathLastAliveSeconds": 2.823,
-    "deathGoneSeconds": 2.931,
+    "deathLastAliveSeconds": 2.806,
+    "deathGoneSeconds": 2.912,
     "worker": {
       "started": true,
       "booted": true,
@@ -3246,10 +3596,10 @@
       "slowLoop": null,
       "hitRate": 0,
       "persistAgeSec": null,
-      "silentMs": 175,
-      "upTimeSec": 14,
-      "ticks": 71,
-      "events": 118,
+      "silentMs": 142,
+      "upTimeSec": 17,
+      "ticks": 81,
+      "events": 168,
       "errors": 0,
       "persists": 0,
       "catchupSec": 0,
@@ -3262,24 +3612,24 @@
         "gold": 99998740926,
         "scrap": 500,
         "essence": 118,
-        "dust": 1,
+        "dust": 0,
         "ancientEssence": 0,
-        "soulOrigin": 0,
+        "soulOrigin": 1,
         "demonSeed": 0,
         "gems": 2,
         "books": 0,
         "level": 300,
         "xp": 56212,
         "xpMax": 27575023,
-        "hp": 17.281,
+        "hp": 93.25899999999996,
         "hpMax": 12485,
         "mp": 4095,
         "mpMax": 4095,
         "shield": 0,
         "stage": 1,
         "zone": "desert",
-        "gt": 12.199999999999973,
-        "simT": 12.199999999999973,
+        "gt": 14.199999999999966,
+        "simT": 14.199999999999966,
         "paused": false,
         "towerActive": true,
         "forgeBusy": false,
@@ -3293,10 +3643,10 @@
         },
         "ui": {
           "flog": 1,
-          "blog": 22,
-          "playCombatVfx": 65,
-          "floatText": 24,
+          "blog": 23,
           "clearTowerFloatLayers": 1,
+          "playCombatVfx": 124,
+          "floatText": 17,
           "showTowerResultModal": 1
         },
         "storage": {
