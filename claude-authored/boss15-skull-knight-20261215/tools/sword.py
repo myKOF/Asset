@@ -11,7 +11,11 @@ from pathlib import Path
 import numpy as np
 from mathutils import Vector, Matrix
 
-OUT = Path(sys.argv[sys.argv.index('--') + 1]); OUT.mkdir(parents=True, exist_ok=True)
+ARGS = sys.argv[sys.argv.index('--') + 1:]
+OUT = Path(ARGS[0]); OUT.mkdir(parents=True, exist_ok=True)
+# --palette lv2: only write the recoloured textures (Sword_*.png) for the second material set; tools/skin_swap.cjs
+# puts them into boss15_lv2.glb (same geometry, UVs and noise as the first set, only the base colours change)
+PALETTE = ARGS[ARGS.index('--palette') + 1] if '--palette' in ARGS else 'lv1'
 
 GRIP = (-0.115, 0.105)          # leather grip span
 GUARD = (0.105, 0.185)          # guard block span
@@ -62,14 +66,28 @@ def tinted(base, var, seed, size=256, cells=6, scratches=0.0):
     return out
 
 
+BASE = {
+    # first set: dark steel, crimson fuller and quillons (black-gold armour, purple cloak)
+    'lv1': {'steel': (0.34, 0.35, 0.38), 'edge': (0.80, 0.81, 0.84), 'gold': (0.62, 0.47, 0.27),
+            'red': (0.42, 0.04, 0.06), 'leather': (0.075, 0.06, 0.055), 'bone': (0.70, 0.62, 0.47)},
+    # second set (blue steel and gold armour, wine-red cloak and horns): blue-tinted blade, brighter gold,
+    # wine-red fuller and quillons, navy grip, ivory skulls - sampled from BOSS15_2's base colour texture
+    'lv2': {'steel': (0.30, 0.38, 0.50), 'edge': (0.82, 0.87, 0.93), 'gold': (0.66, 0.52, 0.32),
+            'red': (0.34, 0.04, 0.09), 'leather': (0.05, 0.065, 0.10), 'bone': (0.76, 0.70, 0.58)},
+}[PALETTE]
 IMG = {
-    'steel': make_image('Sword_Steel', tinted((0.34, 0.35, 0.38), 0.08, 1, scratches=0.05)),
-    'edge': make_image('Sword_Edge', tinted((0.80, 0.81, 0.84), 0.06, 2, scratches=0.03)),
-    'gold': make_image('Sword_Gold', tinted((0.62, 0.47, 0.27), 0.16, 3)),
-    'red': make_image('Sword_Red', tinted((0.42, 0.04, 0.06), 0.10, 4)),
-    'leather': make_image('Sword_Leather', tinted((0.075, 0.06, 0.055), 0.05, 5)),
-    'bone': make_image('Sword_Bone', tinted((0.70, 0.62, 0.47), 0.14, 6)),
+    'steel': make_image('Sword_Steel', tinted(BASE['steel'], 0.08, 1, scratches=0.05)),
+    'edge': make_image('Sword_Edge', tinted(BASE['edge'], 0.06, 2, scratches=0.03)),
+    'gold': make_image('Sword_Gold', tinted(BASE['gold'], 0.16, 3)),
+    'red': make_image('Sword_Red', tinted(BASE['red'], 0.10, 4)),
+    'leather': make_image('Sword_Leather', tinted(BASE['leather'], 0.05, 5)),
+    'bone': make_image('Sword_Bone', tinted(BASE['bone'], 0.14, 6)),
 }
+if '--palette' in ARGS:
+    for img in IMG.values():
+        img.filepath_raw = str(OUT / (img.name + '.png')); img.file_format = 'PNG'; img.save()
+    print('PALETTE_OK', PALETTE, sorted(IMG))
+    raise SystemExit(0)
 
 
 def material(name, image, metal, rough, emit=None, strength=0.0):

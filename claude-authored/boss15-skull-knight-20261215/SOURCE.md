@@ -123,3 +123,32 @@ sh tools/preview.sh Attack1 0,6,11,13,15,17,22,29
 ```
 
 `build_anim.py` 後面可以加上動作名稱（例如 `Attack2,Die`），只重做那幾段，Walk 一定會做。只有不加動作名稱時，成品才會包含全部五段。
+
+## 第 2 套材質（藍鋼金甲、酒紅披風）
+
+- 來源 `sources/BOSS15_2.glb`：使用者 2026-12-16 交付，沒有骨架。它和首套原檔的三角面與 UV 完全相同，頂點只差一個整體的旋轉（約 21°）與縮放（約 1.056 倍），仿射殘差 0，所以不重新綁定。
+- `tools/skin_swap.cjs`（沿用骸骨巫妖的工具）：
+  - 依材質用途（底色、金屬粗糙、法線）把 BOSS15_2 的三張貼圖換進 `exports/boss15.glb` 的身體材質（唯一有法線貼圖的材質）；
+  - `--sword` 再把巨劍各材質的底色圖換成 `exports/sword_lv2/` 裡同名的 PNG；
+  - 網格、權重、骨架、Weapon 掛點與五段動畫的資料區塊都和首套逐位元相同。
+- 巨劍配色：`tools/sword.py --palette lv2` 用和首套相同的雜訊與種子產生貼圖。用 `--palette lv1` 產生的圖和首套成品內嵌的巨劍貼圖逐像素相同，以此確認流程正確。
+
+| 部位 | 第 1 套 | 第 2 套 |
+| --- | --- | --- |
+| 劍身 | 暗鋼 | 藍鋼 |
+| 刃口 | 亮鋼 | 帶藍的亮銀 |
+| 護手、符文、柄頭 | 金 | 較亮的金 |
+| 血槽、角形護手 | 血紅 | 酒紅（配合披風與頭角） |
+| 握把 | 深褐皮革 | 深藍皮革 |
+| 骷髏 | 骨色 | 象牙色 |
+
+- 成品：`exports/boss15_lv2.glb`；頭像 `exports/boss15_skull_knight_lv2.png`；半速 GIF 與關鍵格拼圖在 `qa/boss15_lv2/`；第 33 層實機驗證在 `qa/runtime_lv2/`。
+
+```
+blender -b --factory-startup --python-exit-code 1 -P tools/sword.py -- <abs>/exports/sword_lv2 --palette lv2
+node tools/skin_swap.cjs exports/boss15.glb sources/BOSS15_2.glb exports/boss15_lv2.glb --sword exports/sword_lv2
+blender -b --factory-startup --python-exit-code 1 -P tools/portrait.py -- exports/boss15_lv2.glb <abs>/exports/boss15_skull_knight_lv2.png
+sh tools/preview.sh Attack1 8,11,13,14,15,16,17,19,24,30 boss15_lv2
+```
+
+首套動作若再修改，重跑 `build_anim.py` 之後再跑上面第二行即可同步第 2 套。

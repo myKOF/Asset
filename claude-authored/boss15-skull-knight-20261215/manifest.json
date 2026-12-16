@@ -4,7 +4,7 @@
   "files": [
     {
       "source": "SOURCE.md",
-      "sha256": "3dcc40c224b0d3aed908857f5d01f31ce14f377e560223e16cea52bb34ab9bcd"
+      "sha256": "1dba092eca0cc44f6ed39f3d3507378c26f4e48bfe25290bceac9bf8a19abd8f"
     },
     {
       "source": "exports/boss15.blend",
@@ -16,6 +16,11 @@
       "project": "images/models/npc3d/boss15.glb"
     },
     {
+      "source": "exports/boss15_lv2.glb",
+      "sha256": "00ff64ccedf635cfb159bd053bf935dcb543caf686ded367da206e2f4a7a2ce2",
+      "project": "images/models/npc3d/boss15_lv2.glb"
+    },
+    {
       "source": "exports/boss15_rig.blend",
       "sha256": "037188311893bd4d134a89aec6022d85a137796020a015602f42068ba4dacf76"
     },
@@ -23,6 +28,11 @@
       "source": "exports/boss15_skull_knight.png",
       "sha256": "bb82bf5941e1aa96f7be44ebc17237c0e72cb09c3f052665804b87bc3fef9e7e",
       "project": "images/sprites/boss/boss15_skull_knight.png"
+    },
+    {
+      "source": "exports/boss15_skull_knight_lv2.png",
+      "sha256": "81e81d2592f74fb65a6d879b2fceca56c9a6892e70fe28b25d159dd571fae6e1",
+      "project": "images/sprites/boss/boss15_skull_knight_lv2.png"
     },
     {
       "source": "exports/labels.npy",
@@ -39,6 +49,30 @@
     {
       "source": "exports/sword/BOSS15_Sword.glb",
       "sha256": "987b87bc8b9d63c785eedca90b017771bf4bb79200dca29c1b7a6933486e89fe"
+    },
+    {
+      "source": "exports/sword_lv2/Sword_Bone.png",
+      "sha256": "457b9151d400ee7eb572616792d00a32e15e0df423cb74c22162906404d3c9c7"
+    },
+    {
+      "source": "exports/sword_lv2/Sword_Edge.png",
+      "sha256": "86349a7968709ced01ed81f6a72cebd2cebcbceac8330284148273f114aee546"
+    },
+    {
+      "source": "exports/sword_lv2/Sword_Gold.png",
+      "sha256": "5a364029d246c9aa54a0a87ad126d12db3e3a43f237054e985cf04b660706c67"
+    },
+    {
+      "source": "exports/sword_lv2/Sword_Leather.png",
+      "sha256": "de9d3c1f904bac7d232c5b536a09156cf12653de5feca33994b7610e349b303a"
+    },
+    {
+      "source": "exports/sword_lv2/Sword_Red.png",
+      "sha256": "f97b7ad139ea0f782bd154d1ba75b74cd708f16c138c83ef19e38fa5b1779a00"
+    },
+    {
+      "source": "exports/sword_lv2/Sword_Steel.png",
+      "sha256": "1c94a54d09959b6418edf19aeced2f184b3031fed73b9d7603275121a02ce9f2"
     },
     {
       "source": "qa/a1_big.png",
@@ -87,6 +121,66 @@
     {
       "source": "qa/attack3_sheet_side.png",
       "sha256": "bd5b38d9cb1c421abe86aa54c24ef3c0a04b78776cf8a90669419a88b52a3e7a"
+    },
+    {
+      "source": "qa/boss15_lv2/attack1.gif",
+      "sha256": "2cefff4bdf7461738e67427ebd5547030215cfce8b66f2072b8f5217c8fabab3"
+    },
+    {
+      "source": "qa/boss15_lv2/attack1_sheet_q34.png",
+      "sha256": "aed89fb7f464df5cb3675d8bbad38020be055a97123e43d8b1bee9ec353b6814"
+    },
+    {
+      "source": "qa/boss15_lv2/attack1_sheet_side.png",
+      "sha256": "db916b91caf4af2815383ca6c93468fb77dc7dec5cbc9510c9ff5aa16e0793ec"
+    },
+    {
+      "source": "qa/boss15_lv2/attack2.gif",
+      "sha256": "bde34355dea15e421d7338c8146b86d9f49f172332aae0c4d15feb48416ba7e6"
+    },
+    {
+      "source": "qa/boss15_lv2/attack2_sheet_q34.png",
+      "sha256": "f45a33a25cc730f5337767c20b9ad4a2afd9dee69b38ed1c618028a5e1976711"
+    },
+    {
+      "source": "qa/boss15_lv2/attack2_sheet_side.png",
+      "sha256": "bb6798f4052b1967356a3bfb0129d5b20e34a7e49f5eb67cc98348b4cd4c36c7"
+    },
+    {
+      "source": "qa/boss15_lv2/attack3.gif",
+      "sha256": "a17893b3f958c5632d072cad97fefb0607a8dc8f31eb3fac49177dc8f934eca9"
+    },
+    {
+      "source": "qa/boss15_lv2/attack3_sheet_q34.png",
+      "sha256": "747dd4061825e7e4ea3530e58f139f36356e66fbf72bccd6388b2b107bbbaa16"
+    },
+    {
+      "source": "qa/boss15_lv2/attack3_sheet_side.png",
+      "sha256": "fad9a72a8f8b3df705f057910a57f3f43cdd330447184d0fe989924bdd5d8d32"
+    },
+    {
+      "source": "qa/boss15_lv2/die.gif",
+      "sha256": "fe8a0450d947f3cf4a67612d8defbd00e8f2803d83b94e9e34b32334bf309469"
+    },
+    {
+      "source": "qa/boss15_lv2/die_sheet_q34.png",
+      "sha256": "44c41456c19f330b62928f741a8fd4fa3d4b25188cc14a9a1ab6b7c84e4c0509"
+    },
+    {
+      "source": "qa/boss15_lv2/die_sheet_side.png",
+      "sha256": "9dd9d0fd768fc5bc4522807d78df3fb31a9b659c13b578bd894a8698eab24619"
+    },
+    {
+      "source": "qa/boss15_lv2/walk.gif",
+      "sha256": "096bc48bef18d960099c7693a5164eb2c2c77255c2a705244f2fac38ecabc71c"
+    },
+    {
+      "source": "qa/boss15_lv2/walk_sheet_q34.png",
+      "sha256": "ac638ac864b9af02dec3c49814d77cabad0b38480f76e84637dd60bcc6ede8d8"
+    },
+    {
+      "source": "qa/boss15_lv2/walk_sheet_side.png",
+      "sha256": "abb3e32fc2cd309dc7afb731aa07b02f8ee42cd06c3c3f45a1f2cc73843fc07c"
     },
     {
       "source": "qa/die.gif",
@@ -377,6 +471,26 @@
       "sha256": "5905c7d1c414904bf9df2f9c01d88af92aeb14657b1d7e733509c37e1595dc90"
     },
     {
+      "source": "qa/runtime_lv2/runtime-contact.png",
+      "sha256": "53522c0e7b61ddc4ef7e3e44b69863f60227765b2b9c0e685824d0215d06e417"
+    },
+    {
+      "source": "qa/runtime_lv2/runtime.json",
+      "sha256": "0da4eab8c960b9d2e8c7376ca966b4cdab9b536325831609097f864995a958c0"
+    },
+    {
+      "source": "qa/runtime_lv2/tower-boss15-dying.png",
+      "sha256": "52bc89ef86c95689599e384135e8c3605e7ff01c093a40ede91f9c42e6070aca"
+    },
+    {
+      "source": "qa/runtime_lv2/tower-boss15.png",
+      "sha256": "265b33d504ba8727fde6e102d259da5d2a662fa3e3536ae8d8b9ea7db415cde2"
+    },
+    {
+      "source": "qa/runtime_lv2/tower-portraits.png",
+      "sha256": "ecbed3b9215a4af7d9dd0945b3cc130e560ce4492160809d57b17c47e87ec3cb"
+    },
+    {
       "source": "qa/walk.gif",
       "sha256": "dbd37143ea5a7dc39ee38cbcc27e8988af4a83df7bdee7080dfe408483d91aca"
     },
@@ -395,6 +509,10 @@
     {
       "source": "sources/BOSS15.glb",
       "sha256": "4e05eaa9cb003dc6393b86da13c38642deedc67090646ad83f32d35a797e3bb8"
+    },
+    {
+      "source": "sources/BOSS15_2.glb",
+      "sha256": "ff769d238cdf459bd19bd141cc3f275b86d03e92bf83c19912e507395405a5d4"
     },
     {
       "source": "tools/anim_lib.py",
@@ -446,7 +564,7 @@
     },
     {
       "source": "tools/preview.sh",
-      "sha256": "d81c4e5c696741597c32b93495366fb36a5569c9db42c3e3e21c619922276e37"
+      "sha256": "ed80ab3c1cd5db47e7c9f60c6907966529c78d591d48a69eefb41df34ea71666"
     },
     {
       "source": "tools/qa_common.py",
@@ -459,6 +577,10 @@
     {
       "source": "tools/rigdef.py",
       "sha256": "0ef16e868c3f4ea3aa1a913c55c85c06836d93ef3387863199b2f1f1308229d6"
+    },
+    {
+      "source": "tools/skin_swap.cjs",
+      "sha256": "6bfacd1d31c1a92d46649ac557ae46cc5f444e6d2c30921eafc004a62aa8cb43"
     },
     {
       "source": "tools/slices.py",
@@ -474,7 +596,7 @@
     },
     {
       "source": "tools/sword.py",
-      "sha256": "c55eda41b706fbb469153d409b87bd08a5b21ea4ee92edcec22af97eefa81818"
+      "sha256": "c9e87580e4d403c4c3c2dc8d6f8f4850ba3d2e1abdd5fd3c9a744758473b34bc"
     }
   ]
 }
