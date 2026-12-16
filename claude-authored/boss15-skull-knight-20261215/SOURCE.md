@@ -152,3 +152,15 @@ sh tools/preview.sh Attack1 8,11,13,14,15,16,17,19,24,30 boss15_lv2
 ```
 
 首套動作若再修改，重跑 `build_anim.py` 之後再跑上面第二行即可同步第 2 套。
+
+## 第 3 套材質（黑金甲、紫披風）
+
+- 來源 `sources/BOSS15_3.glb`：使用者 2026-12-16 交付，沒有骨架。和首套原檔一樣，三角面與 UV 完全相同，只差同一個整體的旋轉與縮放（仿射殘差 0），做法和第 2 套相同。
+- 巨劍配色 `tools/sword.py --palette lv3`：黑鋼劍身、亮銀刃口、深金護手與符文、紫色血槽與角形護手、黑色握把、骨色骷髏。顏色取自第 3 套的底色貼圖。
+- 成品 `exports/boss15_lv3.glb`；頭像 `exports/boss15_skull_knight_lv3.png`；半速 GIF 與關鍵格拼圖在 `qa/boss15_lv3/`。
+
+```
+blender -b --factory-startup --python-exit-code 1 -P tools/sword.py -- <abs>/exports/sword_lv3 --palette lv3
+node tools/skin_swap.cjs exports/boss15.glb sources/BOSS15_3.glb exports/boss15_lv3.glb --sword exports/sword_lv3
+blender -b --factory-startup --python-exit-code 1 -P tools/portrait.py -- exports/boss15_lv3.glb <abs>/exports/boss15_skull_knight_lv3.png
+```

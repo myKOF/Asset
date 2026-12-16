@@ -13,8 +13,8 @@ from mathutils import Vector, Matrix
 
 ARGS = sys.argv[sys.argv.index('--') + 1:]
 OUT = Path(ARGS[0]); OUT.mkdir(parents=True, exist_ok=True)
-# --palette lv2: only write the recoloured textures (Sword_*.png) for the second material set; tools/skin_swap.cjs
-# puts them into boss15_lv2.glb (same geometry, UVs and noise as the first set, only the base colours change)
+# --palette lv2|lv3: only write the recoloured textures (Sword_*.png) for the second / third material set;
+# tools/skin_swap.cjs puts them into boss15_lv2.glb / boss15_lv3.glb (same geometry, UVs and noise as the first set, only the base colours change)
 PALETTE = ARGS[ARGS.index('--palette') + 1] if '--palette' in ARGS else 'lv1'
 
 GRIP = (-0.115, 0.105)          # leather grip span
@@ -74,6 +74,10 @@ BASE = {
     # wine-red fuller and quillons, navy grip, ivory skulls - sampled from BOSS15_2's base colour texture
     'lv2': {'steel': (0.30, 0.38, 0.50), 'edge': (0.82, 0.87, 0.93), 'gold': (0.66, 0.52, 0.32),
             'red': (0.34, 0.04, 0.09), 'leather': (0.05, 0.065, 0.10), 'bone': (0.76, 0.70, 0.58)},
+    # third set (black and gold armour, royal purple cloak and horns): black steel blade, rich gold,
+    # royal purple fuller and quillons, black grip - sampled from BOSS15_3's base colour texture
+    'lv3': {'steel': (0.20, 0.19, 0.22), 'edge': (0.78, 0.78, 0.82), 'gold': (0.68, 0.53, 0.30),
+            'red': (0.30, 0.06, 0.40), 'leather': (0.05, 0.04, 0.06), 'bone': (0.74, 0.66, 0.50)},
 }[PALETTE]
 IMG = {
     'steel': make_image('Sword_Steel', tinted(BASE['steel'], 0.08, 1, scratches=0.05)),
