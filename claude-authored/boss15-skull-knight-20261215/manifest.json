@@ -4,7 +4,7 @@
   "files": [
     {
       "source": "SOURCE.md",
-      "sha256": "01cd5ce5674157bc389fc3199f405be7d2728eeb39abdc809a86b1ded33443c9"
+      "sha256": "f40ebe75e9c90add81b5597d0a5e551923df4f93e2fbfa88e5a890898ccf714d"
     },
     {
       "source": "exports/boss15.blend",
@@ -22,7 +22,8 @@
     },
     {
       "source": "exports/boss15_lv3.glb",
-      "sha256": "4058f910327e872a952b27cce1654edbecb2c4cc5b4598ca913b5247a94d8a97"
+      "sha256": "4058f910327e872a952b27cce1654edbecb2c4cc5b4598ca913b5247a94d8a97",
+      "project": "images/models/npc3d/boss15_lv3.glb"
     },
     {
       "source": "exports/boss15_rig.blend",
@@ -40,7 +41,8 @@
     },
     {
       "source": "exports/boss15_skull_knight_lv3.png",
-      "sha256": "f57eeb95c37fa0a11ed25eed531facad1d1cbef389aa2d8a68170523c8f7b633"
+      "sha256": "f57eeb95c37fa0a11ed25eed531facad1d1cbef389aa2d8a68170523c8f7b633",
+      "project": "images/sprites/boss/boss15_skull_knight_lv3.png"
     },
     {
       "source": "exports/labels.npy",
@@ -564,23 +566,43 @@
     },
     {
       "source": "qa/runtime_lv2/runtime-contact.png",
-      "sha256": "53522c0e7b61ddc4ef7e3e44b69863f60227765b2b9c0e685824d0215d06e417"
+      "sha256": "bb17d5dc83fd8c36af72c3205482a629f19f3360e88f5e05b54d9b346046646f"
     },
     {
       "source": "qa/runtime_lv2/runtime.json",
-      "sha256": "0da4eab8c960b9d2e8c7376ca966b4cdab9b536325831609097f864995a958c0"
+      "sha256": "4dd2df6c89e32759a71db03755b89ff96f8614f0669e7a5e1f6397a0e3be67e5"
     },
     {
       "source": "qa/runtime_lv2/tower-boss15-dying.png",
-      "sha256": "52bc89ef86c95689599e384135e8c3605e7ff01c093a40ede91f9c42e6070aca"
+      "sha256": "d0a159eee004b80fc43812feef76f9e566869b435d6df616d0fb1ec0c530f2bd"
     },
     {
       "source": "qa/runtime_lv2/tower-boss15.png",
-      "sha256": "265b33d504ba8727fde6e102d259da5d2a662fa3e3536ae8d8b9ea7db415cde2"
+      "sha256": "c6d2a087cfe4cf56d179bd038672bf774205e64c928cf011da93634c68f70f94"
     },
     {
       "source": "qa/runtime_lv2/tower-portraits.png",
-      "sha256": "ecbed3b9215a4af7d9dd0945b3cc130e560ce4492160809d57b17c47e87ec3cb"
+      "sha256": "d6e101eef9dfa99eea02b683b5db741b5c0cea25e2d43060cdae7f8d839b40b8"
+    },
+    {
+      "source": "qa/runtime_lv3/runtime-contact.png",
+      "sha256": "702c9d5b1a32528700ce9595618207ab268bff83c22906472554e86070c8093c"
+    },
+    {
+      "source": "qa/runtime_lv3/runtime.json",
+      "sha256": "1dc55c6efafa23a193280c18c7d017f7d1430bf90603ad84f6418c922c730e6f"
+    },
+    {
+      "source": "qa/runtime_lv3/tower-boss15-dying.png",
+      "sha256": "fe0382b185b17ddcea613f1938080b8a8c8296284ee2dda0654b01bc05851cb0"
+    },
+    {
+      "source": "qa/runtime_lv3/tower-boss15.png",
+      "sha256": "88f519590dc8d657292e5be53e5108760ffc81313b5af19f786645510ae3c7c4"
+    },
+    {
+      "source": "qa/runtime_lv3/tower-portraits.png",
+      "sha256": "a4d1f77bb05eee7e79d0b44a6b8b042ae21a1fe686a63774ff297079f42c6536"
     },
     {
       "source": "qa/walk.gif",
